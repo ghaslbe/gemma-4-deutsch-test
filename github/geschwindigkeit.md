@@ -11,7 +11,7 @@ Sortiert nach **Wörtern pro Sekunde**: sichtbarer Text geteilt durch die gesamt
 | 5 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 15,26 GB | 81,9 | 131,9 | 6,7 s | 0,06 s | 0 | 0,1 s | 15 |
 | 6 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 27,34 GB | 60,3 | 97,2 | 8,8 s | 0,07 s | 0 | 42,0 s | 15 |
 | 7 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 15,44 GB | 25,0 | 121,9 | 21,2 s | 0,18 s | 1780 | 24,2 s | 15 |
-| 8 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 33,02 GB | 9,2 | 14,9 | 55,1 s | 0,3 s | 0 | 49,8 s | 13 |
+| 8 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 33,02 GB | 9,4 | 14,9 | 53,8 s | 0,29 s | 0 | 49,8 s | 15 |
 | 9 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 8,06 GB | 7,6 | 58,0 | 69,1 s | 0,33 s | 2967 | 11,9 s | 15 |
 
 Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in der Zeit je Geschichte enthalten.

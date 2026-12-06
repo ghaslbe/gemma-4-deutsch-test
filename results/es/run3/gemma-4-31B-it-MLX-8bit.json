@@ -1,0 +1,36 @@
+{
+  "model": "gemma-4-31B-it-MLX-8bit",
+  "lang": "es",
+  "seed": 44,
+  "max_tokens": 4000,
+  "ttft_s": 0.24,
+  "total_s": 47.8,
+  "completion_tokens": 709,
+  "reasoning_tokens": 0,
+  "tok_per_s": 14.9,
+  "words": 519,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 709,
+    "total_tokens": 766,
+    "input_tokens": 57,
+    "output_tokens": 709,
+    "prompt_tokens_details": {
+      "cached_tokens": 50
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "time_to_first_token": 0.21,
+    "time_to_first_visible_token": 0.21,
+    "total_time": 47.74,
+    "prompt_eval_duration": 0.21,
+    "generation_duration": 47.53,
+    "prompt_tokens_per_second": 33.19,
+    "generation_tokens_per_second": 14.92
+  },
+  "text": "**El secreto del reloj de bolsillo de plata**\n\nJulián heredó la relojería de su abuelo en un pueblo donde el tiempo parecía haberse detenido entre calles empedradas y niebla perpetua. Entre los cientos de mecanismos que llenaban las estanterías, había un objeto que destacaba sobre el resto: un reloj de bolsillo de plata, grabado con runas que no pertenecían a ningún idioma conocido y cuya manecilla de los segundos giraba en sentido contrario.\n\nEl abuelo siempre le había advertido que aquel reloj no medía las horas, sino las oportunidades. Durante años, Julián lo mantuvo en una vitrina cerrada, temiendo que su naturaleza errática alterara el orden de su vida. Sin embargo, una tarde de lluvia, mientras limpiaba el polvo del cristal, un impulso eléctrico recorrió sus dedos y el reloj se abrió con un clic metálico.\n\nAl observar la esfera, Julián notó que no había números, sino palabras grabadas en el metal: *Ayer, Ahora, Mañana*. Al presionar el botón superior, el mundo a su alrededor se congeló. Una gota de lluvia quedó suspendida en el aire frente a su nariz; el gato del vecino quedó petrificado en medio de un salto y el silencio se volvió absoluto, denso como el plomo.\n\nAterrorizado pero fascinado, Julián descubrió que, al girar la corona hacia la izquierda, podía retroceder unos minutos. Al principio, utilizó el don para nimiedades: evitar que se rompiera una taza de porcelana o corregir una palabra mal dicha en una conversación. Pero el reloj tenía un precio que no figuraba en ningún manual. Cada vez que alteraba el flujo del tiempo, una pequeña mancha gris aparecía en su piel, y un recuerdo querido se borraba de su memoria.\n\nLa ambición lo llevó a intentar corregir el error más grande de su vida: la partida de su hermana menor, ocurrida diez años atrás en un accidente que él no pudo evitar. Ignorando el desgaste de su cuerpo y el vacío creciente en su mente, Julián giró la corona con desesperación, retrocediendo años en un torbellino de plata y luz.\n\nCuando finalmente llegó al día del accidente, logró interceptarla antes de que cruzara la calle. La abrazó con fuerza, llorando de alegría mientras el mundo recuperaba su color. Sin embargo, al mirar su propio reflejo en el cristal de una tienda, Julián no vio al hombre joven que era, sino a un anciano consumido, con los ojos nublados y la piel pálida como la luna.\n\nEn ese instante, el reloj de plata se cerró violentamente y se deshizo en polvo entre sus manos. El tiempo, que había sido manipulado y estirado, reclamó su deuda de golpe. Julián comprendió entonces el secreto del objeto: el tiempo no es un recurso que se pueda recuperar, sino un hilo sagrado que, una vez cortado o anudado, pierde su esencia.\n\nHabiendo salvado a su hermana, Julián cerró los ojos con una sonrisa, aceptando que el precio de un instante de felicidad eterna era, sencillamente, todo el tiempo que le quedaba por vivir. El reloj ya no existía, pero el silencio del pueblo, ahora cálido, le confirmó que, por primera vez, el presente era suficiente.",
+  "reasoning": "",
+  "load_s": 49.8
+}

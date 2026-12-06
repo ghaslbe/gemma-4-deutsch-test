@@ -175,3 +175,8 @@
    fr run2 | 14.9 tok/s | 53.8s | 798 tok (denk 0) | 492 Wörter | finish=stop
    fr run3 | 14.9 tok/s | 58.5s | 868 tok (denk 0) | 532 Wörter | finish=stop
    es run1 | 14.9 tok/s | 49.5s | 734 tok (denk 0) | 522 Wörter | finish=stop
+   es run2 | 14.9 tok/s | 48.9s | 725 tok (denk 0) | 509 Wörter | finish=stop
+   es run3 | 14.9 tok/s | 47.8s | 709 tok (denk 0) | 519 Wörter | finish=stop
+   Referenz nachher: 143.5 tok/s
+== gemma-4-31B-it-MLX-8bit: 0 Läufe offen (Versuch 2)
+== gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine: 15 Läufe offen (Versuch 1)
