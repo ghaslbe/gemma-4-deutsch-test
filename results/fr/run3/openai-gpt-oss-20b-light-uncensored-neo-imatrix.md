@@ -1,0 +1,15 @@
+Le soir où le soleil se glissait derrière les volets poussiéreux de la vieille demeure familiale, Claire découvrit enfin l’objet qui avait traversé les générations sans jamais être ouvert : une montre à gousset en argent, finement filigranéée et ornée d’un ruban délicat gravé « À l'amour perdu ». Elle se tenait dans le grenier poussiéreux de la maison des Dubois, un lieu où chaque meuble semblait murmurer les souvenirs du passé. La montre, bien que son créateur avait laissé une petite languette métallique cachée sous le boît, promettait un secret.
+
+Elle l’ouvrit avec précaution, comme si elle manipulait une relique fragile. Le mécanisme interne était impeccable, mais c’est au dos de la lunette qu’elle découvrit un compartiment étroit contenant un petit morceau de papier brunâtre et une clé à cadran. La lettre, écrite d’une main tremblante mais élégante, se déployait en deux pages poussiéreuses. Elle racontait l’histoire d’une amoureuse clandestine, la petite Madeleine, qui avait été envoyée par son mari pour se cacher aux yeux de la guerre.
+
+Claire sentit un frisson le long de son dos alors qu’elle lisait les mots : « À toi, mon cœur, je t’ai laissé cette montre. Elle portera ton souvenir dans chaque battement du temps. Garde la vérité en tes veines et ne l’oublie jamais. » Le mot « vérité » résonnait comme une promesse silencieuse.
+
+Le secret de la montre à gousset en argent n’était pas seulement une relique matérielle, mais le lien tangible entre deux âmes séparés par les horloges du destin. Claire comprit alors que la clé était non pas un simple objet, mais un symbole de liberté, d’espoir et de rédemption.
+
+Alors qu’elle s’occupait de nettoyer l’engrenage délicat de la montre, elle découvrit une petite gravure latérale : « 07/06/1944 ». Le chiffre évoquait le jour où le destin avait frappé à la porte des Dubois. Elle se rappela alors que son grand-père avait quitté cette maison pour rejoindre les lignes de bataille, laissant derrière lui un amour inachevé.
+
+La clé s’ouvrit sur l’ancienne boîte à bijoux, révélant une photo jaunie de Madeleine et d’un homme qu’elle ne connaissait pas encore. Le regard doux des deux âmes se mêlait aux souvenirs d’une époque révolue, mais la montre devenait un rappel que le temps ne pouvait jamais tout effacer.
+
+Claire sentit alors que l’amour perdu de son grand-père n’était plus une ombre dans les couloirs du passé, mais un guide lumineux pour elle. Le secret de la montre à gousset en argent résonnait désormais comme un écho d’espoir, rappelant que même le temps pouvait être tissé avec des fils d’amour et de vérité.
+
+À mesure qu’elle refermait la montre dans son poignet, Claire sentit une chaleur se répandre dans ses veines. Elle comprit alors que l’amour perdu n’était pas simplement un souvenir du passé, mais une force intemporelle qui continuait à vibrer dans le présent.

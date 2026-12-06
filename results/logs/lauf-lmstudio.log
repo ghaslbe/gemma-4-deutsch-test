@@ -119,3 +119,42 @@
    en run1 | 99.9 tok/s | 15.9s | 1571 tok (denk 836) | 607 Wörter | finish=stop
    Fehler ([Errno 54] Connection reset by peer), neuer Versuch in 20 s …
    en run2 | 97.5 tok/s | 15.5s | 1490 tok (denk 715) | 645 Wörter | finish=stop
+   en run3 | 97.8 tok/s | 14.6s | 1418 tok (denk 607) | 629 Wörter | finish=stop
+   it run1 | 103.5 tok/s | 13.8s | 1418 tok (denk 517) | 510 Wörter | finish=stop
+   it run2 | 98.9 tok/s | 25.4s | 2500 tok (denk 1476) | 620 Wörter | finish=stop
+   it run3 | 102.1 tok/s | 16.8s | 1708 tok (denk 930) | 454 Wörter | finish=stop
+   fr run1 | 105.5 tok/s | 12.3s | 1283 tok (denk 527) | 478 Wörter | finish=stop
+   fr run2 | 101.3 tok/s | 17.4s | 1755 tok (denk 1002) | 527 Wörter | finish=stop
+   fr run3 | 97.6 tok/s | 18.2s | 1766 tok (denk 1060) | 463 Wörter | finish=stop
+   es run1 | 102.2 tok/s | 10.8s | 1094 tok (denk 317) | 578 Wörter | finish=stop
+   es run2 | 97.9 tok/s | 10.8s | 1050 tok (denk 242) | 607 Wörter | finish=stop
+   es run3 | 104.8 tok/s | 12.5s | 1307 tok (denk 542) | 551 Wörter | finish=stop
+   5 Läufe deutlich langsamer als die übrigen: werden wiederholt
+== openai-gpt-oss-20b-light-uncensored-neo-imatrix: 5 Läufe offen (Versuch 2)
+   geladen in 0.1s (Referenz vorher: None tok/s)
+   de run2 | 104.3 tok/s | 16.3s | 1685 tok (denk 683) | 609 Wörter | finish=stop
+   en run2 | 108.8 tok/s | 11.7s | 1254 tok (denk 709) | 426 Wörter | finish=stop
+   en run3 | 104.2 tok/s | 15.4s | 1593 tok (denk 819) | 637 Wörter | finish=stop
+   fr run3 | 97.7 tok/s | 15.2s | 1478 tok (denk 781) | 476 Wörter | finish=stop
+   es run2 | 108.5 tok/s | 8.5s | 908 tok (denk 244) | 477 Wörter | finish=stop
+== openai-gpt-oss-20b-light-uncensored-neo-imatrix: 0 Läufe offen (Versuch 3)
+== phi-4: 15 Läufe offen (Versuch 1)
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"phi-4\". Error: Engine protocol ), neuer Versuch in 20 s …
+   geladen in 6.3s (Referenz vorher: None tok/s)
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   de run1 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   de run2 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …

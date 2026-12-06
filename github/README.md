@@ -32,14 +32,14 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | oMLX | 8,06 GB | 2,3 | 1,2 | 1,7 | 4,8 | 2,8 | **2,56** | 7,6 | 58,0 | 69,1 s |
 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | LM Studio | 10,82 GB | – | – | – | – | – | **–** | 60,9 | 147,7 | 10,0 s |
 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | LM Studio | 11,28 GB | – | – | – | – | – | **–** | 57,2 | 112,0 | 10,9 s |
-| DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | LM Studio | 14,82 GB | – | – | – | – | – | **–** | 40,0 | 99,9 | 15,5 s |
+| DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | LM Studio | 14,82 GB | – | – | – | – | – | **–** | 37,4 | 103,5 | 15,2 s |
+| [lmstudio-community/phi-4-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/phi-4-GGUF) | LM Studio | 8,43 GB | – | – | – | – | – | **–** | – | – | – |
 
 ## Nicht gewertet
 
 - [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) (14,51 GB): Basismodell ohne Instruktions-Training („-it“ fehlt im Namen). Es lieferte in zwei deutschen Probeläufen nur Wortsalat und wurde nicht weiter getestet.
 - [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) (27,39 GB): auf Wunsch ausgelassen. Es ist das langsamste Modell im Feld (in einem verworfenen Vorlauf über zwei Minuten je Geschichte); im endgültigen Durchgang wurde es nicht mehr gemessen.
 - [lmstudio-community/gpt-oss-120b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-120b-GGUF) (59,03 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus.
-- [lmstudio-community/phi-4-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/phi-4-GGUF) (8,43 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus.
 
 ## Berichte
 
