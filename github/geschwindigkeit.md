@@ -1,33 +1,45 @@
 # Geschwindigkeit
 
-Sortiert nach **Wörtern pro Sekunde** (fertiger, sichtbarer Text geteilt durch die Gesamtzeit der Antwort). Das ist die Zahl, die man beim Warten spürt: Denk-Token (Reasoning) kosten Zeit, liefern aber keinen Text.
+Sortiert nach **Wörtern pro Sekunde**: sichtbarer Text geteilt durch die gesamte Antwortzeit. Das ist die Zahl, die man beim Warten spürt, denn Denk-Token (Reasoning) kosten Zeit, liefern aber keinen Text. Alle Werte sind Mediane über alle Läufe und Sprachen.
 
-| # | Modell (Hugging Face) | Größe | Wörter/s | Token/s | Gesamtzeit | Zeit bis 1. Token | Denk-Token | Wörter | Ladezeit | Läufe |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 15,00 GB | 54,1 | 86,3 | 11,1 s | 0,1 s | 0 | 600 | 26,4 s | 1 |
-| 2 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 15,00 GB | 50,3 | 82,3 | 11,6 s | 0,2 s | 0 | 583 | 27,6 s | 1 |
-| 3 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 15,26 GB | 49,4 | 83,0 | 11,9 s | 0,2 s | 0 | 588 | 28,0 s | 1 |
-| 4 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 15,26 GB | 49,0 | 82,7 | 12,0 s | 0,2 s | 0 | 588 | 26,9 s | 1 |
-| 5 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 14,23 GB | 41,3 | 67,8 | 13,6 s | 0,2 s | 0 | 562 | 25,3 s | 1 |
-| 6 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 27,34 GB | 39,2 | 64,4 | 14,4 s | 0,2 s | 0 | 563 | 41,9 s | 2 |
-| 7 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 15,44 GB | 12,4 | 75,3 | 43,0 s | 0,2 s | 2316 | 532 | 24,7 s | 1 |
-| 8 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 33,02 GB | 7,7 | 12,3 | 68,9 s | 0,4 s | 0 | 533 | 52,7 s | 1 |
-| 9 | [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | 27,39 GB | 4,3 | 14,3 | 105,4 s | 0,5 s | 746 | 453 | 55,4 s | 1 |
-| 10 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 14,51 GB | 3,0 | 88,5 | 17,1 s | 0,2 s | 0 | 51 | 26,6 s | 1 |
+| # | Modell (Hugging Face) | Größe | Wörter/s | Token/s | Zeit je Geschichte | Zeit bis 1. Token | Denk-Token | Ladezeit | Läufe |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 15,00 GB | 49,5 | 79,9 | 11,6 s | 0,14 s | 0 | 27,4 s | 2 |
+| 2 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 15,00 GB | 49,5 | 79,7 | 11,4 s | 0,09 s | 0 | 26,6 s | 2 |
+| 3 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 15,26 GB | 48,9 | 80,7 | 11,2 s | 0,12 s | 0 | 27,2 s | 2 |
+| 4 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 15,26 GB | 48,2 | 79,2 | 11,4 s | 0,12 s | 0 | 27,7 s | 2 |
+| 5 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 14,23 GB | 39,9 | 64,3 | 13,9 s | 0,14 s | 0 | 25,6 s | 2 |
+| 6 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 27,34 GB | 39,2 | 64,4 | 14,4 s | 0,15 s | 0 | 41,9 s | 2 |
+| 7 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 15,44 GB | 12,8 | 73,0 | 41,8 s | 0,21 s | 2140 | 25,1 s | 2 |
+| 8 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 33,02 GB | 6,6 | 10,5 | 83,6 s | 0,41 s | 0 | 53,0 s | 2 |
+| 9 | [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | 27,39 GB | 3,7 | 11,9 | 131,0 s | 0,7 s | 722 | 49,4 s | 2 |
 
-Werte sind der Median über die Läufe. Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in der Gesamtzeit enthalten.
+Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in der Zeit je Geschichte enthalten.
 
-## Einzelläufe (Token/s)
+## Token pro Sekunde je Sprache
 
-| Modell | Lauf 1 | Lauf 2 |
-|---|---:|---:|
-| [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 86,3 (11,1 s) | – |
-| [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 82,3 (11,6 s) | – |
-| [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 83,0 (11,9 s) | – |
-| [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 82,7 (12,0 s) | – |
-| [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 67,8 (13,6 s) | – |
-| [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 66,4 (13,4 s) | 62,4 (15,4 s) |
-| [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 75,3 (43,0 s) | – |
-| [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 12,3 (68,9 s) | – |
-| [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | 14,3 (105,4 s) | – |
-| [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 88,5 (17,1 s) | – |
+| Modell | Deutsch | Englisch | Italienisch | Französisch | Spanisch | Spanne aller Läufe |
+|---|---:|---:|---:|---:|---:|---:|
+| [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 79,9 | – | – | – | – | 77,6 – 82,3 |
+| [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 79,7 | – | – | – | – | 73,1 – 86,3 |
+| [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 80,7 | – | – | – | – | 78,7 – 82,7 |
+| [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 79,2 | – | – | – | – | 75,3 – 83,0 |
+| [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 64,3 | – | – | – | – | 60,8 – 67,8 |
+| [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 64,4 | – | – | – | – | 62,4 – 66,4 |
+| [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 73,0 | – | – | – | – | 70,8 – 75,3 |
+| [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 10,5 | – | – | – | – | 8,7 – 12,3 |
+| [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | 11,9 | – | – | – | – | 9,5 – 14,3 |
+
+## Wörter pro Sekunde je Sprache
+
+| Modell | Deutsch | Englisch | Italienisch | Französisch | Spanisch |
+|---|---:|---:|---:|---:|---:|
+| [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 49,5 | – | – | – | – |
+| [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 49,5 | – | – | – | – |
+| [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 48,9 | – | – | – | – |
+| [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 48,2 | – | – | – | – |
+| [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 39,9 | – | – | – | – |
+| [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 39,2 | – | – | – | – |
+| [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 12,8 | – | – | – | – |
+| [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 6,6 | – | – | – | – |
+| [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | 3,7 | – | – | – | – |

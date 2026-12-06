@@ -1,8 +1,8 @@
-# lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit
+# lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit – Deutsch
 
 Hugging Face: [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) · Größe: 27,34 GB · Name auf dem Server: `gemma-4-26B-A4B-it-MLX-8bit`
 
-Deutsch-Note: **3,0** · Wörter/s: **39,2** · Token/s: **64,4**
+Note Deutsch: **3,0**
 
 ## Lauf 1
 

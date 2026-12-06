@@ -1,0 +1,18 @@
+{
+  "fazit": [
+    "> **Zwischenstand** – der Test läuft noch: fünf Sprachen (Deutsch, Englisch, Italienisch, Französisch, Spanisch) mit je drei Läufen pro Modell. Bisher ist nur Deutsch bewertet, und zwar auf Basis des ersten Laufs. Noten und Rangfolge ändern sich noch."
+  ],
+  "methode": "Bewertet wird jede Geschichte auf Grammatik, Wortwahl, Rechtschreibung und Stil. Grundlage sind drei Texte je Modell und Sprache; das ist eine kleine Stichprobe, die Noten sind deshalb als Tendenz zu lesen.",
+  "aufbau": [
+    "Rechner: Apple M5 Max mit 128 GB, Server-Software oMLX (OpenAI-kompatible Schnittstelle)",
+    "Aufgabe: eine Kurzgeschichte von 500 bis 600 Wörtern mit dem Titel „Das Geheimnis der silbernen Taschenuhr“; Auftrag und Titel jeweils in der Zielsprache (Wortlaut in `bench.py`)",
+    "Fünf Sprachen, je drei Läufe pro Modell mit den Seeds 42, 43 und 44",
+    "Temperatur 0,7; kein System-Prompt; Streaming; höchstens 4000 Token je Antwort",
+    "Vor der Messung wird das Modell mit einer Mini-Anfrage geladen, die Ladezeit zählt nicht zur Zeit je Geschichte",
+    "Skripte: `bench.py` (Messung), `make_reports.py` (Berichte); Rohdaten unter `results/<sprache>/run<n>/`"
+  ],
+  "speed_hinweise": [],
+  "ausgeschlossen": {
+    "gemma-4-26b-a4b-mxfp4": "Basismodell ohne Instruktions-Training („-it“ fehlt im Namen). Es lieferte in beiden deutschen Läufen nur Wortsalat und wurde in den übrigen Sprachen nicht weiter getestet."
+  }
+}

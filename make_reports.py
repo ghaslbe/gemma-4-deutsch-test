@@ -1,29 +1,29 @@
 #!/usr/bin/env python3
-"""Erzeugt die Berichte unter ./github aus results/*.json und bewertung.json."""
+"""Erzeugt die Berichte unter ./github aus results/<sprache>/run<n>/*.json und bewertung/*.json."""
 import glob
 import json
 import os
+import shutil
 import statistics
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "github")
-RUN_DIRS = ["results", "results/run2", "results/run3"]
+LANGS = {"de": "Deutsch", "en": "Englisch", "it": "Italienisch", "fr": "Französisch", "es": "Spanisch"}
+FILES = {"de": "deutsch", "en": "englisch", "it": "italienisch", "fr": "franzoesisch", "es": "spanisch"}
 
 
-def load():
-    """model -> Liste der Läufe (in Reihenfolge der RUN_DIRS)."""
-    data = {}
-    for d in RUN_DIRS:
-        for p in sorted(glob.glob(os.path.join(ROOT, d, "*.json"))):
-            r = json.load(open(p))
-            r["_run"] = d
-            data.setdefault(r["model"], []).append(r)
-    return data
+def jload(path, default=None):
+    return json.load(open(path)) if os.path.exists(path) else default
 
 
-def med(vals):
+def med(vals, nd=1):
     vals = [v for v in vals if v is not None]
-    return round(statistics.median(vals), 1) if vals else None
+    return round(statistics.median(vals), nd) if vals else None
+
+
+def mean(vals, nd=1):
+    vals = [v for v in vals if v is not None]
+    return round(statistics.mean(vals), nd) if vals else None
 
 
 def fmt(v, suffix=""):
@@ -38,129 +38,178 @@ def think_tokens(r):
     return v or 0
 
 
+def load_runs():
+    """model -> lang -> Liste der Läufe (sortiert nach Laufnummer)."""
+    data = {}
+    for lang in LANGS:
+        for p in sorted(glob.glob(os.path.join(ROOT, "results", lang, "run*", "*.json"))):
+            r = json.load(open(p))
+            r["_n"] = int(os.path.basename(os.path.dirname(p))[3:])
+            data.setdefault(r["model"], {}).setdefault(lang, []).append(r)
+    for m in data:
+        for lang in data[m]:
+            data[m][lang].sort(key=lambda r: r["_n"])
+    return data
+
+
 def main():
-    os.makedirs(os.path.join(OUT, "geschichten"), exist_ok=True)
-    data = load()
-    bew = json.load(open(os.path.join(ROOT, "bewertung.json")))
-    meta = bew.pop("_meta", {})
-    info = json.load(open(os.path.join(ROOT, "models.json")))  # Server-ID -> voller Hugging-Face-Name
+    data = load_runs()
+    info = jload(os.path.join(ROOT, "models.json"), {})
+    meta = jload(os.path.join(ROOT, "bewertung", "meta.json"), {})
+    bew = {lang: jload(os.path.join(ROOT, "bewertung", f"{lang}.json"), {}) for lang in LANGS}
+    failed = [jload(p) for p in sorted(glob.glob(os.path.join(ROOT, "results", "fehler", "*.json")))]
+    failed = [f for f in failed if f["model"] not in data]
 
-    rows = []
-    for model, runs in data.items():
-        ok = [r for r in runs if "error" not in r]
-        b = bew.get(model, {})
-        rows.append({
-            "model": model,
-            "runs": runs,
-            "n": len(ok),
-            "tok_s": med([r.get("tok_per_s") for r in ok]),
-            "tok_s_all": [r.get("tok_per_s") for r in ok],
-            "ttft": med([r.get("ttft_s") for r in ok]),
-            "total": med([r.get("total_s") for r in ok]),
-            "load": med([r.get("load_s") for r in ok]),
-            "words": med([r.get("words") for r in ok]),
-            "think": med([think_tokens(r) for r in ok]),
-            "wps": med([round(r["words"] / r["total_s"], 1) for r in ok if r.get("total_s") and r.get("words")]),
-            "note": b.get("note"),
-            "kurz": b.get("kurz", ""),
-            "fehler": b.get("fehler", []),
-            "staerken": b.get("staerken", []),
-            "hinweis": b.get("hinweis", ""),
-        })
-
-    by_speed = sorted(rows, key=lambda r: -(r["wps"] or 0))
-    by_note = sorted(rows, key=lambda r: (r["note"] if r["note"] is not None else 9, -(r["wps"] or 0)))
+    if os.path.isdir(OUT):
+        shutil.rmtree(OUT)
+    for lang in LANGS:
+        os.makedirs(os.path.join(OUT, "geschichten", lang), exist_ok=True)
 
     def full(m):
         return (info.get(m) or {}).get("display_name") or m
 
-    def link(m):
-        """Voller Hugging-Face-Name als Link zur Modellseite."""
-        return f"[{full(m)}](https://huggingface.co/{full(m)})"
+    def hf(m):
+        return (info.get(m) or {}).get("hf_repo") or full(m)
 
-    def story(m, prefix=""):
-        return f"[Text]({prefix}geschichten/{m}.md)"
+    def link(m):
+        """Voller Name als Link zur Hugging-Face-Seite."""
+        return f"[{full(m)}](https://huggingface.co/{hf(m)})"
 
     def size(m):
         return ((info.get(m) or {}).get("estimated_size_formatted") or "–").replace(".", ",")
 
-    # ---------- geschwindigkeit.md ----------
-    L = ["# Geschwindigkeit", "",
-         "Sortiert nach **Wörtern pro Sekunde** (fertiger, sichtbarer Text geteilt durch die Gesamtzeit der Antwort). "
-         "Das ist die Zahl, die man beim Warten spürt: Denk-Token (Reasoning) kosten Zeit, liefern aber keinen Text.",
-         "",
-         "| # | Modell (Hugging Face) | Größe | Wörter/s | Token/s | Gesamtzeit | Zeit bis 1. Token | Denk-Token | Wörter | Ladezeit | Läufe |",
-         "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
-    for i, r in enumerate(by_speed, 1):
-        L.append(f"| {i} | {link(r['model'])} | {size(r['model'])} | {fmt(r['wps'])} | {fmt(r['tok_s'])} | {fmt(r['total'], ' s')} | "
-                 f"{fmt(r['ttft'], ' s')} | {fmt(int(r['think']) if r['think'] is not None else None)} | "
-                 f"{fmt(int(r['words']) if r['words'] is not None else None)} | {fmt(r['load'], ' s')} | {r['n']} |")
-    L += ["", "Werte sind der Median über die Läufe. Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen "
-          "und nicht in der Gesamtzeit enthalten.", "", "## Einzelläufe (Token/s)", "",
-          "| Modell | " + " | ".join(f"Lauf {i+1}" for i in range(max(len(r['runs']) for r in rows))) + " |",
-          "|---|" + "---:|" * max(len(r['runs']) for r in rows)]
-    nmax = max(len(r["runs"]) for r in rows)
-    for r in by_speed:
-        cells = []
-        for run in r["runs"]:
-            cells.append("Fehler" if "error" in run else f"{fmt(run.get('tok_per_s'))} ({fmt(run.get('total_s'), ' s')})")
-        cells += ["–"] * (nmax - len(cells))
-        L.append(f"| {link(r['model'])} | " + " | ".join(cells) + " |")
-    if meta.get("speed_hinweise"):
-        L += ["", "## Anmerkungen", ""] + [f"- {h}" for h in meta["speed_hinweise"]]
-    open(os.path.join(OUT, "geschwindigkeit.md"), "w").write("\n".join(L) + "\n")
+    def ok_runs(m, lang=None):
+        langs = [lang] if lang else list(LANGS)
+        return [r for l in langs for r in data[m].get(l, []) if "error" not in r]
 
-    # ---------- deutsch-qualitaet.md ----------
-    L = ["# Deutsch-Qualität", "",
-         meta.get("methode", ""), "",
-         "| # | Modell (Hugging Face) | Note | Kurzurteil | Geschichte |", "|---|---|:---:|---|---|"]
-    for i, r in enumerate(by_note, 1):
-        L.append(f"| {i} | {link(r['model'])} | {fmt(r['note'])} | {r['kurz']} | {story(r['model'])} |")
-    L += ["", "Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.", ""]
-    for r in by_note:
-        L += [f"## {full(r['model'])} – Note {fmt(r['note'])}", "",
-              f"{link(r['model'])} · {story(r['model'])}", "", r["kurz"], ""]
-        if r["staerken"]:
-            L += ["**Stärken**", ""] + [f"- {s}" for s in r["staerken"]] + [""]
-        if r["fehler"]:
-            L += ["**Gefundene Fehler**", ""] + [f"- {s}" for s in r["fehler"]] + [""]
-        if r["hinweis"]:
-            L += [f"*{r['hinweis']}*", ""]
-    open(os.path.join(OUT, "deutsch-qualitaet.md"), "w").write("\n".join(L) + "\n")
+    def wps(r):
+        return r["words"] / r["total_s"] if r.get("total_s") else None
 
-    # ---------- geschichten/<model>.md ----------
-    for r in rows:
-        L = [f"# {full(r['model'])}", "",
-             f"Hugging Face: {link(r['model'])} · Größe: {size(r['model'])} · Name auf dem Server: `{r['model']}`", "",
-             f"Deutsch-Note: **{fmt(r['note'])}** · Wörter/s: **{fmt(r['wps'])}** · Token/s: **{fmt(r['tok_s'])}**", ""]
-        for i, run in enumerate(r["runs"], 1):
-            L += [f"## Lauf {i}", ""]
-            if "error" in run:
-                L += [f"Fehler: `{run['error']}`", ""]
-                continue
-            L += [f"Seed {run.get('seed', 42)} · {fmt(run.get('tok_per_s'))} Token/s · {fmt(run.get('total_s'))} s gesamt · "
-                  f"{run.get('completion_tokens')} Token (davon {think_tokens(run)} Denk-Token) · "
-                  f"{run.get('words')} Wörter · Ende: `{run.get('finish')}`", ""]
-            text = (run.get("text") or "").strip()
-            L += [("> " + text.replace("\n", "\n> ")) if text else "*(kein sichtbarer Text)*", ""]
-        open(os.path.join(OUT, "geschichten", r["model"] + ".md"), "w").write("\n".join(L) + "\n")
+    def note(m, lang):
+        return (bew[lang].get(m) or {}).get("note")
+
+    rows = []
+    for m in data:
+        runs = ok_runs(m)
+        notes = {l: note(m, l) for l in LANGS}
+        have = [v for v in notes.values() if v is not None]
+        rows.append({
+            "model": m, "n": len(runs),
+            "tok_s": med([r.get("tok_per_s") for r in runs]),
+            "wps": med([wps(r) for r in runs]),
+            "total": med([r.get("total_s") for r in runs]),
+            "ttft": med([r.get("ttft_s") for r in runs], 2),
+            "think": med([think_tokens(r) for r in runs], 0),
+            "load": med([r.get("load_s") for r in runs]),
+            "notes": notes,
+            "avg": mean(have, 2) if len(have) == len(LANGS) else None,
+            "excluded": (meta.get("ausgeschlossen") or {}).get(m),
+        })
+    active = [r for r in rows if not r["excluded"]]
+    by_speed = sorted(active, key=lambda r: -(r["wps"] or 0))
+    by_avg = sorted(active, key=lambda r: (r["avg"] if r["avg"] is not None else 9, -(r["wps"] or 0)))
+
+    def write(name, lines):
+        with open(os.path.join(OUT, name), "w") as f:
+            f.write("\n".join(lines) + "\n")
 
     # ---------- README.md ----------
-    L = ["# gemma-4 im Deutsch-Test: „Das Geheimnis der silbernen Taschenuhr“", ""]
-    L += meta.get("fazit", []) + [""]
-    L += ["## Gesamtübersicht", "",
-          "| Modell (Hugging Face) | Größe | Deutsch-Note | Wörter/s | Token/s | Gesamtzeit | Kurzurteil | Geschichte |",
-          "|---|---:|:---:|---:|---:|---:|---|---|"]
-    for r in by_note:
-        L.append(f"| {link(r['model'])} | {size(r['model'])} | {fmt(r['note'])} | {fmt(r['wps'])} | {fmt(r['tok_s'])} | "
-                 f"{fmt(r['total'], ' s')} | {r['kurz']} | {story(r['model'])} |")
-    L += ["", "## Berichte", "",
-          "- [Deutsch-Qualität](deutsch-qualitaet.md): Noten und gefundene Fehler je Modell",
-          "- [Geschwindigkeit](geschwindigkeit.md): Token/s, Wörter/s, Gesamtzeit, Einzelläufe",
-          "- [Geschichten](geschichten/): alle erzeugten Texte im Wortlaut", "",
+    L = ["# Lokale Modelle im Sprachtest: „Das Geheimnis der silbernen Taschenuhr“", ""]
+    L += meta.get("fazit", []) + ["", "## Gesamtübersicht", "",
+          "Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkeit als Median über alle Läufe.", "",
+          "| Modell (Hugging Face) | Größe | " + " | ".join(LANGS.values()) + " | Ø Note | Wörter/s | Token/s | Zeit je Geschichte |",
+          "|---|---:|" + ":---:|" * len(LANGS) + ":---:|---:|---:|---:|"]
+    for r in by_avg:
+        L.append(f"| {link(r['model'])} | {size(r['model'])} | " + " | ".join(fmt(r["notes"][l]) for l in LANGS) +
+                 f" | **{fmt(r['avg'])}** | {fmt(r['wps'])} | {fmt(r['tok_s'])} | {fmt(r['total'], ' s')} |")
+    excl = [r for r in rows if r["excluded"]]
+    if excl or failed:
+        L += ["", "## Nicht gewertet", ""]
+        L += [f"- {link(r['model'])} ({size(r['model'])}): {r['excluded']}" for r in excl]
+        L += [f"- {link(f['model'])}: ließ sich auf dem Server nicht starten (`{f['error'][:160]}`)" for f in failed]
+    L += ["", "## Berichte", ""]
+    L += [f"- [{LANGS[l]}]({FILES[l]}.md): Noten und gefundene Fehler je Modell" for l in LANGS]
+    L += ["- [Geschwindigkeit](geschwindigkeit.md): Token/s, Wörter/s, Zeit je Geschichte, Denk-Token",
+          "- [Geschichten](geschichten/): alle erzeugten Texte im Wortlaut, nach Sprache", "",
           "## Testaufbau", ""] + [f"- {s}" for s in meta.get("aufbau", [])]
-    open(os.path.join(OUT, "README.md"), "w").write("\n".join(L) + "\n")
-    print("Berichte geschrieben nach", OUT)
+    write("README.md", L)
+
+    # ---------- geschwindigkeit.md ----------
+    L = ["# Geschwindigkeit", "",
+         "Sortiert nach **Wörtern pro Sekunde**: sichtbarer Text geteilt durch die gesamte Antwortzeit. "
+         "Das ist die Zahl, die man beim Warten spürt, denn Denk-Token (Reasoning) kosten Zeit, liefern aber keinen Text. "
+         "Alle Werte sind Mediane über alle Läufe und Sprachen.", "",
+         "| # | Modell (Hugging Face) | Größe | Wörter/s | Token/s | Zeit je Geschichte | Zeit bis 1. Token | Denk-Token | Ladezeit | Läufe |",
+         "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for i, r in enumerate(by_speed, 1):
+        L.append(f"| {i} | {link(r['model'])} | {size(r['model'])} | {fmt(r['wps'])} | {fmt(r['tok_s'])} | {fmt(r['total'], ' s')} | "
+                 f"{fmt(r['ttft'], ' s')} | {fmt(int(r['think']) if r['think'] is not None else None)} | {fmt(r['load'], ' s')} | {r['n']} |")
+    L += ["", "Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in der Zeit je Geschichte enthalten.", "",
+          "## Token pro Sekunde je Sprache", "",
+          "| Modell | " + " | ".join(LANGS.values()) + " | Spanne aller Läufe |", "|---|" + "---:|" * (len(LANGS) + 1)]
+    for r in by_speed:
+        m = r["model"]
+        allv = [x.get("tok_per_s") for x in ok_runs(m) if x.get("tok_per_s")]
+        span = f"{fmt(min(allv))} – {fmt(max(allv))}" if allv else "–"
+        L.append(f"| {link(m)} | " + " | ".join(fmt(med([x.get('tok_per_s') for x in ok_runs(m, l)])) for l in LANGS) + f" | {span} |")
+    L += ["", "## Wörter pro Sekunde je Sprache", "",
+          "| Modell | " + " | ".join(LANGS.values()) + " |", "|---|" + "---:|" * len(LANGS)]
+    for r in by_speed:
+        m = r["model"]
+        L.append(f"| {link(m)} | " + " | ".join(fmt(med([wps(x) for x in ok_runs(m, l)])) for l in LANGS) + " |")
+    if meta.get("speed_hinweise"):
+        L += ["", "## Anmerkungen", ""] + [f"- {h}" for h in meta["speed_hinweise"]]
+    write("geschwindigkeit.md", L)
+
+    # ---------- <sprache>.md ----------
+    for lang, name in LANGS.items():
+        b = bew[lang]
+        ranked = sorted([r for r in rows if lang in data[r["model"]]],
+                        key=lambda r: (note(r["model"], lang) if note(r["model"], lang) is not None else 9, -(r["wps"] or 0)))
+        L = [f"# {name}", "", (meta.get("methode") or ""), "",
+             "| # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |", "|---|---|:---:|---|---:|---|"]
+        for i, r in enumerate(ranked, 1):
+            m = r["model"]
+            e = b.get(m) or {}
+            w = med([wps(x) for x in ok_runs(m, lang)])
+            L.append(f"| {i} | {link(m)} | {fmt(e.get('note'))} | {e.get('kurz', '')} | {fmt(w)} | [Texte](geschichten/{lang}/{m}.md) |")
+        L += ["", "Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.", ""]
+        for r in ranked:
+            m = r["model"]
+            e = b.get(m)
+            if not e:
+                continue
+            L += [f"## {full(m)} – Note {fmt(e.get('note'))}", "", f"{link(m)} · [Texte](geschichten/{lang}/{m}.md)", "", e.get("kurz", ""), ""]
+            if e.get("noten_laeufe"):
+                L += ["Einzelnoten der Läufe: " + " / ".join(fmt(x) for x in e["noten_laeufe"]), ""]
+            if e.get("staerken"):
+                L += ["**Stärken**", ""] + [f"- {s}" for s in e["staerken"]] + [""]
+            if e.get("fehler"):
+                L += ["**Gefundene Fehler**", ""] + [f"- {s}" for s in e["fehler"]] + [""]
+            if e.get("hinweis"):
+                L += [f"*{e['hinweis']}*", ""]
+        write(f"{FILES[lang]}.md", L)
+
+    # ---------- geschichten/<sprache>/<modell>.md ----------
+    for m in data:
+        for lang, runs in data[m].items():
+            L = [f"# {full(m)} – {LANGS[lang]}", "",
+                 f"Hugging Face: {link(m)} · Größe: {size(m)} · Name auf dem Server: `{m}`", "",
+                 f"Note {LANGS[lang]}: **{fmt(note(m, lang))}**", ""]
+            for r in runs:
+                L += [f"## Lauf {r['_n']}", ""]
+                if "error" in r:
+                    L += [f"Fehler: `{r['error']}`", ""]
+                    continue
+                L += [f"Seed {r.get('seed', 41 + r['_n'])} · {fmt(r.get('tok_per_s'))} Token/s · {fmt(r.get('total_s'))} s gesamt · "
+                      f"{r.get('completion_tokens')} Token (davon {think_tokens(r)} Denk-Token) · {r.get('words')} Wörter · Ende: `{r.get('finish')}`", ""]
+                text = (r.get("text") or "").strip()
+                if len(text) > 6000:
+                    text = text[:6000] + " […gekürzt]"
+                L += [("> " + text.replace("\n", "\n> ")) if text else "*(kein sichtbarer Text)*", ""]
+            write(os.path.join("geschichten", lang, m + ".md"), L)
+
+    print(f"Berichte geschrieben nach {OUT}: {len(data)} Modelle, {sum(r['n'] for r in rows)} Läufe")
 
 
 if __name__ == "__main__":

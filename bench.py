@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""Benchmark lokaler Modelle auf einem OpenAI-kompatiblen Server (oMLX):
+Geschwindigkeit und Textqualität in mehreren Sprachen, mehrere Läufe je Sprache.
+
+Ergebnisse: results/<sprache>/run<n>/<modell>.json (+ .md mit dem Text).
+Vorhandene, vollständige Ergebnisse werden übersprungen (Fortsetzen möglich).
+"""
+import json
+import os
+import sys
+import time
+import urllib.request
+
+BASE = os.environ.get("LLM_BASE", "http://localhost:8000/v1")
+KEY = os.environ.get("LLM_KEY", "")  # API-Key per Umgebungsvariable, nicht im Repo
+ROOT = os.path.dirname(os.path.abspath(__file__))
+RUNS = int(os.environ.get("RUNS", "3"))
+MAX_TOKENS = int(os.environ.get("MAX_TOKENS", "4000"))
+SEED0 = 42  # Lauf n nutzt Seed 41 + n
+
+PROMPTS = {
+    "de": "Schreibe eine Kurzgeschichte auf Deutsch mit dem Titel "
+          "„Das Geheimnis der silbernen Taschenuhr“. Umfang: etwa 500 bis 600 Wörter. "
+          "Gib nur die Geschichte aus, ohne Vorbemerkung oder Kommentar.",
+    "en": "Write a short story in English titled "
+          "“The Secret of the Silver Pocket Watch”. Length: about 500 to 600 words. "
+          "Output only the story, without any preface or commentary.",
+    "it": "Scrivi un racconto breve in italiano dal titolo "
+          "«Il segreto dell’orologio da taschino d’argento». Lunghezza: circa 500-600 parole. "
+          "Scrivi soltanto il racconto, senza premesse né commenti.",
+    "fr": "Écris une nouvelle en français intitulée "
+          "« Le Secret de la montre à gousset en argent ». Longueur : environ 500 à 600 mots. "
+          "Ne donne que le récit, sans préambule ni commentaire.",
+    "es": "Escribe un cuento breve en español titulado "
+          "«El secreto del reloj de bolsillo de plata». Extensión: unas 500 a 600 palabras. "
+          "Escribe únicamente el cuento, sin introducción ni comentarios.",
+}
+LANGS = [l for l in os.environ.get("LANGS", "de,en,it,fr,es").split(",") if l]
+
+
+def req(path, body=None, timeout=900):
+    r = urllib.request.Request(
+        BASE + path,
+        data=json.dumps(body).encode() if body else None,
+        headers={"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"},
+    )
+    return urllib.request.urlopen(r, timeout=timeout)
+
+
+def errtext(e):
+    body = e.read().decode("utf-8", "replace")[:500] if hasattr(e, "read") else ""
+    return f"{e} {body}".strip()
+
+
+def load(model):
+    """Mini-Anfrage, damit das Modell geladen ist und die Ladezeit nicht in die Messung fällt."""
+    t0 = time.time()
+    req("/chat/completions", {
+        "model": model, "max_tokens": 1,
+        "messages": [{"role": "user", "content": "Hallo"}],
+    }).read()
+    return round(time.time() - t0, 1)
+
+
+def generate(model, lang, seed):
+    body = {
+        "model": model, "max_tokens": MAX_TOKENS, "temperature": 0.7, "seed": seed,
+        "stream": True, "stream_options": {"include_usage": True},
+        "messages": [{"role": "user", "content": PROMPTS[lang]}],
+    }
+    t0 = time.time()
+    first = None
+    text, reasoning, usage, finish = [], [], None, None
+    for raw in req("/chat/completions", body):
+        line = raw.decode("utf-8", "replace").strip()
+        if not line.startswith("data:"):
+            continue
+        data = line[5:].strip()
+        if data == "[DONE]":
+            break
+        ev = json.loads(data)
+        if ev.get("usage"):
+            usage = ev["usage"]
+        for ch in ev.get("choices", []):
+            d = ch.get("delta", {})
+            piece = d.get("content") or ""
+            rpiece = d.get("reasoning_content") or d.get("reasoning") or ""
+            if (piece or rpiece) and first is None:
+                first = time.time()
+            text.append(piece)
+            reasoning.append(rpiece)
+            finish = ch.get("finish_reason") or finish
+    end = time.time()
+    text, reasoning = "".join(text), "".join(reasoning)
+    ctoks = (usage or {}).get("completion_tokens")
+    gen_s = end - (first or t0)
+    return {
+        "model": model,
+        "lang": lang,
+        "seed": seed,
+        "max_tokens": MAX_TOKENS,
+        "ttft_s": round((first or end) - t0, 2),
+        "total_s": round(end - t0, 1),
+        "completion_tokens": ctoks,
+        "reasoning_tokens": ((usage or {}).get("completion_tokens_details") or {}).get("reasoning_tokens"),
+        "tok_per_s": round(ctoks / gen_s, 1) if ctoks and gen_s > 0 else None,
+        "words": len(text.split()),
+        "finish": finish,
+        "usage": usage,
+        "text": text,
+        "reasoning": reasoning,
+    }
+
+
+def done(path):
+    """Ergebnis vorhanden und vollständig (kein Fehler, nicht am alten Token-Limit abgeschnitten)?"""
+    if not os.path.exists(path):
+        return False
+    r = json.load(open(path))
+    if "error" in r:
+        return False
+    return not (r.get("finish") == "length" and r.get("max_tokens", 1500) < MAX_TOKENS)
+
+
+def main():
+    if not KEY:
+        sys.exit("Bitte LLM_KEY setzen (API-Key des Servers).")
+    models = sys.argv[1:] or sorted(
+        m["id"] for m in json.load(req("/models"))["data"] if "gemma-4" in m["id"].lower()
+    )
+    for m in models:
+        todo = [(l, n) for l in LANGS for n in range(1, RUNS + 1)
+                if not done(os.path.join(ROOT, "results", l, f"run{n}", m + ".json"))]
+        print(f"== {m}: {len(todo)} Läufe offen", flush=True)
+        if not todo:
+            continue
+        try:
+            load_s = load(m)
+        except Exception as e:  # noqa: BLE001
+            print("   FEHLER beim Laden:", errtext(e), flush=True)
+            os.makedirs(os.path.join(ROOT, "results", "fehler"), exist_ok=True)
+            with open(os.path.join(ROOT, "results", "fehler", m + ".json"), "w") as f:
+                json.dump({"model": m, "error": errtext(e)}, f, ensure_ascii=False, indent=2)
+            continue
+        print(f"   geladen in {load_s}s", flush=True)
+        for lang, n in todo:
+            out = os.path.join(ROOT, "results", lang, f"run{n}")
+            os.makedirs(out, exist_ok=True)
+            try:
+                r = generate(m, lang, SEED0 + n - 1)
+                r["load_s"] = load_s
+            except Exception as e:  # noqa: BLE001
+                r = {"model": m, "lang": lang, "error": errtext(e)}
+                print(f"   {lang} run{n} FEHLER: {r['error']}", flush=True)
+            else:
+                print(f"   {lang} run{n} | {r['tok_per_s']} tok/s | {r['total_s']}s | {r['completion_tokens']} tok "
+                      f"(denk {r['reasoning_tokens'] or 0}) | {r['words']} Wörter | finish={r['finish']}", flush=True)
+                with open(os.path.join(out, m + ".md"), "w") as f:
+                    f.write(r["text"])
+            with open(os.path.join(out, m + ".json"), "w") as f:
+                json.dump(r, f, ensure_ascii=False, indent=2)
+
+
+if __name__ == "__main__":
+    main()
