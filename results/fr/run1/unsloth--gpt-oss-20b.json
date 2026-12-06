@@ -1,0 +1,5 @@
+{
+  "model": "unsloth--gpt-oss-20b",
+  "lang": "fr",
+  "error": "HTTP Error 400: Bad Request {\n    \"error\": {\n        \"message\": \"Failed to load model \\\"unsloth/gpt-oss-20b\\\". Error: Engine protocol startup was aborted.\",\n        \"type\": \"invalid_request_error\",\n        \"param\": \"model\",\n        \"code\": null\n    }\n}"
+}

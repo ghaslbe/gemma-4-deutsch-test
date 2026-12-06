@@ -1,0 +1,5 @@
+{
+  "model": "unsloth--gpt-oss-20b",
+  "lang": "de",
+  "error": "Antwort unvollständig (Stream brach ab)"
+}

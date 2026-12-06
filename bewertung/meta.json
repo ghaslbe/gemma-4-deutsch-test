@@ -1,5 +1,7 @@
 {
   "fazit": [
+    "> **Nachtrag läuft:** Die gpt-oss-Modelle und phi-4 (GGUF) werden gerade über LM Studio nachgemessen. Sie stehen schon in den Tabellen, aber noch ohne Noten und teils mit unvollständigen Läufen. Ihre Geschwindigkeit ist nur eingeschränkt vergleichbar: anderer Server, und auf dem Rechner lief während der Messung parallel ein weiteres Programm.",
+    "",
     "Neun lokale Modelle (acht gemma-4-Varianten und Phi-4) haben dieselbe Kurzgeschichte in fünf Sprachen geschrieben, je dreimal. Gemessen wurde die Geschwindigkeit, benotet wurde die Sprache.",
     "",
     "## Ergebnis",
@@ -35,10 +37,10 @@
   "nicht_startbar": "liegt als GGUF-Datei vor; oMLX führt nur MLX-Modelle aus und hat das Laden abgelehnt. Nicht getestet.",
   "ohne_daten": {
     "gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine": "auf Wunsch ausgelassen. Es ist das langsamste Modell im Feld (in einem verworfenen Vorlauf über zwei Minuten je Geschichte); im endgültigen Durchgang wurde es nicht mehr gemessen.",
-    "lmstudio-community--gpt-oss-20b": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Ein Test über LM Studio wurde begonnen, aber abgebrochen, weil dort parallel ein anderes Modell geladen wurde. Noch nicht getestet.",
-    "unsloth--gpt-oss-20b": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Ein Test über LM Studio wurde begonnen, aber abgebrochen, weil dort parallel ein anderes Modell geladen wurde. Noch nicht getestet.",
-    "openai--gpt-oss-120b": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Ein Test über LM Studio wurde begonnen, aber abgebrochen, weil dort parallel ein anderes Modell geladen wurde. Noch nicht getestet.",
-    "openai-gpt-oss-20b-light-uncensored-neo-imatrix": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Ein Test über LM Studio wurde begonnen, aber abgebrochen, weil dort parallel ein anderes Modell geladen wurde. Noch nicht getestet.",
-    "phi-4": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Ein Test über LM Studio wurde begonnen, aber abgebrochen, weil dort parallel ein anderes Modell geladen wurde. Noch nicht getestet."
+    "lmstudio-community--gpt-oss-20b": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus.",
+    "unsloth--gpt-oss-20b": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus.",
+    "openai--gpt-oss-120b": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus.",
+    "openai-gpt-oss-20b-light-uncensored-neo-imatrix": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus.",
+    "phi-4": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus."
   }
 }

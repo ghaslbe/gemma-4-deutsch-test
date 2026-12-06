@@ -1,0 +1,19 @@
+Dans le quartier vieux comme le temps, sous les pavés usés et les vieilles façades aux volets grinçants, se trouvait la petite boutique de M. Lemoine, marchand d'antiquités. Les vitraux colorés filtraient la lumière qui baignait l'intérieur d’une atmosphère de poussière d’antan. Parmi les étagères remplies de coffrets en bois, de pendules à cloche et de reliques militaires, un objet se démarquait par son éclat discret : une montre à gousset entièrement recouverte d'argent poli.
+
+C'était un jeudi d'automne quand Claire, bibliothécaire passionnée de l'histoire locale, décida de traverser la boutique pour chercher des pièces rares pour son prochain livre. Elle s'arrêta devant le vitrail représentant un vieil homme tenant une montre à gousset, et ce qu’elle vit à l'intérieur de la vitrines lui fit frissonner d’excitation.
+
+« Mademoiselle, cette pièce est un véritable trésor », dit M. Lemoine en la voyant s'approcher. « C’est la montre que le capitaine Henri Moreau portait lors de son expédition dans les Caraïbes. On raconte qu’elle ne cesse jamais de tourner, même lorsqu’on la retire du poignet. »
+
+Claire, fascinée par l’histoire, demanda le prix. M. Lemoine lui proposa un échange : la montre contre une vieille boîte en fer-blanc contenant des cartes anciennes que Claire avait trouvé dans les archives municipales. Elle accepta volontiers, pensant déjà à l’étrange contraste entre ces deux objets.
+
+De retour chez elle, Claire décida de nettoyer délicatement la montre à l'aide d'un chiffon doux. À mesure qu’elle polissait le métal, un petit gravure apparut sur le boîtier : « Le temps est une rivière ; celui qui ne suit pas son cours se perd dans l'oubli. » Intriguée, elle décida de faire appel à son ami, le professeur Gérard, spécialiste en horlogerie ancienne.
+
+Le lendemain, le professeur Gérard examina la montre sous sa loupe d’ingénieur. « Ce que je vois ici dépasse la simple mécanique », dit-il. Il remarqua un petit compartiment secret dans la partie arrière de l'armoire de la montre. À l'aide d'un tournevis fin, il ouvrit l'encoche et découvrit une petite boîte métallique contenant un carnet de notes au fil de pages jaunies.
+
+« Ce carnet a été écrit par le capitaine Moreau lui-même », expliqua Gérard. « Il détaille non seulement ses voyages, mais aussi une série d'énigmes mathématiques qui semblent liées à l'horloge. » Claire lut les premières lignes : « Si je peux arrêter le temps un instant, peut‑être que je pourrai changer ce qui a été écrit. Ce soir, la montre s'arrêtera à 13h47, alors que le soleil se lèvera sur l'île de Saint‑Pierre. Je t’ai laissé cette clé pour que tu puisses ouvrir les secrets du destin. » 
+
+La prochaine journée d’automne arriva, et Claire, munie de son carnet, suivit les instructions du capitaine. Elle attacha la montre à un fil de soie fin, la suspendant au plafond de sa chambre. Le soleil se leva sur l'île de Saint‑Pierre, mais dans son appartement, le temps semblait figé. Soudain, le cadran indiquait 13h47 et les aiguilles se mirent à tourner lentement comme si elles étaient en train d’être remises en mouvement.
+
+Un bruit sourd résonna derrière la vitrine du salon de M. Lemoine. Claire sentit un frisson parcourir son échine. Elle comprit alors que le secret de la montre ne résidait pas seulement dans ses mécanismes, mais dans son pouvoir de relier les moments. Le capitaine Moreau avait laissé une porte vers l'avenir, à travers laquelle chaque lecteur pouvait se projeter en contemplant des vies possibles.
+
+Claire décida alors d’écrire un livre intitulé « Le Secret de la montre à gousset en argent ». Elle y raconta comment le temps peut être à la fois prisonnier et libérateur. Et, lorsqu’elle referma le dernier chapitre, elle sentit une légère vibration sous ses doigts, comme si les aiguilles de la montre continuait d’inspirer l’histoire même après qu’elle ait été écrite.

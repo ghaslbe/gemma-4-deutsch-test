@@ -1,5 +1,7 @@
 # Lokale Modelle im Sprachtest: „Das Geheimnis der silbernen Taschenuhr“
 
+> **Nachtrag läuft:** Die gpt-oss-Modelle und phi-4 (GGUF) werden gerade über LM Studio nachgemessen. Sie stehen schon in den Tabellen, aber noch ohne Noten und teils mit unvollständigen Läufen. Ihre Geschwindigkeit ist nur eingeschränkt vergleichbar: anderer Server, und auf dem Rechner lief während der Messung parallel ein weiteres Programm.
+
 Neun lokale Modelle (acht gemma-4-Varianten und Phi-4) haben dieselbe Kurzgeschichte in fünf Sprachen geschrieben, je dreimal. Gemessen wurde die Geschwindigkeit, benotet wurde die Sprache.
 
 ## Ergebnis
@@ -28,16 +30,16 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | oMLX | 15,44 GB | 2,0 | 2,8 | 1,3 | 1,5 | 1,2 | **1,76** | 25,0 | 121,9 | 21,2 s |
 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | oMLX | 14,23 GB | 2,3 | 2,0 | 1,8 | 2,3 | 2,3 | **2,14** | 84,9 | 135,5 | 6,2 s |
 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | oMLX | 8,06 GB | 2,3 | 1,2 | 1,7 | 4,8 | 2,8 | **2,56** | 7,6 | 58,0 | 69,1 s |
+| [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | LM Studio | 10,82 GB | – | – | – | – | – | **–** | 62,6 | 147,8 | 9,1 s |
+| [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | LM Studio | 11,28 GB | – | – | – | – | – | **–** | 57,2 | 112,0 | 10,9 s |
 
 ## Nicht gewertet
 
 - [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) (14,51 GB): Basismodell ohne Instruktions-Training („-it“ fehlt im Namen). Es lieferte in zwei deutschen Probeläufen nur Wortsalat und wurde nicht weiter getestet.
 - [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) (27,39 GB): auf Wunsch ausgelassen. Es ist das langsamste Modell im Feld (in einem verworfenen Vorlauf über zwei Minuten je Geschichte); im endgültigen Durchgang wurde es nicht mehr gemessen.
-- [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) (11,28 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Ein Test über LM Studio wurde begonnen, aber abgebrochen, weil dort parallel ein anderes Modell geladen wurde. Noch nicht getestet.
-- [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) (10,82 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Ein Test über LM Studio wurde begonnen, aber abgebrochen, weil dort parallel ein anderes Modell geladen wurde. Noch nicht getestet.
-- [lmstudio-community/gpt-oss-120b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-120b-GGUF) (59,03 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Ein Test über LM Studio wurde begonnen, aber abgebrochen, weil dort parallel ein anderes Modell geladen wurde. Noch nicht getestet.
-- DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) (14,82 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Ein Test über LM Studio wurde begonnen, aber abgebrochen, weil dort parallel ein anderes Modell geladen wurde. Noch nicht getestet.
-- [lmstudio-community/phi-4-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/phi-4-GGUF) (8,43 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Ein Test über LM Studio wurde begonnen, aber abgebrochen, weil dort parallel ein anderes Modell geladen wurde. Noch nicht getestet.
+- [lmstudio-community/gpt-oss-120b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-120b-GGUF) (59,03 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus.
+- DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) (14,82 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus.
+- [lmstudio-community/phi-4-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/phi-4-GGUF) (8,43 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus.
 
 ## Berichte
 
