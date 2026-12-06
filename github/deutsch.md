@@ -13,10 +13,10 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 7 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 2,3 | Je Geschichte im Schnitt 1,7 harte und 3,0 weiche Fehler; 2 von 3 Texten abgeschnitten | 8,1 | [Texte](geschichten/de/Phi-4-reasoning-plus-MLX-4bit.md) |
 | 8 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 2,5 | Je Geschichte im Schnitt 2,7 harte und 2,7 weiche Fehler | 59,4 | [Texte](geschichten/de/gemma-4-26B-A4B-it-MLX-8bit.md) |
 | 9 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 2,8 | Je Geschichte im Schnitt 2,0 harte und 5,0 weiche Fehler | 86,6 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
-| 10 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat | 25,8 | [Texte](geschichten/de/gemma-4-26b-a4b-mxfp4.md) |
-| 11 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | – |  | 59,8 | [Texte](geschichten/de/unsloth--gpt-oss-20b.md) |
-| 12 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | – |  | 56,2 | [Texte](geschichten/de/lmstudio-community--gpt-oss-20b.md) |
-| 13 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | – |  | 37,4 | [Texte](geschichten/de/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 10 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 3,0 | Je Geschichte im Schnitt 2,7 harte und 4,7 weiche Fehler; 1 von 3 Texten abgeschnitten | 56,2 | [Texte](geschichten/de/lmstudio-community--gpt-oss-20b.md) |
+| 11 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 4,0 | Je Geschichte im Schnitt 5,0 harte und 8,7 weiche Fehler | 59,8 | [Texte](geschichten/de/unsloth--gpt-oss-20b.md) |
+| 12 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,8 | Je Geschichte im Schnitt 13,7 harte und 7,0 weiche Fehler | 37,4 | [Texte](geschichten/de/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 13 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat | 25,8 | [Texte](geschichten/de/gemma-4-26b-a4b-mxfp4.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -245,6 +245,90 @@ Einzelnoten der Läufe: 2,5 / 3,0 / 3,0
 - „Elias setzte die Uhr in die Handfläche“ – Falsches Verb: „legte die Uhr in die Handfläche“.
 - „für eine Alterskrankheit des alten Mannes gehalten“ – Falsche Wortwahl: gemeint ist „Altersmarotte/Schrulle“; zudem Doppelung „Alters…/alten“.
 - „drückte vorsichtig auf den Drücker der Uhr“ – Störende Wiederholung „drückte … Drücker“.
+
+## lmstudio-community/gpt-oss-20b-GGUF (MXFP4) – Note 3,0
+
+[lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) · [Texte](geschichten/de/lmstudio-community--gpt-oss-20b.md)
+
+Je Geschichte im Schnitt 2,7 harte und 4,7 weiche Fehler; 1 von 3 Texten abgeschnitten
+
+Einzelnoten der Läufe: 3,0 / 3,0 / 3,0
+
+**Harte Fehler (Auswahl)**
+
+- „in ihrer Großmutter’s Schublade“ – Englischer Apostroph-Genitiv und falsche Fügung; richtig „in der Schublade ihrer Großmutter“.
+- „das filigrane Gravur eines Walfisches“ – Falsches Genus: „die filigrane Gravur“.
+- „dem leisen Ticken eines Taschengeldes“ – Falsches Wort: gemeint ist „einer Taschenuhr“.
+- „die immer an ihrer Nase herunterrutschte“ – Falsches Possessivpronomen: Bezug ist der Herr, also „seiner Nase“ (idiomatisch „die ihm immer von der Nase rutschte“).
+- „damit niemand sie stahlen“ – Falsche Verbform: „damit niemand sie stahl“ bzw. „stehlen konnte“.
+- „von der neugierigen Neffe Anna“ – Falsches Wort/Genus: „Neffe“ ist männlich; gemeint „von der neugierigen Nichte Anna“ (bzw. Enkelin).
+- „Sie drehte den Krone vorsichtig“ – Falsches Genus: „die Krone“.
+- „Wenn du die Zeit zurückkehrst“ – Falsches Verb: „zurückkehren“ ist intransitiv; richtig „zurückdrehst“.
+
+**Weiche Fehler (Auswahl)**
+
+- „einen leichten Klang, wenn man sie sanft an der Seite klopfte“ – Schiefe Konstruktion: Eine Uhr „trägt“ keinen Klang, und man klopft „an die Seite“; gemeint „und gab einen leisen Klang von sich, wenn man sanft an ihre Seite klopfte“.
+- „fiel die Schublade plötzlich auf“ – Falsches Verb: gemeint „sprang die Schublade plötzlich auf“ (oder „fiel ihr die Schublade auf“).
+- „der das Rätsel lüftet“ – Falsche Kollokation: Ein Rätsel „löst“ man, ein Geheimnis „lüftet“ man.
+- „Als die Sonne im Kellerlicht verblasste“ – Sinnfehler: Die Sonne verblasst nicht „im Kellerlicht“; gemeint etwa „Als das Licht im Keller verblasste“.
+- „mit einem filigranen Federstand“ – „Federstand“ ist kein Uhrenbegriff bzw. kein gebräuchliches Wort (kehrt später wieder); gemeint wohl „Federwerk“ oder „Krone“.
+- „Der Uhrzeitmesser“ – Pleonastische Wortbildung; „Der Zeitmesser“.
+
+## unsloth/gpt-oss-20b-GGUF (Q4_K_S) – Note 4,0
+
+[unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) · [Texte](geschichten/de/unsloth--gpt-oss-20b.md)
+
+Je Geschichte im Schnitt 5,0 harte und 8,7 weiche Fehler
+
+Einzelnoten der Läufe: 4,0 / 4,0 / 4,0
+
+**Harte Fehler (Auswahl)**
+
+- „ein kleiner, unbemerkt, mechanischer Zahnradkomplex“ – Fehlende Adjektivendung: „unbemerkter“ (besser ganz umformulieren, z. B. „ein kleines, verborgenes Räderwerk“).
+- „Ein leises Klicken erklingte“ – Falsche Verbform: Präteritum von „erklingen“ ist „erklang“.
+- „das zwischen den Zeiten öffnete“ – Fehlendes Reflexivpronomen: „das sich zwischen den Zeiten öffnete“.
+- „sondern das Schlüssel zu einer verlorenen Welt“ – Falsches Genus: „der Schlüssel“.
+- „während der Herbstlaub in goldenen Tönen glühte“ – Falsches Genus: „das Herbstlaub“.
+- „fast unzerstörlich glänzte“ – Nicht existierendes Wort; es gibt nur „unzerstörbar“ (hier zudem unpassend, gemeint wohl „makellos“).
+- „Emma konnte kaum glauben: Sie hatte“ – Fehlendes Objekt: „Emma konnte es kaum glauben“.
+- „Die Worte hallten wie Echo im Wind“ – Fehlender Artikel: „wie ein Echo im Wind“.
+
+**Weiche Fehler (Auswahl)**
+
+- „In einer verstaubten Antikladenhalle“ – Ungebräuchliche Wortbildung; gemeint „in einem verstaubten Antiquitätenladen“.
+- „von unermessbarer Bedeutung“ – Falsche Wortbildung; idiomatisch „von unermesslicher Bedeutung“.
+- „als alle bekannten Silberstäbe“ – Sinnwidriger Vergleich: Eine Uhr wird nicht mit „Silberstäben“ verglichen; gemeint etwa „als alles Silber, das er kannte“.
+- „Plötzlich öffnete sich ein winziger Schalter“ – Schiefe Wortwahl: Ein Schalter öffnet sich nicht; gemeint „eine winzige Klappe/Öffnung“.
+- „ließ die Tür hinter sich schließen“ – Unidiomatisch; „schloss die Tür hinter sich“ oder „ließ die Tür hinter sich zufallen“.
+- „Dort drang die Uhr an“ – Sinnloses Verb an dieser Stelle; gemeint wohl „Dort begann die Uhr zu leuchten/zu reagieren“.
+
+## DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) – Note 4,8
+
+DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) · [Texte](geschichten/de/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md)
+
+Je Geschichte im Schnitt 13,7 harte und 7,0 weiche Fehler
+
+Einzelnoten der Läufe: 4,5 / 5,0 / 5,0
+
+**Harte Fehler (Auswahl)**
+
+- „die silbrenne Taschenuhr“ – Nicht existierendes Wort (mehrfach); „silberne“.
+- „ihrer Großmutterin“ – Nicht existierendes Wort (durchgehend); „Großmutter“.
+- „Die Taschenuhr drehte langsam in die Richtung“ – Fehlendes Reflexivpronomen: „drehte sich langsam“.
+- „an den Ohrläufer“ – Nicht existierendes Wort; Sinn unklar.
+- „des alten Kronleuchtes“ – Falsche Form: „des alten Kronleuchters“.
+- „das Silbernengarten Taschenuhr“ – Wortsalat: nicht existierendes „Silbernengarten“ und falsches Genus; gemeint „die silberne Taschenuhr“.
+- „mit einem seltschen Hinweis“ – Nicht existierendes Wort (ebenso „seltsche Leichtigkeit“); „seltsamen“.
+- „in ein verborgener Raum“ – Falscher Kasus: „in einen verborgenen Raum“.
+
+**Weiche Fehler (Auswahl)**
+
+- „im Nachlass ihres Todes“ – Sinnwidrige Fügung; gemeint „in ihrem Nachlass“ bzw. „nach ihrem Tod“ (dem Relativsatz fehlt zudem ein klares Subjekt/Objekt).
+- „wirklich zu besitzen hatte“ – Sinnfehler: „zu besitzen hatte“ heißt „besitzen musste“; gemeint „besitzen durfte/sollte“.
+- „im Dachboden“ – Falsche Präposition: „auf dem Dachboden“.
+- „Sie setzte die Taschenuhr auf ihr Handgelenk“ – Falsches Verb (und sachlich schief für eine Taschenuhr): „legte … an“ bzw. „nahm … in die Hand“.
+- „Der Klang der silbernnen Taschenuhr klang“ – Störende Wiederholung „Klang … klang“.
+- „wieder zurück in der Vergangenheit“ – Doppelung „wieder zurück“ und schiefe Fügung mit „fand sich … wieder“.
 
 ## mlx-community/gemma-4-26b-a4b-mxfp4 – Note 6,0
 

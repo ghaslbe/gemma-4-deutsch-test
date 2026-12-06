@@ -11,11 +11,11 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 5 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 67,8 | [Texte](geschichten/es/gemma-4-26B-A4B-it-MLX-8bit.md) |
 | 6 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 1,5 | Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler | 10,5 | [Texte](geschichten/es/gemma-4-31B-it-MLX-8bit.md) |
 | 7 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,7 | Je Geschichte im Schnitt 1,0 harte und 1,3 weiche Fehler | 100,5 | [Texte](geschichten/es/gemma-4-26b-a4b-it-4bit.md) |
-| 8 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 1,7 harte und 3,3 weiche Fehler | 95,1 | [Texte](geschichten/es/gemma-4-26b-a4b-it-mxfp4.md) |
-| 9 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 2,8 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,5 harte und 1,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 4,0 | [Texte](geschichten/es/Phi-4-reasoning-plus-MLX-4bit.md) |
-| 10 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | – |  | 61,3 | [Texte](geschichten/es/unsloth--gpt-oss-20b.md) |
-| 11 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | – |  | 53,5 | [Texte](geschichten/es/lmstudio-community--gpt-oss-20b.md) |
-| 12 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | – |  | 53,5 | [Texte](geschichten/es/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 8 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 2,2 | Je Geschichte im Schnitt 1,3 harte und 3,0 weiche Fehler | 53,5 | [Texte](geschichten/es/lmstudio-community--gpt-oss-20b.md) |
+| 9 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 1,7 harte und 3,3 weiche Fehler | 95,1 | [Texte](geschichten/es/gemma-4-26b-a4b-it-mxfp4.md) |
+| 10 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 2,8 | Je Geschichte im Schnitt 3,0 harte und 3,0 weiche Fehler | 61,3 | [Texte](geschichten/es/unsloth--gpt-oss-20b.md) |
+| 11 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 2,8 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,5 harte und 1,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 4,0 | [Texte](geschichten/es/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 12 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 3,7 | Je Geschichte im Schnitt 5,0 harte und 5,3 weiche Fehler | 53,5 | [Texte](geschichten/es/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -146,6 +146,30 @@ Einzelnoten der Läufe: 1,5 / 1,0 / 2,5
 - „una tarde, mientras el sol se ponía tras las montañas“ – Störende Wiederholung: die Szene wurde direkt zuvor schon mit «Una tarde de otoño» eingeführt; das zweite «una tarde» streichen.
 - „no pudo contener la tentación“ – Falsche Kollokation: man sagt «resistir la tentación» (bzw. «contener el impulso»).
 
+## lmstudio-community/gpt-oss-20b-GGUF (MXFP4) – Note 2,2
+
+[lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) · [Texte](geschichten/es/lmstudio-community--gpt-oss-20b.md)
+
+Je Geschichte im Schnitt 1,3 harte und 3,0 weiche Fehler
+
+Einzelnoten der Läufe: 2,5 / 2,0 / 2,0
+
+**Harte Fehler (Auswahl)**
+
+- „donde parecía haber sido oculta algo“ – Fehlende Kongruenz: «algo» ist maskulin/neutral, also «oculto»; besser «donde parecía haberse ocultado algo».
+- „las engranajes del objeto“ – Falsches Genus: «engranaje» ist maskulin, also «los engranajes del objeto».
+- „la vieja ático“ – Falsches Genus: «ático» ist maskulin, also «del viejo ático».
+- „recordándole a todos los que lo llevaban“ – Fehlende Numeruskongruenz des Pronomens mit dem pluralischen Objekt: «recordándoles a todos los que lo llevaban».
+
+**Weiche Fehler (Auswahl)**
+
+- „Decidió que ese día iría al río Grande“ – Schiefer Zeitbezug: die Szene spielt nachts, der Aufbruch erfolgt erst am Morgen; gemeint «al día siguiente».
+- „tomó el reloj bajo su brazo“ – Schiefe Formulierung: eine Taschenuhr trägt man nicht «unter dem Arm»; besser «se guardó el reloj en el bolsillo» oder «tomó el reloj».
+- „justo fuera de San Lorenzo“ – Lehnübersetzung von engl. «just outside»; idiomatisch «a las afueras de San Lorenzo».
+- „filigranas que se desprendían“ – Falsche Wortwahl: «desprenderse» heißt sich ablösen; gemeint «que se extendían» oder «se ramificaban».
+- „un latido que recordaba viejos recuerdos“ – Störende Wiederholung desselben Wortstamms («recordaba … recuerdos»); besser «que evocaba viejos recuerdos».
+- „La letra hablaba de amor“ – Falscher Freund: «letra» ist die Handschrift bzw. der Liedtext; gemeint «La carta hablaba de amor».
+
 ## mlx-community/gemma-4-26b-a4b-it-mxfp4 – Note 2,3
 
 [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) · [Texte](geschichten/es/gemma-4-26b-a4b-it-mxfp4.md)
@@ -171,6 +195,34 @@ Einzelnoten der Läufe: 3,0 / 1,5 / 2,5
 - „gotas de cristal liofilizado“ – Falsche Wortwahl: «liofilizado» heißt gefriergetrocknet und passt nicht zu Glas; besser einfach «gotas de cristal».
 - „Durante semanas, Julián lidiaba con la tentación“ – Aspektfehler: bei abgeschlossener Zeitspanne mit «durante semanas» steht das indefinido: «lidió con la tentación» (idiomatischer: «luchó contra la tentación»).
 
+## unsloth/gpt-oss-20b-GGUF (Q4_K_S) – Note 2,8
+
+[unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) · [Texte](geschichten/es/unsloth--gpt-oss-20b.md)
+
+Je Geschichte im Schnitt 3,0 harte und 3,0 weiche Fehler
+
+Einzelnoten der Läufe: 3,0 / 3,0 / 2,5
+
+**Harte Fehler (Auswahl)**
+
+- „sin imaginarle que“ – Überzähliges Pronomen: korrekt «sin imaginar que».
+- „mucho más literal del que la ciencia ficción“ – Falsche Vergleichskonstruktion: «mucho más literal de lo que la ciencia ficción alguna vez describió».
+- „se desvanía“ – Falsche Verbform: das Imperfekt von «desvanecerse» lautet «se desvanecía».
+- „un viejo relojesero“ – Nicht existierendes Wort: korrekt «un viejo relojero».
+- „Se dio cuenta entonces que“ – Queísmo: «darse cuenta» verlangt «de»: «Se dio cuenta entonces de que».
+- „se dio cuenta que no había pasado“ – Erneut Queísmo: «se dio cuenta de que no había pasado»; zudem fehlt vor dem Teilsatz eine Konjunktion («y se dio cuenta …»).
+- „Mateo les contaba la historia“ – Fehlende Numeruskongruenz: Bezugswort ist das singularische «alguien», also «Mateo le contaba la historia».
+- „Pasó las primeras horas de esa noche a estudiar“ – Falsche Konstruktion: «pasar + Zeitangabe» verlangt das Gerundium: «Pasó las primeras horas de esa noche estudiando».
+
+**Weiche Fehler (Auswahl)**
+
+- „las voces de Marta“ – Schiefer Plural für eine einzelne Sprecherin; gemeint «la voz de Marta».
+- „empezó a hacer un tic más“ – Schiefe Formulierung: ein einzelnes Ticken kann man nicht «zu machen beginnen»; besser «Cuando el reloj dio un tic más».
+- „Luis volvió al presente con su casa en silencio“ – Unidiomatische Fügung und inhaltliche Dopplung (die Rückkehr in die Gegenwart wurde kurz zuvor bereits erzählt); besser «Luis se encontró de nuevo en su casa silenciosa».
+- „un filigranado finísimo“ – Unübliche Bildung; idiomatisch «una filigrana finísima» oder «un afiligranado finísimo».
+- „No tardaba en notar que“ – Tempus-/Aspektbruch: nach «siempre había sentido» passt «No había tardado en notar» bzw. «No tardó en notar».
+- „el mundo estaba cambiado“ – Unidiomatisch; üblich «el mundo había cambiado».
+
 ## lmstudio-community/Phi-4-reasoning-plus-MLX-4bit – Note 2,8
 
 [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) · [Texte](geschichten/es/Phi-4-reasoning-plus-MLX-4bit.md)
@@ -187,4 +239,32 @@ Einzelnoten der Läufe: 1,5 / 1,0 / 6,0
 
 - „una pequeña abertura en el costado del reloj se abrió lentamente“ – Redundanz mit demselben Wortstamm («abertura … se abrió»); besser «una pequeña tapa en el costado del reloj se abrió» oder «apareció una pequeña abertura».
 - „escrita en letra de su abuelo“ – Unidiomatische Präpositionalfügung; üblich ist «escrita con la letra de su abuelo» oder «de puño y letra de su abuelo».
+
+## DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) – Note 3,7
+
+DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) · [Texte](geschichten/es/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md)
+
+Je Geschichte im Schnitt 5,0 harte und 5,3 weiche Fehler
+
+Einzelnoten der Läufe: 4,0 / 4,0 / 3,0
+
+**Harte Fehler (Auswahl)**
+
+- „delicados filigranos“ – Falsches Genus bzw. falsche Form: das Wort lautet «filigrana» (feminin), also «delicadas filigranas».
+- „tinta casi negra y mármolina“ – «mármolina» existiert so nicht (allenfalls «marmolina» ohne Akzent als Baustoff) und ergibt hier keinen Sinn; streichen oder z. B. «tinta casi negra».
+- „que abriaba el acceso“ – Falsche Verbform: das Imperfekt von «abrir» lautet «abría».
+- „no es en tesoros materiales“ – ser/estar verwechselt: «La verdadera herencia no está en tesoros materiales».
+- „sus lágrimas mezclaban con el brillo“ – Fehlendes Reflexivpronomen: «sus lágrimas se mezclaban con el brillo».
+- „una cámara secre llena“ – Verstümmeltes Wort: «una cámara secreta llena».
+- „había pasado desapercibla“ – Nicht existierendes Wort: korrekt «había pasado desapercibida».
+- „ambos sonriendo“ – Fehlende Genuskongruenz: Marta und ihre Großmutter sind weiblich, also «ambas sonriendo» (zudem idiomatisch «en brazos de su abuela» statt «en las manos»).
+
+**Weiche Fehler (Auswahl)**
+
+- „fotografías amarilladas“ – Unübliche Bildung; idiomatisch «fotografías amarillentas».
+- „Su pulsera estaba incrustada“ – Sinnfehler: eine Taschenuhr hat kein Armband («pulsera»); gemeint «su caja» oder «su tapa», zudem besser «adornada con» statt «incrustada con».
+- „descubriendo un pasadoble en la pared“ – Falsches Wort: «pasadoble» ist ein Tanz bzw. Musikstück; gemeint «un pasadizo» oder «un panel falso».
+- „Sus manos temblorosas“ – Störende Wiederholung direkt nach «recuerdos que parecían temblar» im Satz davor.
+- „que la viuda encontró“ – Sinnfehler: «la viuda» hat keinen Bezug im Text; gemeint ist Marta («que encontró en un cajón»).
+- „la ventana del horóscopo de la caja“ – Unverständliche Wortwahl: ein «Horoskopfenster» gibt es an einer Uhr nicht; gemeint evtl. «la ventanilla de la caja».
 

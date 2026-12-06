@@ -1,0 +1,208 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "ein kleiner, unbemerkt, mechanischer Zahnradkomplex", "problem": "Fehlende Adjektivendung: „unbemerkter“ (besser ganz umformulieren, z. B. „ein kleines, verborgenes Räderwerk“)."},
+      {"zitat": "Ein leises Klicken erklingte", "problem": "Falsche Verbform: Präteritum von „erklingen“ ist „erklang“."},
+      {"zitat": "das zwischen den Zeiten öffnete", "problem": "Fehlendes Reflexivpronomen: „das sich zwischen den Zeiten öffnete“."},
+      {"zitat": "sondern das Schlüssel zu einer verlorenen Welt", "problem": "Falsches Genus: „der Schlüssel“."}
+    ],
+    "weich": [
+      {"zitat": "In einer verstaubten Antikladenhalle", "problem": "Ungebräuchliche Wortbildung; gemeint „in einem verstaubten Antiquitätenladen“."},
+      {"zitat": "von unermessbarer Bedeutung", "problem": "Falsche Wortbildung; idiomatisch „von unermesslicher Bedeutung“."},
+      {"zitat": "als alle bekannten Silberstäbe", "problem": "Sinnwidriger Vergleich: Eine Uhr wird nicht mit „Silberstäben“ verglichen; gemeint etwa „als alles Silber, das er kannte“."},
+      {"zitat": "Plötzlich öffnete sich ein winziger Schalter", "problem": "Schiefe Wortwahl: Ein Schalter öffnet sich nicht; gemeint „eine winzige Klappe/Öffnung“."},
+      {"zitat": "ließ die Tür hinter sich schließen", "problem": "Unidiomatisch; „schloss die Tür hinter sich“ oder „ließ die Tür hinter sich zufallen“."},
+      {"zitat": "Dort drang die Uhr an", "problem": "Sinnloses Verb an dieser Stelle; gemeint wohl „Dort begann die Uhr zu leuchten/zu reagieren“."},
+      {"zitat": "Der Boden beugte sich", "problem": "Falsche Kollokation: Ein Boden „beugt sich“ nicht; gemeint „wölbte/senkte sich“."},
+      {"zitat": "dessen Seiten in feinem Gold verziert waren", "problem": "Falsche Präposition: „mit feinem Gold verziert“."},
+      {"zitat": "dessen Wasser klar wie der Himmel flutete", "problem": "Falsche Wortwahl: Brunnenwasser „flutet“ nicht; gemeint „floss/sprudelte“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Verständlich, aber holprig: mehrere klare Grammatikfehler und sehr viele schiefe, teils sinnlose Wortwahlen."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "die immer an ihrer Nase herunterrutschte", "problem": "Falsches Possessivpronomen: Bezug ist der Herr, also „seiner Nase“ (idiomatisch „die ihm immer von der Nase rutschte“)."},
+      {"zitat": "damit niemand sie stahlen", "problem": "Falsche Verbform: „damit niemand sie stahl“ bzw. „stehlen konnte“."}
+    ],
+    "weich": [
+      {"zitat": "mit einem filigranen Federstand", "problem": "„Federstand“ ist kein Uhrenbegriff bzw. kein gebräuchliches Wort (kehrt später wieder); gemeint wohl „Federwerk“ oder „Krone“."},
+      {"zitat": "Der Uhrzeitmesser", "problem": "Pleonastische Wortbildung; „Der Zeitmesser“."},
+      {"zitat": "wanderte Clara durch den Wochenmarkt", "problem": "Falsche Kollokation: „schlenderte Clara über den Wochenmarkt“."},
+      {"zitat": "Möchten Sie einen Blick werfen?", "problem": "Fehlendes Ziel; idiomatisch „Möchten Sie einen Blick darauf werfen?“."},
+      {"zitat": "Sie setzte sie in eine Schublade ihres Schmucks", "problem": "Falsches Verb und schiefe Genitivfügung; gemeint „Sie legte sie in eine Schublade ihres Schmuckkastens“."},
+      {"zitat": "rief Clara den alten Herrn an und fragte nach dem Zettel. Er antwortete nur mit einem lauten „Hör gut zu.“ und ließ die Tür offen stehen", "problem": "Sinnfehler: Bei einem Telefonat kann er keine Tür offen stehen lassen; „rief … an“ ist hier wohl falsch für „suchte … auf“."},
+      {"zitat": "das Taschenuhrstück", "problem": "Ungebräuchliche Wortbildung; „die Taschenuhr“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch überwiegend korrekt, aber mit zwei klaren Formfehlern und vielen unidiomatischen Wortbildungen und logischen Brüchen."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "in ihrer Großmutter’s Schublade", "problem": "Englischer Apostroph-Genitiv und falsche Fügung; richtig „in der Schublade ihrer Großmutter“."},
+      {"zitat": "das filigrane Gravur eines Walfisches", "problem": "Falsches Genus: „die filigrane Gravur“."},
+      {"zitat": "dem leisen Ticken eines Taschengeldes", "problem": "Falsches Wort: gemeint ist „einer Taschenuhr“."}
+    ],
+    "weich": [
+      {"zitat": "einen leichten Klang, wenn man sie sanft an der Seite klopfte", "problem": "Schiefe Konstruktion: Eine Uhr „trägt“ keinen Klang, und man klopft „an die Seite“; gemeint „und gab einen leisen Klang von sich, wenn man sanft an ihre Seite klopfte“."},
+      {"zitat": "fiel die Schublade plötzlich auf", "problem": "Falsches Verb: gemeint „sprang die Schublade plötzlich auf“ (oder „fiel ihr die Schublade auf“)."},
+      {"zitat": "der das Rätsel lüftet", "problem": "Falsche Kollokation: Ein Rätsel „löst“ man, ein Geheimnis „lüftet“ man."},
+      {"zitat": "Als die Sonne im Kellerlicht verblasste", "problem": "Sinnfehler: Die Sonne verblasst nicht „im Kellerlicht“; gemeint etwa „Als das Licht im Keller verblasste“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Lesbar, aber mit drei groben Fehlern (Apostroph-Genitiv, Genus, falsches Schlusswort) und mehreren schiefen Wendungen."
+  },
+  "T04": {
+    "hart": [
+      {"zitat": "während der Herbstlaub in goldenen Tönen glühte", "problem": "Falsches Genus: „das Herbstlaub“."},
+      {"zitat": "fast unzerstörlich glänzte", "problem": "Nicht existierendes Wort; es gibt nur „unzerstörbar“ (hier zudem unpassend, gemeint wohl „makellos“)."},
+      {"zitat": "Emma konnte kaum glauben: Sie hatte", "problem": "Fehlendes Objekt: „Emma konnte es kaum glauben“."},
+      {"zitat": "Die Worte hallten wie Echo im Wind", "problem": "Fehlender Artikel: „wie ein Echo im Wind“."},
+      {"zitat": "nicht länger nur ein Metallschnur", "problem": "Falsches Genus: „eine Metallschnur“."}
+    ],
+    "weich": [
+      {"zitat": "stolperte sie über einen staubigen Dachboden", "problem": "Calque von „stumbled upon“; deutsch „stieß sie auf einen staubigen Dachboden“."},
+      {"zitat": "hinter einem verrosteten Holzpaneel", "problem": "Sinnfehler: Holz rostet nicht; gemeint „morschen/verwitterten Holzpaneel“."},
+      {"zitat": "Sie hatte gerade ihr Tagebuch in der Bibliothek geöffnet", "problem": "Sinnfehler: Sie befindet sich auf dem Dachboden, nicht in der Bibliothek."},
+      {"zitat": "Sie nahm die Uhr behutsam an", "problem": "Falsches Verb: „nahm die Uhr behutsam an sich“ bzw. „in die Hand“."},
+      {"zitat": "Ohne es zu bemerken, fiel ein winziger Schlüssel", "problem": "Schiefer Bezug: Der Schlüssel bemerkt nichts; richtig „Ohne dass sie es bemerkte, fiel …“."},
+      {"zitat": "setzte sie auf ihr Herz", "problem": "Falsches Verb: „legte/drückte sie an ihr Herz“."},
+      {"zitat": "Emma stellte die silberne Taschenuhr in den Dachboden", "problem": "Falsches Verb und falsche Präposition: „legte … auf den Dachboden“ bzw. „brachte … auf den Dachboden zurück“."},
+      {"zitat": "ließ das Schloss schließen", "problem": "Unidiomatisch; „ließ das Schloss zuschnappen“ bzw. „schloss ab“."},
+      {"zitat": "die Uhr ihre Zeit mit jedem Herzschlag weiterschritt", "problem": "Falsche Konstruktion: „weiterschreiten“ ist intransitiv; gemeint etwa „die Uhr mit jedem Herzschlag weitertickte“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Deutlich fehlerhaft: Genusfehler, fehlende Wörter, ein erfundenes Wort und zahlreiche schiefe oder unlogische Formulierungen."
+  },
+  "T05": {
+    "hart": [
+      {"zitat": "ein Blatt dünneres Metall", "problem": "Falsche Form: „ein Blatt dünnen Metalls“ bzw. „ein dünnes Metallblättchen“."},
+      {"zitat": "die sie immer wiederholte", "problem": "Verunglückter Relativsatz mit überzähligem „sie“ (und „Klang ihrer Großmutter“ statt „Klang der Stimme“); gemeint „die Stimme ihrer Großmutter, die immer wiederholte“."},
+      {"zitat": "fragte Anna zu sich selbst", "problem": "Falsche Rektion: „fragte Anna sich selbst“ oder „sagte Anna zu sich selbst“."},
+      {"zitat": "grünner", "problem": "Tippfehler: „grüner“."},
+      {"zitat": "zurück in das alte Dachboden", "problem": "Falsches Genus: „der Dachboden“, also „auf dem alten Dachboden zurück“."},
+      {"zitat": "zu formen.“", "problem": "Überzähliges schließendes Anführungszeichen am Textende ohne öffnendes Gegenstück."}
+    ],
+    "weich": [
+      {"zitat": "Der rostige Schlüsselknauf quietschte leise, als sie ihn öffnete", "problem": "„Schlüsselknauf“ ist keine gebräuchliche Bildung, und einen Knauf „öffnet“ man nicht; gemeint wohl „Das rostige Schloss quietschte, als sie es öffnete“."},
+      {"zitat": "das leise Schnurren des Dachbodens", "problem": "Falsche Wortwahl: Ein Dachboden „schnurrt“ nicht; gemeint „Knarren/Knacken“."},
+      {"zitat": "stellte den Schlüssel zurück auf die alte Truhe", "problem": "Falsches Verb: Einen Schlüssel „legt“ man."},
+      {"zitat": "ein Aroma, das ihre Großmutter immer benutzt hatte", "problem": "Sinnfehler: Ein Aroma „benutzt“ man nicht; gemeint etwa „ein Duft, der ihre Großmutter stets umgeben hatte“."},
+      {"zitat": "in einer alten Uniformierung", "problem": "Falsche Wortwahl: „in einer alten Uniform“."},
+      {"zitat": "wenn die Glocke des Mondes schneidet", "problem": "Sinnlose Wendung: Eine Glocke „schneidet“ nicht; gemeint wohl „schlägt“."},
+      {"zitat": "die Uhr schlug in ihrer Klinge", "problem": "Sinnfehler: „Klinge“ ergibt hier keinen Sinn; gemeint wohl „in ihrer Hand“."},
+      {"zitat": "Sie legte die Taschenuhr zurück in ihr Herz", "problem": "Sinnfehler: Eine Uhr legt man nicht „ins Herz“; gemeint wohl „in ihre Schachtel“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stark fehlerhaftes Deutsch mit verunglückten Konstruktionen, Genus- und Tippfehlern und vielen sinnwidrigen Wortwahlen."
+  },
+  "T06": {
+    "hart": [
+      {"zitat": "von der neugierigen Neffe Anna", "problem": "Falsches Wort/Genus: „Neffe“ ist männlich; gemeint „von der neugierigen Nichte Anna“ (bzw. Enkelin)."},
+      {"zitat": "Sie drehte den Krone vorsichtig", "problem": "Falsches Genus: „die Krone“."},
+      {"zitat": "Wenn du die Zeit zurückkehrst", "problem": "Falsches Verb: „zurückkehren“ ist intransitiv; richtig „zurückdrehst“."}
+    ],
+    "weich": [
+      {"zitat": "das seit Generationen von der neugierigen Neffe Anna entdeckt wurde", "problem": "Sinnfehler: Etwas kann nicht „seit Generationen“ von einer Person „entdeckt werden“; gemeint etwa „das die neugierige Anna nun entdeckt hatte“."},
+      {"zitat": "wenn sie in der Nacht tickt", "problem": "Tempusbruch ins Präsens; „tickte“."},
+      {"zitat": "als sie einen tiefen Atemzug nahm", "problem": "Anglizismus („took a deep breath“); deutsch „tief Luft holte“ bzw. „einen tiefen Atemzug tat“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": true,
+    "kommentar": "Kurzes Fragment mit auffällig vielen groben Fehlern (Genus, falsche Verben, Sinnbrüche); bricht mitten im Satz ab."
+  },
+  "T07": {
+    "hart": [
+      {"zitat": "das alte Attic ihres Großvaters", "problem": "Englisches Wort (kehrt später wieder); deutsch „den alten Dachboden“."},
+      {"zitat": "vergilbten Porträume", "problem": "Nicht existierendes Wort; gemeint wohl „Porträts“."},
+      {"zitat": "Zwischen zerknitterter Postern", "problem": "Falsche Adjektivendung: „zerknitterten Postern“."},
+      {"zitat": "ein silbernes Taschenuhr, das", "problem": "Falsches Genus (durchgehend im Text): „eine silberne Taschenuhr, die“."},
+      {"zitat": "mit einem filigrischen Muster", "problem": "Nicht existierendes Wort; „filigranen“."},
+      {"zitat": "alt und brüch", "problem": "Verstümmeltes Wort; „brüchig“."},
+      {"zitat": "einen Code aus Symbole", "problem": "Falscher Kasus: „aus Symbolen“."},
+      {"zitat": "auf dem Silbernarm des Uhrenrades", "problem": "Nicht existierendes Wort „Silbernarm“ (mehrfach, später sogar als „das Silbernarm“); Sinn unklar."},
+      {"zitat": "zu einer kleinen Schlitz", "problem": "Falsches Genus: „zu einem kleinen Schlitz“ (ebenso später „in die Schlitz“)."},
+      {"zitat": "pasierte", "problem": "Nicht existierende Verbform; gemeint „passte“."},
+      {"zitat": "durchstrichm den alten Baum", "problem": "Nicht existierendes Wort; gemeint „durchströmte“."},
+      {"zitat": "vom silbernnen Schatz", "problem": "Tippfehler (mehrfach): „silbernen“."},
+      {"zitat": "das silberne Uhrenrades Geheimnis", "problem": "Falsche Genitivfügung: „das Geheimnis des silbernen Uhrenrades“."}
+    ],
+    "weich": [
+      {"zitat": "hatte der Brief geschrieben", "problem": "Sinnfehler: Ein Brief schreibt nicht; „stand in dem Brief“ bzw. „hatte der Großvater geschrieben“."},
+      {"zitat": "bist du nicht nur mein Erbe", "problem": "Falsches Wort für eine Enkelin: „meine Erbin“; der Anschluss mit „Doch“ ist zudem unlogisch."},
+      {"zitat": "den verrosteten Baum", "problem": "Sinnfehler: Ein Baum rostet nicht; gemeint „knorrigen/morschen Baum“."},
+      {"zitat": "eine Schlüsselrolle", "problem": "Falsches Wort: „Schlüsselrolle“ bedeutet „zentrale Funktion“; gemeint ist ein „Schlüssel“."},
+      {"zitat": "Der Mechanismus klickte lautlos auf", "problem": "Widerspruch in sich: „klicken“ und „lautlos“ schließen sich aus."},
+      {"zitat": "ein vertraulicher Fluss von Licht", "problem": "Falsche Wortwahl: „vertraulich“ heißt „geheim zu halten“; gemeint wohl „ein warmer/vertrauter Lichtstrom“."},
+      {"zitat": "einen Ruf auf die Suche nach Wahrheit", "problem": "Schiefe Fügung; gemeint „einen Aufruf zur Suche nach der Wahrheit“."},
+      {"zitat": "verteilte Anna ihre Geschichten an Freunde und Nachbarn", "problem": "Falsche Kollokation: Geschichten „erzählt“ man, man „verteilt“ sie nicht."},
+      {"zitat": "die ihre Spuren wagten", "problem": "Unvollständige/sinnlose Fügung; gemeint „die ihren Spuren zu folgen wagten“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich sehr schwach: englische Einsprengsel, viele erfundene oder verstümmelte Wörter, durchgehend falsches Genus und zahlreiche Sinnfehler."
+  },
+  "T08": {
+    "hart": [
+      {"zitat": "die silbrenne Taschenuhr", "problem": "Nicht existierendes Wort (mehrfach); „silberne“."},
+      {"zitat": "ihrer Großmutterin", "problem": "Nicht existierendes Wort (durchgehend); „Großmutter“."},
+      {"zitat": "Die Taschenuhr drehte langsam in die Richtung", "problem": "Fehlendes Reflexivpronomen: „drehte sich langsam“."},
+      {"zitat": "an den Ohrläufer", "problem": "Nicht existierendes Wort; Sinn unklar."},
+      {"zitat": "des alten Kronleuchtes", "problem": "Falsche Form: „des alten Kronleuchters“."},
+      {"zitat": "das Silbernengarten Taschenuhr", "problem": "Wortsalat: nicht existierendes „Silbernengarten“ und falsches Genus; gemeint „die silberne Taschenuhr“."},
+      {"zitat": "mit einem seltschen Hinweis", "problem": "Nicht existierendes Wort (ebenso „seltsche Leichtigkeit“); „seltsamen“."},
+      {"zitat": "in ein verborgener Raum", "problem": "Falscher Kasus: „in einen verborgenen Raum“."},
+      {"zitat": "der silbernnen Taschenuhr", "problem": "Tippfehler: „silbernen“."}
+    ],
+    "weich": [
+      {"zitat": "im Nachlass ihres Todes", "problem": "Sinnwidrige Fügung; gemeint „in ihrem Nachlass“ bzw. „nach ihrem Tod“ (dem Relativsatz fehlt zudem ein klares Subjekt/Objekt)."},
+      {"zitat": "wirklich zu besitzen hatte", "problem": "Sinnfehler: „zu besitzen hatte“ heißt „besitzen musste“; gemeint „besitzen durfte/sollte“."},
+      {"zitat": "im Dachboden", "problem": "Falsche Präposition: „auf dem Dachboden“."},
+      {"zitat": "Sie setzte die Taschenuhr auf ihr Handgelenk", "problem": "Falsches Verb (und sachlich schief für eine Taschenuhr): „legte … an“ bzw. „nahm … in die Hand“."},
+      {"zitat": "Der Klang der silbernnen Taschenuhr klang", "problem": "Störende Wiederholung „Klang … klang“."},
+      {"zitat": "wieder zurück in der Vergangenheit", "problem": "Doppelung „wieder zurück“ und schiefe Fügung mit „fand sich … wieder“."},
+      {"zitat": "langsam in ihr Herz schien", "problem": "Schiefe Wendung: Eine Uhr „scheint“ nicht ins Herz; Sinn unklar."},
+      {"zitat": "ein Erbe ihrer Großmutterin war", "problem": "Falsches Wort für eine Frau: „eine Erbin“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich sehr schwach, stellenweise nahe am Wortsalat: viele erfundene Wörter, Kasus- und Formfehler sowie unklare Bezüge."
+  },
+  "T09": {
+    "hart": [
+      {"zitat": "Als die alte Frau, deren Namen Anna nie ausgesprochen hatte, ihr letzter Wunsch lautete", "problem": "Satzbruch: Der „Als“-Satz hat kein Prädikat zum Subjekt „die alte Frau“ und keinen Hauptsatz; etwa „Der letzte Wunsch der alten Frau … lautete“."},
+      {"zitat": "Dort lag ein silbernes Taschenuhr", "problem": "Falsches Genus (mehrfach, auch „ihr Taschenuhr“): „eine silberne Taschenuhr“."},
+      {"zitat": "fühlte sich kühl und schwer zugleich an ihre Haut", "problem": "Verunglückte Konstruktion: „fühlte sich auf ihrer Haut kühl und schwer zugleich an“."},
+      {"zitat": "des frühen 1900er", "problem": "Falsche Form: „der frühen 1900er-Jahre“ bzw. „des frühen 20. Jahrhunderts“."},
+      {"zitat": "stieß auf einen alten Brief zurück", "problem": "Überzähliges Wort „zurück“."},
+      {"zitat": "an ihr Großelterns Dachboden", "problem": "Falsche Genitivfügung und Präposition: „auf dem Dachboden ihrer Großeltern“ (ebenso später „ihres Großelterns“)."},
+      {"zitat": "stamme sollte", "problem": "Falsche Verbform: „stammen sollte“."},
+      {"zitat": "verlorener Zeiten", "problem": "Falscher Kasus nach „aus“: „aus verlorenen Zeiten“."},
+      {"zitat": "keine andere ihre silbernen Taschenuhr öffnete", "problem": "Falsche Adjektivendung: „ihre silberne Taschenuhr“."},
+      {"zitat": "Der Baum war ein Eichen", "problem": "Falsche Form: „eine Eiche“."},
+      {"zitat": "Er sah aus einem silbernen Metall", "problem": "Fehlende Wörter: „Er bestand aus einem silbernen Metall“ bzw. „Er sah aus wie aus … gefertigt“."},
+      {"zitat": "der Botschaft ihrer Vorfahrten", "problem": "Falsches Wort (zweimal): „Vorfahren“."},
+      {"zitat": "jedes Sekunde", "problem": "Falsches Genus: „jede Sekunde“."},
+      {"zitat": "ein Geschenk aus Zeit selbst", "problem": "Fehlender Artikel: „aus der Zeit selbst“ (ebenso „als ob Zeit selbst atmete“)."},
+      {"zitat": "Die Silberschimmerung", "problem": "Nicht existierendes Wort; „Der Silberschimmer“."},
+      {"zitat": "und mit einem neuen Verständnis der Liebe, die in jeder Minute weiterging.", "problem": "Unvollständiger Satz: Nach „und mit …“ fehlt das Prädikat."},
+      {"zitat": "Ende des Tages stieg Anna", "problem": "Fehlendes Wort: „Am Ende des Tages“."},
+      {"zitat": "festumklammend", "problem": "Nicht existierende Form; „fest umklammernd“."},
+      {"zitat": "ihre Großmutter's Botschaft", "problem": "Englischer Apostroph-Genitiv und falsche Fügung; „die Botschaft ihrer Großmutter“."}
+    ],
+    "weich": [
+      {"zitat": "Und damit war sie im stillen Zimmer an einem Schreibtisch", "problem": "Sinn und Bezug unklar (wer ist „sie“, was heißt „damit war sie“?); gemeint wohl „Nun saß Anna im stillen Zimmer am Schreibtisch“."},
+      {"zitat": "begann ihr Suchfeld", "problem": "Falsches Wort: gemeint „begann ihre Suche“."},
+      {"zitat": "Mit klopfenden Händen", "problem": "Falsche Kollokation: „mit zitternden Händen“ oder „mit klopfendem Herzen“."},
+      {"zitat": "um ihre Familie zu schützen und zu erinnern", "problem": "Schief: „erinnern“ braucht hier ein „an etwas“; gemeint etwa „und die Erinnerung wachzuhalten“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich sehr schwach: Satzbrüche, durchgehend falsche Genus-, Kasus- und Verbformen, erfundene Wörter und unklare Bezüge in fast jedem Absatz."
+  }
+}

@@ -210,6 +210,99 @@
       "weich": 2
     }
   },
+  "openai-gpt-oss-20b-light-uncensored-neo-imatrix": {
+    "note": 2.2,
+    "noten_laeufe": [
+      2.5,
+      2.5,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,7 harte und 4,7 weiche Fehler",
+    "fehler": [
+      "„The secret wasn’t lie in its design“ – Falsche Verbform: ‚wasn’t lie‘ ist ungrammatisch; richtig ‚The secret didn’t lie in its design‘ (oder ‚wasn’t in its design‘).",
+      "„She took the watch, the map, and followed the path“ – Fehlerhafte Aufzählung (fehlendes ‚and‘): zwei Objekte und ein zweites Verb werden wie eine Dreierreihe behandelt. Richtig: ‚She took the watch and the map and followed the path‘."
+    ],
+    "weiche_fehler": [
+      "„from the dusty estate sale“ – Sinnfehler: Man ‚erbt‘ (‚inherited‘) nichts ‚from an estate sale‘; entweder ‚inherited … from her grandmother’s estate‘ oder ‚bought … at the estate sale‘.",
+      "„She unfolded the lid with a click“ – Falsche Wortwahl: Einen Deckel klappt man auf (‚opened‘ / ‚flipped open‘), man ‚entfaltet‘ ihn nicht.",
+      "„who wore her smile like“ – Schiefes, unverständliches Bild (‚wore her smile like he’d found his way home‘): Er kann nicht ‚ihr‘ Lächeln tragen; gemeint wohl ‚who smiled at her as if he’d found his way home‘.",
+      "„leaving behind a letter she never sent“ – Sinnfehler im Bezug: Er kann keinen Brief hinterlassen, den sie nie abgeschickt hat; gemeint ‚a letter he never sent‘ oder ‚a letter she never answered‘.",
+      "„to be solved but honored for being remembered“ – Schiefe Parallelkonstruktion und unklarer Sinn: ‚didn’t need to be solved but honored‘ verlangt ‚but to be honored‘; ‚honored for being remembered‘ ist zudem unidiomatisch (etwa ‚only to be honored and remembered‘).",
+      "„unfolded the worn leather straps that had once cradled“ – Schiefes Bild/falsche Wortwahl: Eine Taschenuhr hat keine Lederriemen, die man ‚entfaltet‘ und die Finger ‚wiegen‘; gemeint wohl ‚unwrapped the worn leather pouch that had once held …‘."
+    ],
+    "kommentare": [
+      "Oberflächlich flüssig, aber mit einer klar falschen Verbform und mehreren Sätzen, deren Bezüge oder Bilder nicht aufgehen.",
+      "Lesbares Englisch, aber mit auffällig vielen schiefen Bildern, unpräzisen Bezügen und einer fehlerhaften Aufzählung.",
+      "Grammatisch sauberes Englisch, dessen Bilder an mehreren Stellen nicht aufgehen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 2,
+      "weich": 14
+    }
+  },
+  "unsloth--gpt-oss-20b": {
+    "note": 2.2,
+    "noten_laeufe": [
+      2.5,
+      1.5,
+      2.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,0 harte und 3,7 weiche Fehler",
+    "fehler": [
+      "„She placed the watch on her chest pocket“ – Falsche Präposition: richtig ‚in her breast pocket‘ (bzw. ‚in her chest pocket‘).",
+      "„turned to sharp scent of metal“ – Fehlender Artikel: richtig ‚turned to the sharp scent of metal‘ (oder ‚a sharp scent‘).",
+      "„the ink had faded but still legible“ – Fehlendes Verb: richtig ‚the ink had faded but was still legible‘."
+    ],
+    "weiche_fehler": [
+      "„the clock's hands seemed to pause“ – Falscher Begriff für eine Taschenuhr: ‚clock‘ statt ‚watch‘; richtig ‚the watch’s hands‘.",
+      "„she placed the watch on her wrist“ – Sinnfehler: Eine Taschenuhr trägt man nicht am Handgelenk; gemeint etwa ‚laid the watch in her palm‘.",
+      "„tucked it back into the attic“ – Unidiomatisch und unlogisch: Man ‚steckt‘ nichts ‚in den Dachboden‘, und die Uhr wurde eben erst in die Tasche gesteckt; gemeint etwa ‚then returned it to the attic‘.",
+      "„the same old clock in her pocket would hum softly“ – Verunglückter Schlusssatz: Der Satz nach dem Gedankenstrich hängt syntaktisch in der Luft (‚never again looked at 7:13—until the day …, the same old clock … would hum‘), ‚clock‘ steht für die Uhr, die laut Text verschwunden ist, und ‚again‘ wird doppelt gesetzt.",
+      "„just enough to fit between thumb and forefinger“ – Unvollständige Wendung nach ‚not big‘: gemeint ‚just big enough‘ bzw. ‚small enough to fit between thumb and forefinger‘.",
+      "„an identical key that matched“ – Schiefe Formulierung: ‚identical‘ ohne Bezugsgröße und doppelt mit ‚that matched‘; gemeint ‚a key that matched the watch’s crown‘."
+    ],
+    "kommentare": [
+      "Überwiegend korrekte Einzelsätze, aber mit falscher Präposition, falschen Begriffen und einem syntaktisch entgleisten Schlusssatz.",
+      "Grammatisch korrektes, gut lesbares Englisch mit wenigen ungenauen Formulierungen und einem Bezugsfehler.",
+      "Erzählerisch flüssig, aber mit zwei eindeutigen Auslassungsfehlern und mehreren schiefen Formulierungen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 3,
+      "weich": 11
+    }
+  },
+  "lmstudio-community--gpt-oss-20b": {
+    "note": 1.7,
+    "noten_laeufe": [
+      1.5,
+      1.0,
+      2.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,3 harte und 2,7 weiche Fehler",
+    "fehler": [
+      "„The filigree lights up in silver“ – Falsche Zeitform (Tempusbruch): Präsens mitten in der Erzählung im Präteritum; richtig ‚The filigree lit up in silver‘."
+    ],
+    "weiche_fehler": [
+      "„until a stone bridge arched over a quiet stream“ – Schiefer Anschluss: ‚It led her through … until a stone bridge arched‘ ergibt keinen sauberen Zeitbezug; gemeint ‚until she reached a stone bridge arching over a quiet stream‘.",
+      "„She would learn to craft clocks again“ – Falsch gesetztes ‚again‘: Elise hat nie Uhren gebaut; gemeint ‚She would learn to craft clocks, just as Thomas had‘.",
+      "„the weight felt oddly warm against her palm“ – Schief: Ein ‚Gewicht‘ kann nicht warm sein (gemeint ‚the metal felt oddly warm‘); zudem heißt es zwei Sätze später ‚feeling the cold metal against her fingers‘.",
+      "„The tick of its pendulum“ – Falscher Begriff: Eine Taschenuhr hat kein Pendel (‚pendulum‘); gemeint ‚the tick of its movement‘ / ‚its ticking‘. Kehrt später wieder (‚The watch’s pendulum swung‘).",
+      "„turned the tiny keyhole with her fingernail“ – Sinnfehler: Ein Schlüsselloch lässt sich nicht drehen; gemeint etwa ‚probed the tiny keyhole‘ oder ‚turned the tiny dial‘.",
+      "„Her great-great-uncle had hidden it“ – Widersprüchlicher Bezug: Im Satz davor gehörte die Uhr dem ‚great-grandfather‘; hier ist plötzlich vom ‚great-great-uncle‘ die Rede."
+    ],
+    "kommentare": [
+      "Sauberes, flüssiges Englisch ohne Grammatikfehler; nur zwei schiefe Anschlüsse.",
+      "Sprachlich korrektes, idiomatisches Englisch ohne sicher anzustreichende Stellen; Schwächen liegen allenfalls in der Handlungslogik.",
+      "Verständlich, aber mit einem klaren Tempusfehler sowie etlichen falschen Begriffen und widersprüchlichen Bezügen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 1,
+      "weich": 8
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.3,
     "noten_laeufe": [

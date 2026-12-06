@@ -2,7 +2,7 @@
 
 Hugging Face: DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) · Größe: 14,82 GB · Name auf dem Server: `openai-gpt-oss-20b-light-uncensored-neo-imatrix`
 
-Note Englisch: **–**
+Note Englisch: **2,2**
 
 ## Lauf 1
 

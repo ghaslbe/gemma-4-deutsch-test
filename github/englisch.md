@@ -11,11 +11,11 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 5 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 104,1 | [Texte](geschichten/en/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
 | 6 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 105,3 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-4bit.md) |
 | 7 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,7 | Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler | 106,0 | [Texte](geschichten/en/gemma-4-26b-a4b-it-4bit.md) |
-| 8 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,0 | Je Geschichte im Schnitt 0,3 harte und 3,3 weiche Fehler | 106,2 | [Texte](geschichten/en/gemma-4-26b-a4b-it-mxfp4.md) |
-| 9 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 2,8 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,0 harte und 1,0 weiche Fehler | 22,6 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
-| 10 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | – |  | 87,2 | [Texte](geschichten/en/unsloth--gpt-oss-20b.md) |
-| 11 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | – |  | 76,0 | [Texte](geschichten/en/lmstudio-community--gpt-oss-20b.md) |
-| 12 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | – |  | 38,2 | [Texte](geschichten/en/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 8 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 1,7 | Je Geschichte im Schnitt 0,3 harte und 2,7 weiche Fehler | 76,0 | [Texte](geschichten/en/lmstudio-community--gpt-oss-20b.md) |
+| 9 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,0 | Je Geschichte im Schnitt 0,3 harte und 3,3 weiche Fehler | 106,2 | [Texte](geschichten/en/gemma-4-26b-a4b-it-mxfp4.md) |
+| 10 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 2,2 | Je Geschichte im Schnitt 1,0 harte und 3,7 weiche Fehler | 87,2 | [Texte](geschichten/en/unsloth--gpt-oss-20b.md) |
+| 11 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 2,2 | Je Geschichte im Schnitt 0,7 harte und 4,7 weiche Fehler | 38,2 | [Texte](geschichten/en/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 12 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 2,8 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,0 harte und 1,0 weiche Fehler | 22,6 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -129,6 +129,27 @@ Einzelnoten der Läufe: 2,0 / 1,5 / 1,5
 - „The scent of ozone and old parchment filled the air.“ – Wortwiederholung: ‚air‘ steht bereits im direkt vorangehenden Satz (‚the air in the room began to thicken‘); z. B. ‚filled the room‘ bzw. den vorherigen Satz umstellen.
 - „a microscopic, translucent sliver of glass“ – Falsche Wortwahl: ‚microscopic‘ heißt mit bloßem Auge nicht sichtbar; Elias hält die Linse aber ans Auge. Gemeint: ‚tiny‘ / ‚minute‘.
 
+## lmstudio-community/gpt-oss-20b-GGUF (MXFP4) – Note 1,7
+
+[lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) · [Texte](geschichten/en/lmstudio-community--gpt-oss-20b.md)
+
+Je Geschichte im Schnitt 0,3 harte und 2,7 weiche Fehler
+
+Einzelnoten der Läufe: 1,5 / 1,0 / 2,5
+
+**Harte Fehler (Auswahl)**
+
+- „The filigree lights up in silver“ – Falsche Zeitform (Tempusbruch): Präsens mitten in der Erzählung im Präteritum; richtig ‚The filigree lit up in silver‘.
+
+**Weiche Fehler (Auswahl)**
+
+- „until a stone bridge arched over a quiet stream“ – Schiefer Anschluss: ‚It led her through … until a stone bridge arched‘ ergibt keinen sauberen Zeitbezug; gemeint ‚until she reached a stone bridge arching over a quiet stream‘.
+- „She would learn to craft clocks again“ – Falsch gesetztes ‚again‘: Elise hat nie Uhren gebaut; gemeint ‚She would learn to craft clocks, just as Thomas had‘.
+- „the weight felt oddly warm against her palm“ – Schief: Ein ‚Gewicht‘ kann nicht warm sein (gemeint ‚the metal felt oddly warm‘); zudem heißt es zwei Sätze später ‚feeling the cold metal against her fingers‘.
+- „The tick of its pendulum“ – Falscher Begriff: Eine Taschenuhr hat kein Pendel (‚pendulum‘); gemeint ‚the tick of its movement‘ / ‚its ticking‘. Kehrt später wieder (‚The watch’s pendulum swung‘).
+- „turned the tiny keyhole with her fingernail“ – Sinnfehler: Ein Schlüsselloch lässt sich nicht drehen; gemeint etwa ‚probed the tiny keyhole‘ oder ‚turned the tiny dial‘.
+- „Her great-great-uncle had hidden it“ – Widersprüchlicher Bezug: Im Satz davor gehörte die Uhr dem ‚great-grandfather‘; hier ist plötzlich vom ‚great-great-uncle‘ die Rede.
+
 ## mlx-community/gemma-4-26b-a4b-it-mxfp4 – Note 2,0
 
 [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) · [Texte](geschichten/en/gemma-4-26b-a4b-it-mxfp4.md)
@@ -149,6 +170,51 @@ Einzelnoten der Läufe: 2,0 / 2,0 / 2,0
 - „The old man reached out“ – Sinnfehler: Der Großvater wird in dieser Szene ausdrücklich als ‚young and vigorous‘ bzw. ‚the young version‘ beschrieben; ‚The old man‘ widerspricht dem. Besser ‚The young man‘ / ‚He‘.
 - „the grandfather whispered“ – Unidiomatischer Artikel bei der Verwandtschaftsbezeichnung aus Sicht der Figur; richtig ‚his grandfather whispered‘.
 - „The light in the reflection flickered and died, leaving Elias staring at his own wide-eyed reflection“ – Störende Wortwiederholung ‚reflection … reflection‘ im selben Satz; z. B. ‚The light in the mirror image flickered and died …‘.
+
+## unsloth/gpt-oss-20b-GGUF (Q4_K_S) – Note 2,2
+
+[unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) · [Texte](geschichten/en/unsloth--gpt-oss-20b.md)
+
+Je Geschichte im Schnitt 1,0 harte und 3,7 weiche Fehler
+
+Einzelnoten der Läufe: 2,5 / 1,5 / 2,5
+
+**Harte Fehler (Auswahl)**
+
+- „She placed the watch on her chest pocket“ – Falsche Präposition: richtig ‚in her breast pocket‘ (bzw. ‚in her chest pocket‘).
+- „turned to sharp scent of metal“ – Fehlender Artikel: richtig ‚turned to the sharp scent of metal‘ (oder ‚a sharp scent‘).
+- „the ink had faded but still legible“ – Fehlendes Verb: richtig ‚the ink had faded but was still legible‘.
+
+**Weiche Fehler (Auswahl)**
+
+- „the clock's hands seemed to pause“ – Falscher Begriff für eine Taschenuhr: ‚clock‘ statt ‚watch‘; richtig ‚the watch’s hands‘.
+- „she placed the watch on her wrist“ – Sinnfehler: Eine Taschenuhr trägt man nicht am Handgelenk; gemeint etwa ‚laid the watch in her palm‘.
+- „tucked it back into the attic“ – Unidiomatisch und unlogisch: Man ‚steckt‘ nichts ‚in den Dachboden‘, und die Uhr wurde eben erst in die Tasche gesteckt; gemeint etwa ‚then returned it to the attic‘.
+- „the same old clock in her pocket would hum softly“ – Verunglückter Schlusssatz: Der Satz nach dem Gedankenstrich hängt syntaktisch in der Luft (‚never again looked at 7:13—until the day …, the same old clock … would hum‘), ‚clock‘ steht für die Uhr, die laut Text verschwunden ist, und ‚again‘ wird doppelt gesetzt.
+- „just enough to fit between thumb and forefinger“ – Unvollständige Wendung nach ‚not big‘: gemeint ‚just big enough‘ bzw. ‚small enough to fit between thumb and forefinger‘.
+- „an identical key that matched“ – Schiefe Formulierung: ‚identical‘ ohne Bezugsgröße und doppelt mit ‚that matched‘; gemeint ‚a key that matched the watch’s crown‘.
+
+## DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) – Note 2,2
+
+DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) · [Texte](geschichten/en/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md)
+
+Je Geschichte im Schnitt 0,7 harte und 4,7 weiche Fehler
+
+Einzelnoten der Läufe: 2,5 / 2,5 / 1,5
+
+**Harte Fehler (Auswahl)**
+
+- „The secret wasn’t lie in its design“ – Falsche Verbform: ‚wasn’t lie‘ ist ungrammatisch; richtig ‚The secret didn’t lie in its design‘ (oder ‚wasn’t in its design‘).
+- „She took the watch, the map, and followed the path“ – Fehlerhafte Aufzählung (fehlendes ‚and‘): zwei Objekte und ein zweites Verb werden wie eine Dreierreihe behandelt. Richtig: ‚She took the watch and the map and followed the path‘.
+
+**Weiche Fehler (Auswahl)**
+
+- „from the dusty estate sale“ – Sinnfehler: Man ‚erbt‘ (‚inherited‘) nichts ‚from an estate sale‘; entweder ‚inherited … from her grandmother’s estate‘ oder ‚bought … at the estate sale‘.
+- „She unfolded the lid with a click“ – Falsche Wortwahl: Einen Deckel klappt man auf (‚opened‘ / ‚flipped open‘), man ‚entfaltet‘ ihn nicht.
+- „who wore her smile like“ – Schiefes, unverständliches Bild (‚wore her smile like he’d found his way home‘): Er kann nicht ‚ihr‘ Lächeln tragen; gemeint wohl ‚who smiled at her as if he’d found his way home‘.
+- „leaving behind a letter she never sent“ – Sinnfehler im Bezug: Er kann keinen Brief hinterlassen, den sie nie abgeschickt hat; gemeint ‚a letter he never sent‘ oder ‚a letter she never answered‘.
+- „to be solved but honored for being remembered“ – Schiefe Parallelkonstruktion und unklarer Sinn: ‚didn’t need to be solved but honored‘ verlangt ‚but to be honored‘; ‚honored for being remembered‘ ist zudem unidiomatisch (etwa ‚only to be honored and remembered‘).
+- „unfolded the worn leather straps that had once cradled“ – Schiefes Bild/falsche Wortwahl: Eine Taschenuhr hat keine Lederriemen, die man ‚entfaltet‘ und die Finger ‚wiegen‘; gemeint wohl ‚unwrapped the worn leather pouch that had once held …‘.
 
 ## mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned – Note 2,8
 

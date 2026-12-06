@@ -12,10 +12,10 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 6 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 1,7 | Je Geschichte im Schnitt 0,3 harte und 2,7 weiche Fehler | 60,3 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-MLX-8bit.md) |
 | 7 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 1,8 | Je Geschichte im Schnitt 0,7 harte und 2,7 weiche Fehler | 85,2 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
 | 8 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 2,7 harte und 1,7 weiche Fehler | 82,7 | [Texte](geschichten/fr/gemma-4-26b-a4b-it-mxfp4.md) |
-| 9 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 4,8 | 2 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 1,0 harte und 5,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 0,0 | [Texte](geschichten/fr/Phi-4-reasoning-plus-MLX-4bit.md) |
-| 10 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | – |  | 58,9 | [Texte](geschichten/fr/unsloth--gpt-oss-20b.md) |
-| 11 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | – |  | 58,5 | [Texte](geschichten/fr/lmstudio-community--gpt-oss-20b.md) |
-| 12 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | – |  | 31,3 | [Texte](geschichten/fr/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 9 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 3,5 | Je Geschichte im Schnitt 4,7 harte und 4,7 weiche Fehler | 58,5 | [Texte](geschichten/fr/lmstudio-community--gpt-oss-20b.md) |
+| 10 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,0 weiche Fehler | 31,3 | [Texte](geschichten/fr/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 11 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 4,2 | Je Geschichte im Schnitt 7,7 harte und 7,0 weiche Fehler | 58,9 | [Texte](geschichten/fr/unsloth--gpt-oss-20b.md) |
+| 12 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 4,8 | 2 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 1,0 harte und 5,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 0,0 | [Texte](geschichten/fr/Phi-4-reasoning-plus-MLX-4bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -181,6 +181,90 @@ Einzelnoten der Läufe: 3,0 / 2,5 / 1,5
 - „révélant un petit carnet de cuir“ – Störende Wiederholung von «petit» im selben Satz («Un petit tiroir … un petit carnet»).
 - „En l'ouvrant, les mots de son grand-père apparurent“ – Falsch bezogenes Gérondif: Subjekt des Hauptsatzes («les mots») ist nicht das von «ouvrant». Besser: «Lorsqu’il l’ouvrit, les mots … apparurent».
 - „un battement de cœur sourd et menaçant“ – Störende Wiederholung im selben Satz («Les ombres s’étiraient, menaçantes … sourd et menaçant»); eines der beiden ersetzen, z. B. «sourd et oppressant».
+
+## lmstudio-community/gpt-oss-20b-GGUF (MXFP4) – Note 3,5
+
+[lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) · [Texte](geschichten/fr/lmstudio-community--gpt-oss-20b.md)
+
+Je Geschichte im Schnitt 4,7 harte und 4,7 weiche Fehler
+
+Einzelnoten der Läufe: 4,0 / 3,5 / 3,0
+
+**Harte Fehler (Auswahl)**
+
+- „de la vitrines“ – Numerusfehler: «de la vitrine».
+- „lui fit frissonner“ – Falsches Pronomen bei «faire» + intransitivem Infinitiv: «la fit frissonner».
+- „que Claire avait trouvé“ – Fehlender accord du participe passé (Bezug «cartes»): «avait trouvées».
+- „un petit gravure“ – Falsches Genus: «une petite gravure».
+- „Soudain, le cadran indiquait“ – Falsches Tempus: plötzliches Ereignis nach «Soudain» verlangt passé simple: «le cadran indiqua».
+- „de la montre continuait“ – Fehlende Kongruenz (Subjekt «les aiguilles»): «continuaient».
+- „Il parcourait, yeux rivés“ – Fehlendes Objekt (und fehlender Artikel): «Il parcourait les rayons, les yeux rivés sur …».
+- „il pensa, rappelant les histoires“ – Falsche Wortstellung im Redebegleitsatz und fehlendes Reflexivpronomen: «pensa-t-il, se rappelant les histoires».
+
+**Weiche Fehler (Auswahl)**
+
+- „sous les pavés usés“ – Sinnfehler: Die Boutique liegt nicht «unter» dem Pflaster und den Fassaden; gemeint etwa «entre les pavés usés et les vieilles façades» / «derrière une vieille façade».
+- „retire du poignet“ – Sinnfehler: Eine Taschenuhr trägt man nicht am Handgelenk; gemeint «lorsqu’on la sort du gousset» o. Ä.
+- „armoire de la montre“ – Falsches Wort: «armoire» (Schrank) statt «boîtier» (Gehäuse).
+- „au fil de pages jaunies“ – Sinnlose Fügung («au fil de» = im Lauf von); richtig: «un carnet de notes aux pages jaunies».
+- „liées à l'horloge“ – Falsche Wortwahl: Es geht um eine Taschenuhr («la montre»), nicht um eine «horloge».
+- „La prochaine journée d’automne“ – Falsche Wortwahl in der Vergangenheitserzählung: «prochain» bezieht sich auf die Sprechzeit; richtig «Le lendemain» / «Le jour suivant».
+
+## DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) – Note 4,0
+
+DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) · [Texte](geschichten/fr/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md)
+
+Je Geschichte im Schnitt 5,7 harte und 6,0 weiche Fehler
+
+Einzelnoten der Läufe: 4,5 / 4,0 / 3,5
+
+**Harte Fehler (Auswahl)**
+
+- „Lumière glissait doucement“ – Fehlender Artikel: «La lumière glissait doucement».
+- „qu’il n’arrivait plus que le toucher du cœur“ – Grammatisch zerstörter, unverständlicher Relativsatz (kein vollständiges Prädikat); muss neu formuliert werden.
+- „ne résidait pas à l’horloge“ – Falsche Präposition: «résider dans» – «ne résidait pas dans la montre elle-même mais dans l’héritage».
+- „s’arrêtaient en 13h“ – Falsche Präposition: «s’arrêtaient à/sur 13 h».
+- „impossibles à l’achèvement“ – Falsche Konstruktion: «impossible à» + Infinitiv – «impossibles à achever».
+- „la montre permett à Marius“ – Verstümmelte Verbform; richtig: «permettait à Marius».
+- „un nouvel horlogerie“ – Falsches Genus: «une nouvelle horlogerie» (gemeint wohl ohnehin «une nouvelle montre/horloge»).
+- „avrait besoin“ – Nicht existierende Verbform; richtig: «avait besoin» / «aurait besoin».
+
+**Weiche Fehler (Auswahl)**
+
+- „mais c’était elle qui semblait vibrer“ – Sinnfehler: Das «mais» ergibt keinen Gegensatz («sans doute l’objet le plus précieux … mais c’était elle»); die Logik des Satzes ist gestört.
+- „l’oreille encore humide d’émotion“ – Sinnfehler/falsches Wort: gemeint «l’œil encore humide d’émotion»; zudem spricht Marius sich selbst mit «Vous» an.
+- „sous les plumes de son ancien“ – Unverständliche Formulierung («son ancien» ohne Bezugswort; «plumes»?).
+- „s’ouvrait à la dernière fois que“ – Sinnloser Satz: Ein Griff kann sich nicht «à la dernière fois que …» öffnen.
+- „tourner l’horloge jusqu’à 13h“ – Falsche Wortwahl und Kollokation: gemeint «tourner les aiguilles de la montre jusqu’à 13 h»; «horloge» steht durchgehend fälschlich für «montre».
+- „royaume royal“ – Pleonastische, sinnlose Fügung; gemeint etwa «une servante de la cour».
+
+## unsloth/gpt-oss-20b-GGUF (Q4_K_S) – Note 4,2
+
+[unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) · [Texte](geschichten/fr/unsloth--gpt-oss-20b.md)
+
+Je Geschichte im Schnitt 7,7 harte und 7,0 weiche Fehler
+
+Einzelnoten der Läufe: 5,0 / 5,0 / 2,5
+
+**Harte Fehler (Auswahl)**
+
+- „à travers de l’angle“ – Falsche Präposition: «à travers» steht ohne «de» (oder «au travers de»); die Fügung ist zudem sinnlos. Korrektur etwa: «laissait voir, de biais, les étagères».
+- „quelque chose particulier“ – Fehlendes «de»: «quelque chose de particulier».
+- „je vous laisserai le garder“ – Falsches Genus des Pronomens (la montre): «je vous laisserai la garder».
+- „sous toutes ses angles“ – Falsches Genus: «angle» ist maskulin. Korrektur: «sous tous ses angles».
+- „il tourna le sillon d’une seule fois“ – Falsche Fügung: «d’une seule fois» gibt es nicht (richtig: «une seule fois» / «d’un seul coup»); außerdem kann man eine Rille («sillon») nicht drehen.
+- „fit retentir la gousset“ – Falsches Genus: «gousset» ist maskulin («le gousset»); der Fehler kommt dreimal vor («fit vibrer la gousset», «sonnait la gousset»).
+- „derrière un étagère“ – Falsches Genus: «une étagère».
+- „une petite porte coulissait“ – Falsches Tempus: plötzliches, einmaliges Ereignis nach «Soudain» verlangt passé simple: «une petite porte coulissa».
+
+**Weiche Fehler (Auswahl)**
+
+- „ne se rappelait pas qu’il était venu“ – Sinnfehler: gemeint ist «ne se rappelait pas comment/pourquoi il était venu»; so widerspricht sich der Satz.
+- „la petite cloche, ou“ – Sinnfehler: «gousset» ist die Westentasche, keine Glocke über dem Zifferblatt; das Wort wird im ganzen Text falsch verwendet.
+- „allongea la lumière“ – Sinnlose Kollokation; gemeint etwa «approcha la flamme» / «orienta la lumière».
+- „sans détourner son regard vers les murs“ – Schiefe Konstruktion: «détourner le regard de qqch»; gemeint wohl «sans détourner le regard des murs».
+- „répondit-elle en tendant une main tremblante“ – Sinnfehler: Sie «antwortet» auf ihre eigene Frage; richtig «ajouta-t-elle».
+- „Elle lui fit signe de suivre“ – Fehlendes Objektpronomen; idiomatisch: «Elle lui fit signe de la suivre».
 
 ## lmstudio-community/Phi-4-reasoning-plus-MLX-4bit – Note 4,8
 

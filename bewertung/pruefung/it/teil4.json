@@ -1,0 +1,154 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "pergameni", "problem": "Nicht existierende Form; korrekt «pergamene» (feminin)."},
+      {"zitat": "quello che colpì più di tutti", "problem": "Fehlendes Objektpronomen und falsche Form; korrekt «quello che la colpì più di tutto»."},
+      {"zitat": "capivo un frammento di saggezza", "problem": "Falsche Verbperson (1. statt 3. Person); korrekt «sentiva la melodia e capiva …»."},
+      {"zitat": "con il tempo che continui a scorrere", "problem": "Falscher Modus; korrekt Indikativ «che continua a scorrere»."}
+    ],
+    "weich": [
+      {"zitat": "Il suo nuovo proprietario, però, era un uomo anziano", "problem": "Sinnfehler: Widerspricht dem Vorsatz (Elena hat den Laden geerbt); gemeint offenbar «Il precedente proprietario»."},
+      {"zitat": "si dimise", "problem": "Falsche Wortwahl: «dimettersi» gilt für Ämter; für einen Handwerker «si ritirò»."},
+      {"zitat": "una maniglia di cuoio scuro", "problem": "Falsche Wortwahl: «maniglia» ist ein Tür-/Koffergriff; bei einer Uhr «un laccetto / una catenella»."},
+      {"zitat": "un piccolo bozzolo nascosto nella base", "problem": "Falsche Wortwahl: «bozzolo» (Kokon) ergibt hier keinen Sinn; gemeint «vano / scomparto»."},
+      {"zitat": "significa che il tempo è arrivato", "problem": "Calque von «the time has come»; idiomatisch «è giunto il momento»."},
+      {"zitat": "inscrizione", "problem": "Veraltete/unübliche Form; heute «iscrizione»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Lesbares, aber fehlerhaftes Italienisch mit mehreren Formfehlern und vielen unpassend gewählten Wörtern, die den Sinn verdunkeln."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "un quadrante inciso di simboli complicati", "problem": "Falsche Präposition; korrekt «inciso con simboli» (ebenso später «inciso di parole»)."},
+      {"zitat": "in modo di confondere", "problem": "Falsche Präposition in der Wendung; korrekt «in modo da» bzw. «come per»."},
+      {"zitat": "libri polverni", "problem": "Nicht existierendes Wort; korrekt «libri polverosi»."},
+      {"zitat": "per proteg", "problem": "Satz bricht mitten im Wort ab («proteggere …»), danach setzt der Text mit einem neuen Absatz fort."}
+    ],
+    "weich": [
+      {"zitat": "non sapeva mai il suo vero valore", "problem": "Schiefe Tempus-/Adverbverbindung; idiomatisch «non ne aveva mai conosciuto il vero valore»."},
+      {"zitat": "il vento faceva fruscio nelle finestre", "problem": "Unidiomatisch; besser «il vento frusciava contro le finestre»."},
+      {"zitat": "lo avvicinò al suo orologio", "problem": "Sinnfehler: Die Uhr wird «ihrer Uhr» genähert; gemeint «al suo orecchio»."},
+      {"zitat": "idea di una mera superstizione", "problem": "Sinnfehler/falsche Kollokation («confondere l'idea»); gemeint «come per scacciare l'idea di una mera superstizione»."},
+      {"zitat": "Marta legò le parole con lo sguardo curato", "problem": "Falsche Wortwahl: «legò» (band) statt «lesse»; «sguardo curato» statt «sguardo attento»."},
+      {"zitat": "si avventò nella soffitta", "problem": "Falsche Wortwahl: «avventarsi» heißt sich auf etwas stürzen; gemeint «si precipitò in soffitta»."},
+      {"zitat": "un messaggio dalla donna dei suoi antenati", "problem": "Schiefe Formulierung; gemeint «un messaggio di una sua antenata»."},
+      {"zitat": "che avevano resistito al fascismo in quelle ore buie", "problem": "Derselbe ganze Satz («Marta comprese che l'orologio era stato tramandato …») wird dreimal fast wörtlich wiederholt."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stark fehlerhaftes, stellenweise sinnentleertes Italienisch mit falschen Wörtern, wörtlichen Satzwiederholungen und einem mitten im Text abgebrochenen Satz (das Textende selbst ist vollständig)."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "mostrii", "problem": "Falsche Verbform; korrekt «mostrai»."},
+      {"zitat": "Scrivei le prime pagine", "problem": "Falsche Verbform; passato remoto ist «Scrissi» (dem Sinn nach wohl «Lessi»)."}
+    ],
+    "weich": [
+      {"zitat": "Una manciata di ossa", "problem": "Sinnfehler: «eine Handvoll Silberknochen» ist unverständlich; gemeint wohl «maglie / una catenella d'argento»."},
+      {"zitat": "la porta dell’orologio si spalancò", "problem": "Falsche Wortwahl: Eine Uhr hat keine «porta»; korrekt «il coperchio dell'orologio si aprì»."},
+      {"zitat": "gli orari", "problem": "Falsche Wortwahl: «orari» sind Fahr-/Zeitpläne; gemeint «l'ora»."},
+      {"zitat": "incassato in argento", "problem": "Falsche Wortwahl: «incassato» (eingelassen/kassiert) statt «impresso / inciso in argento»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Syntaktisch meist korrekt, aber mit zwei falschen Verbformen und mehreren sinnwidrig gewählten Wörtern."
+  },
+  "T04": {
+    "hart": [
+      {"zitat": "un orologia da Milano", "problem": "Nicht existierendes Wort und falsche Präposition; korrekt «un orologiaio di Milano»."},
+      {"zitat": "della botte di Pietra", "problem": "Falsches Wort und falsch geschriebener Name; korrekt «della bottega di Pietro»."},
+      {"zitat": "sussurrire", "problem": "Nicht existierende Verbform; korrekt «sussurrare»."},
+      {"zitat": "da mezza secolo", "problem": "Genusfehler und falsche Präposition; korrekt «di mezzo secolo fa»."},
+      {"zitat": "sepolcrico", "problem": "Nicht existierendes Wort; gemeint «sepolto» / «sepolcrale»."},
+      {"zitat": "sepolcrata", "problem": "Nicht existierendes Wort; gemeint etwa «sepolta» / «consumata»."},
+      {"zitat": "custodava", "problem": "Falsche Konjugation; korrekt «custodiva»."},
+      {"zitat": "comprendette", "problem": "Falsche Form des passato remoto; korrekt «comprese»."},
+      {"zitat": "con sorriso", "problem": "Fehlender Artikel; korrekt «con un sorriso»."}
+    ],
+    "weich": [
+      {"zitat": "come se fossero scritti con la stessa mano", "problem": "Sinnfehler: «mit derselben Hand der Uhr geschrieben» ist unverständlich."},
+      {"zitat": "aveva sempre trattenuto quel tesoro in silenzio", "problem": "Falsche Wortwahl: «trattenuto» statt «custodito»."},
+      {"zitat": "Con delicate mani", "problem": "Unidiomatische Wortstellung (Calque von «with delicate hands»); korrekt «Con mani delicate» / «Con delicatezza»."},
+      {"zitat": "le memorie rimangono", "problem": "Calque von «memories»; idiomatisch «i ricordi rimangono»."},
+      {"zitat": "Lucia si avventò nella campagna", "problem": "Falsche Wortwahl: «avventarsi» statt «si avventurò»."},
+      {"zitat": "una vecchia botta di legno con un vetro di rame", "problem": "Sinnfehler: «botta» heißt Schlag (gemeint «botola / cassetta»), und «Glas aus Kupfer» ist widersinnig."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr schwaches Italienisch mit zahlreichen erfundenen Wörtern, falschen Verbformen und streckenweise unverständlichen Sätzen."
+  },
+  "T05": {
+    "hart": [
+      {"zitat": "al suo nipote Luca", "problem": "Kein Artikel bei Possessiv + Verwandtschaftsname im Singular; korrekt «a suo nipote Luca»."},
+      {"zitat": "la luce del lampone", "problem": "Falsches Wort («lampone» = Himbeere); gemeint «lampione» / «lampadario» (ebenso «sotto il lampone»)."},
+      {"zitat": "la lancetta degli minuti", "problem": "Falsche Artikelform; korrekt «dei minuti»."},
+      {"zitat": "Dentro troveva", "problem": "Nicht existierende Verbform; korrekt «Dentro trovò»."},
+      {"zitat": "un vecchio pergamino", "problem": "Nicht existierendes Wort; korrekt «una vecchia pergamena»."},
+      {"zitat": "Mentre leggiava", "problem": "Falsche Konjugation; korrekt «Mentre leggeva»."},
+      {"zitat": "si fermarono sul 11:11", "problem": "Uhrzeiten mit femininem Plural; korrekt «sulle 11:11»."},
+      {"zitat": "chi avevano passato le ore", "problem": "Kongruenzfehler: «chi» verlangt Singular («chi aveva passato») bzw. «coloro che avevano passato»."},
+      {"zitat": "la presenza del suo nonno", "problem": "Kein Artikel bei Possessiv + Verwandtschaftsname im Singular; korrekt «di suo nonno»."}
+    ],
+    "weich": [
+      {"zitat": "custodirà più di tempo", "problem": "Calque von «more than time»; idiomatisch «custodirà più del semplice tempo»."},
+      {"zitat": "afferrò il pendolo", "problem": "Sinnfehler: Eine Taschenuhr hat kein Pendel; gemeint «afferrò l'orologio»."},
+      {"zitat": "appena al di là della manica", "problem": "Falsche Wortwahl: «manica» (Ärmel) ergibt keinen Sinn; gemeint wohl «corona»."},
+      {"zitat": "Una piccola fessura si aprì, rivelando una piccola porta", "problem": "Störende Wiederholung «piccolo/piccola» und «aprì … si aprì» in direkt benachbarten Sätzen."},
+      {"zitat": "Sono tuo nonno", "problem": "Sinnfehler: Sprecherin ist die Großmutter; gemeint «È tuo nonno»."},
+      {"zitat": "era lui da quando aveva 17 anni", "problem": "Sinnfehler: «da quando» (seit) statt «quando aveva 17 anni» / «a 17 anni»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Verständliche Erzählung, sprachlich aber mit vielen elementaren Fehlern bei Verbformen, Artikeln und Wortwahl."
+  },
+  "T06": {
+    "hart": [
+      {"zitat": "lungo i suoi dita", "problem": "Genusfehler: Plural «dita» ist feminin; korrekt «lungo le sue dita»."},
+      {"zitat": "non avrebbe mai più aperto", "problem": "Fehlendes Reflexivpronomen/falsche Kongruenz; korrekt «la porta … non si sarebbe mai più aperta»."}
+    ],
+    "weich": [
+      {"zitat": "una pellicola trasparente di velluto rosso", "problem": "Sinnfehler: Eine «durchsichtige Folie aus rotem Samt» ist widersinnig."},
+      {"zitat": "il carattere delle mani del marito", "problem": "Falsche Wortwahl; gemeint «la grafia / la calligrafia del marito»."},
+      {"zitat": "Livia sentì come se il vento cambiasse", "problem": "Calque von «felt as if»; idiomatisch «ebbe la sensazione che il vento cambiasse»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Überwiegend flüssiges Italienisch mit zwei klaren Grammatikfehlern und einigen semantisch schiefen Stellen."
+  },
+  "T07": {
+    "hart": [
+      {"zitat": "In quel istante", "problem": "Fehlende Elision vor Vokal; korrekt «In quell'istante» (kommt zweimal vor)."}
+    ],
+    "weich": [
+      {"zitat": "il vento portò via un piccolo pacchetto", "problem": "Sinnfehler: «portò via» (trug fort) statt «le portò / fece arrivare», da sie das Päckchen anschließend öffnet."},
+      {"zitat": "le frecce del suo orologio", "problem": "Falsche Wortwahl: Uhrzeiger heißen «lancette», nicht «frecce»."},
+      {"zitat": "negli annali", "problem": "Falsche Wortwahl: In «Annalen» kann man keinen Gegenstand verstecken; gemeint «negli archivi / nei depositi»."},
+      {"zitat": "la lente d’ottica", "problem": "Unidiomatisch; korrekt «la lente d'ingrandimento»."},
+      {"zitat": "vide il passato accostarsi davanti ai suoi occhi", "problem": "Falsche Wortwahl: «accostarsi» statt «scorrere / sfilare davanti ai suoi occhi»."},
+      {"zitat": "sul pavimento del parco", "problem": "Falsche Wortwahl: «pavimento» gilt für Innenräume; im Park «a terra / sul selciato»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch weitgehend korrekt, aber mit vielen unpassenden Wörtern und schiefen Bildern, die übersetzt oder beliebig wirken."
+  },
+  "T08": {
+    "hart": [
+      {"zitat": "segreti mai dette", "problem": "Kongruenzfehler; korrekt «segreti mai detti»."},
+      {"zitat": "Alzù", "problem": "Nicht existierendes Wort am Satzanfang; der Satz ist unverständlich (gemeint evtl. «All'improvviso»)."},
+      {"zitat": "ingialbite", "problem": "Nicht existierendes Wort; korrekt «ingiallite»."},
+      {"zitat": "cucciarello", "problem": "Nicht existierendes Wort; gemeint «cucchiaino»."}
+    ],
+    "weich": [
+      {"zitat": "dalla zia nonna", "problem": "Unidiomatische Verwandtschaftsbezeichnung; korrekt «dalla prozia» (kommt zweimal vor)."},
+      {"zitat": "Il suo involucro era un semplice orologio da taschino", "problem": "Sinnfehler: Die «Hülle» der Uhr ist nicht die Uhr; der Satz ist logisch verunglückt."},
+      {"zitat": "mentre accendeva la porta con il suo ticchettio meccanico", "problem": "Sinnfehler: «eine Tür anzünden/einschalten» ergibt keinen Sinn."},
+      {"zitat": "Non era un suono di lancio", "problem": "Sinnfehler/falsche Wortwahl: «suono di lancio» ist unverständlich (gemeint evtl. «di lancette»)."},
+      {"zitat": "una stupa", "problem": "Unpassendes Wort (buddhistisches Bauwerk, zudem maskulin: «uno stupa»); gemeint wohl «un'urna / una teca»."},
+      {"zitat": "un promemoria che le vere ricchezze", "problem": "Calque von «a reminder that»; idiomatisch «un monito a ricordare che …»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Formal als Geschichte erkennbar, sprachlich aber mit erfundenen Wörtern und mehreren sinnlosen Sätzen deutlich unter muttersprachlichem Niveau."
+  }
+}

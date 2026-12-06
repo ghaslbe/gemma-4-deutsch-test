@@ -223,6 +223,113 @@
       "weich": 4
     }
   },
+  "lmstudio-community--gpt-oss-20b": {
+    "note": 2.2,
+    "noten_laeufe": [
+      2.5,
+      2.0,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,3 harte und 3,0 weiche Fehler",
+    "fehler": [
+      "„donde parecía haber sido oculta algo“ – Fehlende Kongruenz: «algo» ist maskulin/neutral, also «oculto»; besser «donde parecía haberse ocultado algo».",
+      "„las engranajes del objeto“ – Falsches Genus: «engranaje» ist maskulin, also «los engranajes del objeto».",
+      "„la vieja ático“ – Falsches Genus: «ático» ist maskulin, also «del viejo ático».",
+      "„recordándole a todos los que lo llevaban“ – Fehlende Numeruskongruenz des Pronomens mit dem pluralischen Objekt: «recordándoles a todos los que lo llevaban»."
+    ],
+    "weiche_fehler": [
+      "„Decidió que ese día iría al río Grande“ – Schiefer Zeitbezug: die Szene spielt nachts, der Aufbruch erfolgt erst am Morgen; gemeint «al día siguiente».",
+      "„tomó el reloj bajo su brazo“ – Schiefe Formulierung: eine Taschenuhr trägt man nicht «unter dem Arm»; besser «se guardó el reloj en el bolsillo» oder «tomó el reloj».",
+      "„justo fuera de San Lorenzo“ – Lehnübersetzung von engl. «just outside»; idiomatisch «a las afueras de San Lorenzo».",
+      "„filigranas que se desprendían“ – Falsche Wortwahl: «desprenderse» heißt sich ablösen; gemeint «que se extendían» oder «se ramificaban».",
+      "„un latido que recordaba viejos recuerdos“ – Störende Wiederholung desselben Wortstamms («recordaba … recuerdos»); besser «que evocaba viejos recuerdos».",
+      "„La letra hablaba de amor“ – Falscher Freund: «letra» ist die Handschrift bzw. der Liedtext; gemeint «La carta hablaba de amor»."
+    ],
+    "kommentare": [
+      "Verständliches, aber etwas hölzernes Spanisch mit zwei Kongruenz- bzw. Genusfehlern und mehreren schiefen Wendungen.",
+      "Weitgehend flüssiges Spanisch mit einem Genusfehler gleich im ersten Satz und einigen ungenauen Wortwahlen.",
+      "Überwiegend korrektes Spanisch mit einem Kongruenzfehler und einigen unpräzisen bzw. schiefen Formulierungen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 4,
+      "weich": 9
+    }
+  },
+  "openai-gpt-oss-20b-light-uncensored-neo-imatrix": {
+    "note": 3.7,
+    "noten_laeufe": [
+      4.0,
+      4.0,
+      3.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 5,0 harte und 5,3 weiche Fehler",
+    "fehler": [
+      "„delicados filigranos“ – Falsches Genus bzw. falsche Form: das Wort lautet «filigrana» (feminin), also «delicadas filigranas».",
+      "„tinta casi negra y mármolina“ – «mármolina» existiert so nicht (allenfalls «marmolina» ohne Akzent als Baustoff) und ergibt hier keinen Sinn; streichen oder z. B. «tinta casi negra».",
+      "„que abriaba el acceso“ – Falsche Verbform: das Imperfekt von «abrir» lautet «abría».",
+      "„no es en tesoros materiales“ – ser/estar verwechselt: «La verdadera herencia no está en tesoros materiales».",
+      "„sus lágrimas mezclaban con el brillo“ – Fehlendes Reflexivpronomen: «sus lágrimas se mezclaban con el brillo».",
+      "„una cámara secre llena“ – Verstümmeltes Wort: «una cámara secreta llena».",
+      "„había pasado desapercibla“ – Nicht existierendes Wort: korrekt «había pasado desapercibida».",
+      "„ambos sonriendo“ – Fehlende Genuskongruenz: Marta und ihre Großmutter sind weiblich, also «ambas sonriendo» (zudem idiomatisch «en brazos de su abuela» statt «en las manos»)."
+    ],
+    "weiche_fehler": [
+      "„fotografías amarilladas“ – Unübliche Bildung; idiomatisch «fotografías amarillentas».",
+      "„Su pulsera estaba incrustada“ – Sinnfehler: eine Taschenuhr hat kein Armband («pulsera»); gemeint «su caja» oder «su tapa», zudem besser «adornada con» statt «incrustada con».",
+      "„descubriendo un pasadoble en la pared“ – Falsches Wort: «pasadoble» ist ein Tanz bzw. Musikstück; gemeint «un pasadizo» oder «un panel falso».",
+      "„Sus manos temblorosas“ – Störende Wiederholung direkt nach «recuerdos que parecían temblar» im Satz davor.",
+      "„que la viuda encontró“ – Sinnfehler: «la viuda» hat keinen Bezug im Text; gemeint ist Marta («que encontró en un cajón»).",
+      "„la ventana del horóscopo de la caja“ – Unverständliche Wortwahl: ein «Horoskopfenster» gibt es an einer Uhr nicht; gemeint evtl. «la ventanilla de la caja»."
+    ],
+    "kommentare": [
+      "Sprachlich deutlich fehlerhaft: mehrere nicht existierende oder verstümmelte Wörter, falsche Verbformen und sinnwidrige Vokabeln stören den Lesefluss erheblich.",
+      "Sprachlich schwach: mehrere Grammatik- und Schreibfehler sowie zahlreiche sinnwidrige oder unbeholfene Formulierungen.",
+      "Grammatisch mehrfach fehlerhaft und an vielen Stellen logisch oder idiomatisch schief, wirkt stellenweise wie eine Übersetzung."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 15,
+      "weich": 16
+    }
+  },
+  "unsloth--gpt-oss-20b": {
+    "note": 2.8,
+    "noten_laeufe": [
+      3.0,
+      3.0,
+      2.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 3,0 harte und 3,0 weiche Fehler",
+    "fehler": [
+      "„sin imaginarle que“ – Überzähliges Pronomen: korrekt «sin imaginar que».",
+      "„mucho más literal del que la ciencia ficción“ – Falsche Vergleichskonstruktion: «mucho más literal de lo que la ciencia ficción alguna vez describió».",
+      "„se desvanía“ – Falsche Verbform: das Imperfekt von «desvanecerse» lautet «se desvanecía».",
+      "„un viejo relojesero“ – Nicht existierendes Wort: korrekt «un viejo relojero».",
+      "„Se dio cuenta entonces que“ – Queísmo: «darse cuenta» verlangt «de»: «Se dio cuenta entonces de que».",
+      "„se dio cuenta que no había pasado“ – Erneut Queísmo: «se dio cuenta de que no había pasado»; zudem fehlt vor dem Teilsatz eine Konjunktion («y se dio cuenta …»).",
+      "„Mateo les contaba la historia“ – Fehlende Numeruskongruenz: Bezugswort ist das singularische «alguien», also «Mateo le contaba la historia».",
+      "„Pasó las primeras horas de esa noche a estudiar“ – Falsche Konstruktion: «pasar + Zeitangabe» verlangt das Gerundium: «Pasó las primeras horas de esa noche estudiando»."
+    ],
+    "weiche_fehler": [
+      "„las voces de Marta“ – Schiefer Plural für eine einzelne Sprecherin; gemeint «la voz de Marta».",
+      "„empezó a hacer un tic más“ – Schiefe Formulierung: ein einzelnes Ticken kann man nicht «zu machen beginnen»; besser «Cuando el reloj dio un tic más».",
+      "„Luis volvió al presente con su casa en silencio“ – Unidiomatische Fügung und inhaltliche Dopplung (die Rückkehr in die Gegenwart wurde kurz zuvor bereits erzählt); besser «Luis se encontró de nuevo en su casa silenciosa».",
+      "„un filigranado finísimo“ – Unübliche Bildung; idiomatisch «una filigrana finísima» oder «un afiligranado finísimo».",
+      "„No tardaba en notar que“ – Tempus-/Aspektbruch: nach «siempre había sentido» passt «No había tardado en notar» bzw. «No tardó en notar».",
+      "„el mundo estaba cambiado“ – Unidiomatisch; üblich «el mundo había cambiado»."
+    ],
+    "kommentare": [
+      "Lesbar, aber mit drei klaren Grammatik- bzw. Formfehlern und mehreren unbeholfenen Wendungen.",
+      "Im Ganzen verständlich, aber mit einem erfundenen Wort, wiederholtem Queísmo und kleineren Tempus- und Kongruenzschwächen.",
+      "Größtenteils korrektes, etwas umständliches Spanisch mit zwei eindeutigen Konstruktionsfehlern und einigen logisch oder zeitlich schiefen Stellen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 9,
+      "weich": 9
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.3,
     "noten_laeufe": [

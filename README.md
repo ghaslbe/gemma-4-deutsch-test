@@ -1,7 +1,7 @@
 # gemma-4-deutsch-test
 
 Welches lokale Modell schreibt am besten Deutsch (und Englisch, Italienisch, Französisch, Spanisch), und welches ist am schnellsten?
-Getestet wurden acht gemma-4-Varianten und Phi-4 auf einem Apple M5 Max (128 GB) mit oMLX.
+Getestet wurden acht gemma-4-Varianten und Phi-4 (über oMLX) sowie drei gpt-oss-20b-Varianten (über LM Studio) auf einem Apple M5 Max (128 GB).
 Aufgabe: eine Kurzgeschichte zu „Das Geheimnis der silbernen Taschenuhr“, in fünf Sprachen, je drei Läufe.
 
 **Ergebnisse: [github/README.md](github/README.md)**
@@ -14,7 +14,7 @@ Aufgabe: eine Kurzgeschichte zu „Das Geheimnis der silbernen Taschenuhr“, in
 
 ```sh
 export LLM_BASE=http://<server>:8000/v1   # OpenAI-kompatible Schnittstelle
-export LLM_KEY=<api-key>
+export LLM_KEY=<api-key>                  # leer lassen, wenn der Server keinen braucht (LM Studio)
 python3 bench.py                 # alle gemma-4-Modelle, 5 Sprachen x 3 Läufe
 python3 bench.py <modell-id>     # einzelne Modelle
 python3 noten.py                 # Noten aus den Fehlerlisten berechnen

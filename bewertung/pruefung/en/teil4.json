@@ -1,0 +1,117 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "She took the watch, the map, and followed the path", "problem": "Fehlerhafte Aufzählung (fehlendes ‚and‘): zwei Objekte und ein zweites Verb werden wie eine Dreierreihe behandelt. Richtig: ‚She took the watch and the map and followed the path‘."}
+    ],
+    "weich": [
+      {"zitat": "unfolded the worn leather straps that had once cradled", "problem": "Schiefes Bild/falsche Wortwahl: Eine Taschenuhr hat keine Lederriemen, die man ‚entfaltet‘ und die Finger ‚wiegen‘; gemeint wohl ‚unwrapped the worn leather pouch that had once held …‘."},
+      {"zitat": "A faint line ran along its back, almost invisible except for the faintest gleam", "problem": "Störende Wortwiederholung ‚faint … faintest‘ im selben Satz; z. B. ‚A thin line … except for the faintest gleam‘."},
+      {"zitat": "The ink faded into a looping script", "problem": "Sinnfehler: Tinte ‚verblasst‘ nicht ‚zu einer Schrift‘; gemeint ‚The faded ink formed a looping script‘."},
+      {"zitat": "across rusted iron gates", "problem": "Unpassende Präposition: Einem Weg folgt man ‚through‘ oder ‚past‘ Tore, nicht ‚across‘."},
+      {"zitat": "The key inside the watch, when turned, fit perfectly.", "problem": "Schief und unlogisch: Ein Schlüssel wurde nie erwähnt, und er passt nicht erst ‚when turned‘; gemeint etwa ‚The key hidden inside the watch fit perfectly and turned.‘"},
+      {"zitat": "through generations ahead", "problem": "Unidiomatisch; üblich ist ‚through the generations to come‘ / ‚for generations to come‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Lesbares Englisch, aber mit auffällig vielen schiefen Bildern, unpräzisen Bezügen und einer fehlerhaften Aufzählung."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "The secret wasn’t lie in its design", "problem": "Falsche Verbform: ‚wasn’t lie‘ ist ungrammatisch; richtig ‚The secret didn’t lie in its design‘ (oder ‚wasn’t in its design‘)."}
+    ],
+    "weich": [
+      {"zitat": "from the dusty estate sale", "problem": "Sinnfehler: Man ‚erbt‘ (‚inherited‘) nichts ‚from an estate sale‘; entweder ‚inherited … from her grandmother’s estate‘ oder ‚bought … at the estate sale‘."},
+      {"zitat": "She unfolded the lid with a click", "problem": "Falsche Wortwahl: Einen Deckel klappt man auf (‚opened‘ / ‚flipped open‘), man ‚entfaltet‘ ihn nicht."},
+      {"zitat": "who wore her smile like", "problem": "Schiefes, unverständliches Bild (‚wore her smile like he’d found his way home‘): Er kann nicht ‚ihr‘ Lächeln tragen; gemeint wohl ‚who smiled at her as if he’d found his way home‘."},
+      {"zitat": "leaving behind a letter she never sent", "problem": "Sinnfehler im Bezug: Er kann keinen Brief hinterlassen, den sie nie abgeschickt hat; gemeint ‚a letter he never sent‘ oder ‚a letter she never answered‘."},
+      {"zitat": "to be solved but honored for being remembered", "problem": "Schiefe Parallelkonstruktion und unklarer Sinn: ‚didn’t need to be solved but honored‘ verlangt ‚but to be honored‘; ‚honored for being remembered‘ ist zudem unidiomatisch (etwa ‚only to be honored and remembered‘)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Oberflächlich flüssig, aber mit einer klar falschen Verbform und mehreren Sätzen, deren Bezüge oder Bilder nicht aufgehen."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [
+      {"zitat": "just enough to fit between thumb and forefinger", "problem": "Unvollständige Wendung nach ‚not big‘: gemeint ‚just big enough‘ bzw. ‚small enough to fit between thumb and forefinger‘."},
+      {"zitat": "an identical key that matched", "problem": "Schiefe Formulierung: ‚identical‘ ohne Bezugsgröße und doppelt mit ‚that matched‘; gemeint ‚a key that matched the watch’s crown‘."},
+      {"zitat": "her great-grandfather had married her great-great-grandmother", "problem": "Sinnfehler bei den Verwandtschaftsgraden: Der Urgroßvater heiratet die Urgroßmutter (‚great-grandmother‘), nicht die Ururgroßmutter."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch korrektes, gut lesbares Englisch mit wenigen ungenauen Formulierungen und einem Bezugsfehler."
+  },
+  "T04": {
+    "hart": [
+      {"zitat": "The filigree lights up in silver", "problem": "Falsche Zeitform (Tempusbruch): Präsens mitten in der Erzählung im Präteritum; richtig ‚The filigree lit up in silver‘."}
+    ],
+    "weich": [
+      {"zitat": "the weight felt oddly warm against her palm", "problem": "Schief: Ein ‚Gewicht‘ kann nicht warm sein (gemeint ‚the metal felt oddly warm‘); zudem heißt es zwei Sätze später ‚feeling the cold metal against her fingers‘."},
+      {"zitat": "The tick of its pendulum", "problem": "Falscher Begriff: Eine Taschenuhr hat kein Pendel (‚pendulum‘); gemeint ‚the tick of its movement‘ / ‚its ticking‘. Kehrt später wieder (‚The watch’s pendulum swung‘)."},
+      {"zitat": "turned the tiny keyhole with her fingernail", "problem": "Sinnfehler: Ein Schlüsselloch lässt sich nicht drehen; gemeint etwa ‚probed the tiny keyhole‘ oder ‚turned the tiny dial‘."},
+      {"zitat": "Her great-great-uncle had hidden it", "problem": "Widersprüchlicher Bezug: Im Satz davor gehörte die Uhr dem ‚great-grandfather‘; hier ist plötzlich vom ‚great-great-uncle‘ die Rede."},
+      {"zitat": "He wrote on the parchment instructions", "problem": "Verunglückte Wortstellung (liest sich wie ‚parchment instructions‘); richtig ‚He wrote instructions on the parchment:‘."},
+      {"zitat": "She set the watch on her wrist", "problem": "Sinnfehler: Eine Taschenuhr trägt man nicht am Handgelenk; gemeint etwa ‚slipped the watch into her pocket‘ / ‚held the watch in her palm‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Verständlich, aber mit einem klaren Tempusfehler sowie etlichen falschen Begriffen und widersprüchlichen Bezügen."
+  },
+  "T05": {
+    "hart": [
+      {"zitat": "turned to sharp scent of metal", "problem": "Fehlender Artikel: richtig ‚turned to the sharp scent of metal‘ (oder ‚a sharp scent‘)."},
+      {"zitat": "the ink had faded but still legible", "problem": "Fehlendes Verb: richtig ‚the ink had faded but was still legible‘."}
+    ],
+    "weich": [
+      {"zitat": "its brass case polished to a mirror shine", "problem": "Widerspruch in der Bezeichnung: eine ‚silver pocket watch‘ mit ‚brass case‘; später heißt es ‚the silver case‘. Gemeint ‚its silver case‘."},
+      {"zitat": "weight was surprisingly heavy for its size", "problem": "Schiefe Kollokation: Ein Gewicht ist nicht ‚heavy‘; richtig ‚The watch was surprisingly heavy for its size‘."},
+      {"zitat": "like a picture from an old photograph", "problem": "Tautologisch/schief: ‚a picture from a photograph‘; gemeint ‚like an old photograph‘ oder ‚like a scene from an old photograph‘."},
+      {"zitat": "the silent ticking of seconds", "problem": "Oxymoron: Ein Ticken ist nicht ‚silent‘; gemeint ‚the steady ticking‘ oder ‚the silent passing of seconds‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Erzählerisch flüssig, aber mit zwei eindeutigen Auslassungsfehlern und mehreren schiefen Formulierungen."
+  },
+  "T06": {
+    "hart": [
+      {"zitat": "She placed the watch on her chest pocket", "problem": "Falsche Präposition: richtig ‚in her breast pocket‘ (bzw. ‚in her chest pocket‘)."}
+    ],
+    "weich": [
+      {"zitat": "the clock's hands seemed to pause", "problem": "Falscher Begriff für eine Taschenuhr: ‚clock‘ statt ‚watch‘; richtig ‚the watch’s hands‘."},
+      {"zitat": "she placed the watch on her wrist", "problem": "Sinnfehler: Eine Taschenuhr trägt man nicht am Handgelenk; gemeint etwa ‚laid the watch in her palm‘."},
+      {"zitat": "tucked it back into the attic", "problem": "Unidiomatisch und unlogisch: Man ‚steckt‘ nichts ‚in den Dachboden‘, und die Uhr wurde eben erst in die Tasche gesteckt; gemeint etwa ‚then returned it to the attic‘."},
+      {"zitat": "the same old clock in her pocket would hum softly", "problem": "Verunglückter Schlusssatz: Der Satz nach dem Gedankenstrich hängt syntaktisch in der Luft (‚never again looked at 7:13—until the day …, the same old clock … would hum‘), ‚clock‘ steht für die Uhr, die laut Text verschwunden ist, und ‚again‘ wird doppelt gesetzt."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Überwiegend korrekte Einzelsätze, aber mit falscher Präposition, falschen Begriffen und einem syntaktisch entgleisten Schlusssatz."
+  },
+  "T07": {
+    "hart": [],
+    "weich": [
+      {"zitat": "their smiles caught mid-step", "problem": "Schiefes Bild: Ein Lächeln kann nicht ‚mid-step‘ eingefangen sein; gemeint ‚the two of them caught mid-step, smiling‘."},
+      {"zitat": "tucked between lines was a folded map", "problem": "Sinnfehler: Eine gefaltete Karte steckt zwischen Seiten, nicht ‚zwischen Zeilen‘; richtig ‚tucked between the pages‘."},
+      {"zitat": "as if it had been mowed for decades", "problem": "Sinnfehler: Mähen macht den Boden nicht weicher; gemeint wohl ‚as if it had been dug over‘ / ‚turned‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch sauberes Englisch, dessen Bilder an mehreren Stellen nicht aufgehen."
+  },
+  "T08": {
+    "hart": [],
+    "weich": [
+      {"zitat": "until a stone bridge arched over a quiet stream", "problem": "Schiefer Anschluss: ‚It led her through … until a stone bridge arched‘ ergibt keinen sauberen Zeitbezug; gemeint ‚until she reached a stone bridge arching over a quiet stream‘."},
+      {"zitat": "She would learn to craft clocks again", "problem": "Falsch gesetztes ‚again‘: Elise hat nie Uhren gebaut; gemeint ‚She would learn to craft clocks, just as Thomas had‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sauberes, flüssiges Englisch ohne Grammatikfehler; nur zwei schiefe Anschlüsse."
+  },
+  "T09": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich korrektes, idiomatisches Englisch ohne sicher anzustreichende Stellen; Schwächen liegen allenfalls in der Handlungslogik."
+  }
+}

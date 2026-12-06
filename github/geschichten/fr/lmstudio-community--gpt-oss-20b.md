@@ -2,7 +2,7 @@
 
 Hugging Face: [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) · Größe: 11,28 GB · Name auf dem Server: `lmstudio-community--gpt-oss-20b`
 
-Note Französisch: **–**
+Note Französisch: **3,5**
 
 ## Lauf 1
 

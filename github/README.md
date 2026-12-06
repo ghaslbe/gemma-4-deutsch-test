@@ -1,17 +1,16 @@
 # Lokale Modelle im Sprachtest: „Das Geheimnis der silbernen Taschenuhr“
 
-> **Nachtrag läuft:** Drei gpt-oss-20b-Modelle (GGUF) sind über LM Studio nachgemessen und stehen in den Tabellen, die Noten folgen. Ihre Geschwindigkeit ist nur eingeschränkt mit den oMLX-Zahlen vergleichbar: anderer Server, keine Referenzmessung, und auf dem Rechner lief während der Messung parallel ein weiteres Programm.
-
-Neun lokale Modelle (acht gemma-4-Varianten und Phi-4) haben dieselbe Kurzgeschichte in fünf Sprachen geschrieben, je dreimal. Gemessen wurde die Geschwindigkeit, benotet wurde die Sprache.
+Zwölf lokale Modelle (acht gemma-4-Varianten, Phi-4 und drei gpt-oss-20b-Varianten) haben dieselbe Kurzgeschichte in fünf Sprachen geschrieben, je dreimal. Gemessen wurde die Geschwindigkeit, benotet wurde die Sprache.
 
 ## Ergebnis
 
 - **Bestes Deutsch und zugleich am schnellsten:** [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) – Deutsch-Note 1,8, rund 139 Token/s, eine Geschichte in 5,8 Sekunden.
 - **Beste Sprache insgesamt:** [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) – Schnitt 1,38 über alle fünf Sprachen, in Deutsch ebenfalls 1,8. Es ist aber rund neunmal langsamer: 15 Token/s, 54 Sekunden je Geschichte.
-- **Deutsch ist für alle die schwierigste Sprache:** Im Schnitt 1,7 harte Fehler je deutscher Geschichte, gegenüber 0,1 in Englisch und 0,5 bis 0,7 in Italienisch, Französisch und Spanisch. Typisch sind erfundene Wörter („tannten“, „Gedächängen“, „Schreibtlampe“), falsche Kasus und Genera.
+- **Deutsch ist für alle die schwierigste Sprache:** Bei gemma-4 und Phi-4 im Schnitt 1,7 harte Fehler je deutscher Geschichte, gegenüber 0,1 in Englisch und 0,5 bis 0,7 in Italienisch, Französisch und Spanisch. Typisch sind erfundene Wörter („tannten“, „Gedächängen“, „Schreibtlampe“), falsche Kasus und Genera.
 - **Die 4-Bit-Varianten des 26B-A4B liegen dicht beieinander:** 131 bis 139 Token/s und Schnittnoten von 1,68 bis 1,76. Bei drei Texten je Sprache sind diese Abstände Zufall. Nur die MXFP4-Variante fällt mit 2,14 etwas ab.
 - **8 Bit lohnt sich beim 26B-A4B kaum:** Die doppelt so große 8-Bit-Variante hat den besten 26B-Schnitt (1,60), aber nur um ein Zehntel, ist in Deutsch sogar schwächer (2,5) und rund 30 % langsamer.
 - **Nachdenkende Modelle bringen hier nichts:** Das 26B-Modell mit Denkphase (q4_0-mlx-aligned) und Phi-4 schreiben nicht besser, brauchen aber 21 bzw. 69 Sekunden je Geschichte. Phi-4 lieferte in 9 von 15 Läufen keinen vollständigen Text, weil das Nachdenken das Limit von 4000 Token aufbrauchte (dreimal gar kein Text, sechsmal abgeschnitten).
+- **gpt-oss-20b ist sprachlich klar schwächer als gemma-4:** Die drei Varianten kommen auf Schnittnoten von 2,94 bis 3,74 und liegen damit hinter allen anderen gewerteten Modellen (gemma-4: 1,38 bis 2,14; Phi-4: 2,56). Nur ihr Englisch ist brauchbar (1,7 bis 2,2). In Deutsch stehen 3,0 bis 4,8, mit im Schnitt 7 harten Fehlern je Geschichte: erfundene Wörter („filigrischen“, „Großmutterin“), falsches Genus („das Taschenuhr“). Französisch ist ähnlich schwach (6 harte Fehler je Geschichte). Schneller als die 4-Bit-Varianten des gemma-4 26B-A4B (6 bis 7 Sekunden je Geschichte) sind sie auch nicht: Sie brauchen 10 bis 15 Sekunden, weil jede Antwort mit einer Denkphase beginnt.
 
 Die Noten sind eine Tendenz, kein Messwert: drei Texte je Modell und Sprache, geprüft von einem KI-Lektor, nicht von einem Menschen gegengelesen.
 
@@ -30,9 +29,9 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | oMLX | 15,44 GB | 2,0 | 2,8 | 1,3 | 1,5 | 1,2 | **1,76** | 25,0 | 121,9 | 21,2 s |
 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | oMLX | 14,23 GB | 2,3 | 2,0 | 1,8 | 2,3 | 2,3 | **2,14** | 84,9 | 135,5 | 6,2 s |
 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | oMLX | 8,06 GB | 2,3 | 1,2 | 1,7 | 4,8 | 2,8 | **2,56** | 7,6 | 58,0 | 69,1 s |
-| [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | LM Studio | 10,82 GB | – | – | – | – | – | **–** | 60,9 | 147,7 | 10,0 s |
-| [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | LM Studio | 11,28 GB | – | – | – | – | – | **–** | 57,2 | 112,0 | 10,9 s |
-| DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | LM Studio | 14,82 GB | – | – | – | – | – | **–** | 37,4 | 103,5 | 15,2 s |
+| [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | LM Studio | 11,28 GB | 3,0 | 1,7 | 4,3 | 3,5 | 2,2 | **2,94** | 57,2 | 112,0 | 10,9 s |
+| [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | LM Studio | 10,82 GB | 4,0 | 2,2 | 2,8 | 4,2 | 2,8 | **3,20** | 60,9 | 147,7 | 10,0 s |
+| DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | LM Studio | 14,82 GB | 4,8 | 2,2 | 4,0 | 4,0 | 3,7 | **3,74** | 37,4 | 103,5 | 15,2 s |
 
 ## Nicht gewertet
 
@@ -53,10 +52,10 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 
 ## Testaufbau
 
-- Rechner: Apple M5 Max mit 128 GB, Server-Software oMLX (OpenAI-kompatible Schnittstelle)
+- Rechner: Apple M5 Max mit 128 GB. Server-Software: oMLX für die MLX-Modelle (gemma-4, Phi-4), LM Studio für die GGUF-Modelle (gpt-oss); beide mit OpenAI-kompatibler Schnittstelle
 - Aufgabe: eine Kurzgeschichte von 500 bis 600 Wörtern mit dem Titel „Das Geheimnis der silbernen Taschenuhr“; Auftrag und Titel jeweils in der Zielsprache (Wortlaut in `bench.py`)
 - Fünf Sprachen, je drei Läufe pro Modell mit den Seeds 42, 43 und 44
 - Temperatur 0,7; kein System-Prompt; Streaming; höchstens 4000 Token je Antwort
 - Vor der Messung wird das Modell geladen, die Ladezeit zählt nicht zur Zeit je Geschichte
-- Bremsschutz: Vor und nach jedem Modell wird ein Referenzmodell gemessen (ungebremst rund 140 Token/s). Liegt es unter 120 Token/s, wird gewartet und wiederholt
+- Bremsschutz (nur oMLX): Vor und nach jedem Modell wird ein Referenzmodell gemessen (ungebremst rund 140 Token/s). Liegt es unter 120 Token/s, wird gewartet und wiederholt. Über LM Studio gab es keine Referenzmessung; dort wurden nur Läufe wiederholt, die deutlich langsamer waren als die übrigen desselben Modells
 - Skripte: `bench.py` (Messung), `noten.py` (Noten aus den Fehlerlisten), `make_reports.py` (Berichte); Rohdaten unter `results/<sprache>/run<n>/`, Fehlerlisten unter `bewertung/pruefung/`

@@ -13,9 +13,9 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 7 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 77,8 | [Texte](geschichten/it/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
 | 8 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 77,8 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-4bit.md) |
 | 9 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 2,0 | Je Geschichte im Schnitt 1,3 harte und 1,7 weiche Fehler | 80,6 | [Texte](geschichten/it/gemma-4-26b-a4b-it-4bit.md) |
-| 10 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | – |  | 60,5 | [Texte](geschichten/it/unsloth--gpt-oss-20b.md) |
-| 11 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | – |  | 50,7 | [Texte](geschichten/it/lmstudio-community--gpt-oss-20b.md) |
-| 12 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | – |  | 27,0 | [Texte](geschichten/it/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 10 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 2,8 | Je Geschichte im Schnitt 2,3 harte und 5,3 weiche Fehler | 60,5 | [Texte](geschichten/it/unsloth--gpt-oss-20b.md) |
+| 11 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,7 weiche Fehler | 27,0 | [Texte](geschichten/it/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 12 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 4,3 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 5,5 harte und 4,5 weiche Fehler | 50,7 | [Texte](geschichten/it/lmstudio-community--gpt-oss-20b.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -206,4 +206,87 @@ Einzelnoten der Läufe: 1,5 / 2,5 / 2,0
 - „fino a diventare una sfocatura“ – Calque von engl. «a blur of silver»; idiomatisch etwa «una macchia/scia d'argento indistinta».
 - „Se era affrettato e ansioso“ – «affrettato» wird nicht auf Personen bezogen; idiomatisch «Se andava di fretta ed era ansioso» / «Se era frettoloso».
 - „non chiese il prezzo“ – Sinnfehler: Der Verkäufer «fragt» nicht nach dem Preis; gemeint «non disse il prezzo» / «non chiese denaro».
+
+## unsloth/gpt-oss-20b-GGUF (Q4_K_S) – Note 2,8
+
+[unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) · [Texte](geschichten/it/unsloth--gpt-oss-20b.md)
+
+Je Geschichte im Schnitt 2,3 harte und 5,3 weiche Fehler
+
+Einzelnoten der Läufe: 3,5 / 2,5 / 2,5
+
+**Harte Fehler (Auswahl)**
+
+- „pergameni“ – Nicht existierende Form; korrekt «pergamene» (feminin).
+- „quello che colpì più di tutti“ – Fehlendes Objektpronomen und falsche Form; korrekt «quello che la colpì più di tutto».
+- „capivo un frammento di saggezza“ – Falsche Verbperson (1. statt 3. Person); korrekt «sentiva la melodia e capiva …».
+- „con il tempo che continui a scorrere“ – Falscher Modus; korrekt Indikativ «che continua a scorrere».
+- „In quel istante“ – Fehlende Elision vor Vokal; korrekt «In quell'istante» (kommt zweimal vor).
+- „mostrii“ – Falsche Verbform; korrekt «mostrai».
+- „Scrivei le prime pagine“ – Falsche Verbform; passato remoto ist «Scrissi» (dem Sinn nach wohl «Lessi»).
+
+**Weiche Fehler (Auswahl)**
+
+- „Il suo nuovo proprietario, però, era un uomo anziano“ – Sinnfehler: Widerspricht dem Vorsatz (Elena hat den Laden geerbt); gemeint offenbar «Il precedente proprietario».
+- „si dimise“ – Falsche Wortwahl: «dimettersi» gilt für Ämter; für einen Handwerker «si ritirò».
+- „una maniglia di cuoio scuro“ – Falsche Wortwahl: «maniglia» ist ein Tür-/Koffergriff; bei einer Uhr «un laccetto / una catenella».
+- „un piccolo bozzolo nascosto nella base“ – Falsche Wortwahl: «bozzolo» (Kokon) ergibt hier keinen Sinn; gemeint «vano / scomparto».
+- „significa che il tempo è arrivato“ – Calque von «the time has come»; idiomatisch «è giunto il momento».
+- „inscrizione“ – Veraltete/unübliche Form; heute «iscrizione».
+
+## DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) – Note 4,0
+
+DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) · [Texte](geschichten/it/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md)
+
+Je Geschichte im Schnitt 5,7 harte und 6,7 weiche Fehler
+
+Einzelnoten der Läufe: 3,5 / 4,0 / 4,5
+
+**Harte Fehler (Auswahl)**
+
+- „segreti mai dette“ – Kongruenzfehler; korrekt «segreti mai detti».
+- „Alzù“ – Nicht existierendes Wort am Satzanfang; der Satz ist unverständlich (gemeint evtl. «All'improvviso»).
+- „ingialbite“ – Nicht existierendes Wort; korrekt «ingiallite».
+- „cucciarello“ – Nicht existierendes Wort; gemeint «cucchiaino».
+- „un quadrante inciso di simboli complicati“ – Falsche Präposition; korrekt «inciso con simboli» (ebenso später «inciso di parole»).
+- „in modo di confondere“ – Falsche Präposition in der Wendung; korrekt «in modo da» bzw. «come per».
+- „libri polverni“ – Nicht existierendes Wort; korrekt «libri polverosi».
+- „per proteg“ – Satz bricht mitten im Wort ab («proteggere …»), danach setzt der Text mit einem neuen Absatz fort.
+
+**Weiche Fehler (Auswahl)**
+
+- „dalla zia nonna“ – Unidiomatische Verwandtschaftsbezeichnung; korrekt «dalla prozia» (kommt zweimal vor).
+- „Il suo involucro era un semplice orologio da taschino“ – Sinnfehler: Die «Hülle» der Uhr ist nicht die Uhr; der Satz ist logisch verunglückt.
+- „mentre accendeva la porta con il suo ticchettio meccanico“ – Sinnfehler: «eine Tür anzünden/einschalten» ergibt keinen Sinn.
+- „Non era un suono di lancio“ – Sinnfehler/falsche Wortwahl: «suono di lancio» ist unverständlich (gemeint evtl. «di lancette»).
+- „una stupa“ – Unpassendes Wort (buddhistisches Bauwerk, zudem maskulin: «uno stupa»); gemeint wohl «un'urna / una teca».
+- „un promemoria che le vere ricchezze“ – Calque von «a reminder that»; idiomatisch «un monito a ricordare che …».
+
+## lmstudio-community/gpt-oss-20b-GGUF (MXFP4) – Note 4,3
+
+[lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) · [Texte](geschichten/it/lmstudio-community--gpt-oss-20b.md)
+
+1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 5,5 harte und 4,5 weiche Fehler
+
+Einzelnoten der Läufe: 2,5 / 4,5 / 6,0
+
+**Harte Fehler (Auswahl)**
+
+- „lungo i suoi dita“ – Genusfehler: Plural «dita» ist feminin; korrekt «lungo le sue dita».
+- „non avrebbe mai più aperto“ – Fehlendes Reflexivpronomen/falsche Kongruenz; korrekt «la porta … non si sarebbe mai più aperta».
+- „al suo nipote Luca“ – Kein Artikel bei Possessiv + Verwandtschaftsname im Singular; korrekt «a suo nipote Luca».
+- „la luce del lampone“ – Falsches Wort («lampone» = Himbeere); gemeint «lampione» / «lampadario» (ebenso «sotto il lampone»).
+- „la lancetta degli minuti“ – Falsche Artikelform; korrekt «dei minuti».
+- „Dentro troveva“ – Nicht existierende Verbform; korrekt «Dentro trovò».
+- „un vecchio pergamino“ – Nicht existierendes Wort; korrekt «una vecchia pergamena».
+- „Mentre leggiava“ – Falsche Konjugation; korrekt «Mentre leggeva».
+
+**Weiche Fehler (Auswahl)**
+
+- „una pellicola trasparente di velluto rosso“ – Sinnfehler: Eine «durchsichtige Folie aus rotem Samt» ist widersinnig.
+- „il carattere delle mani del marito“ – Falsche Wortwahl; gemeint «la grafia / la calligrafia del marito».
+- „Livia sentì come se il vento cambiasse“ – Calque von «felt as if»; idiomatisch «ebbe la sensazione che il vento cambiasse».
+- „custodirà più di tempo“ – Calque von «more than time»; idiomatisch «custodirà più del semplice tempo».
+- „afferrò il pendolo“ – Sinnfehler: Eine Taschenuhr hat kein Pendel; gemeint «afferrò l'orologio».
+- „appena al di là della manica“ – Falsche Wortwahl: «manica» (Ärmel) ergibt keinen Sinn; gemeint wohl «corona».
 

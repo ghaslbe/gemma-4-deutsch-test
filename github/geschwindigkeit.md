@@ -56,6 +56,8 @@ Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in d
 ## Anmerkungen
 
 - Ein erster Messdurchgang wurde verworfen, weil der Rechner zeitweise gebremst war: Dasselbe Modell lieferte dort zwischen 35 und 139 Token/s. Alle Zahlen hier stammen aus dem zweiten Durchgang.
-- Im zweiten Durchgang lag die Referenzmessung vor und nach jedem Modell bei 140 bis 145 Token/s; kein Lauf musste wiederholt werden.
+- Im zweiten Durchgang lag die Referenzmessung vor und nach jedem oMLX-Modell bei 140 bis 145 Token/s; kein Lauf musste wiederholt werden.
 - Token/s misst die reine Erzeugung. Bei nachdenkenden Modellen zählt auch die Denkphase mit, deshalb ist ihr Token/s-Wert hoch, die Zeit bis zur fertigen Geschichte aber lang.
 - Die beiden QAT-4-Bit-Modelle (lmstudio-community und mlx-community) haben in allen 15 Läufen wortgleiche Texte erzeugt, offenbar dieselben Gewichte unter zwei Namen.
+- Die gpt-oss-Zahlen (Server LM Studio) sind nur eingeschränkt mit den oMLX-Zahlen vergleichbar: anderer Server und anderes Dateiformat (GGUF statt MLX), keine Referenzmessung, und während der Messung lud ein weiteres Programm auf demselben Rechner Modelle. Antworten brachen deshalb mehrfach ab und wurden wiederholt; bei zwei der drei Modelle wurden außerdem auffällig langsame Läufe neu gemessen. Der Wert von lmstudio-community/gpt-oss-20b (112 Token/s, im ersten Lauf 140) ist vermutlich durch diese Fremdlast gedrückt.
+- Bei lmstudio-community/gpt-oss-20b verbrauchte das Nachdenken in 2 von 15 Läufen fast das ganze Limit von 4000 Token: einmal blieb der Text ganz aus (Italienisch), einmal wurde er abgeschnitten (Deutsch).

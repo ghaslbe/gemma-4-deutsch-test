@@ -1,0 +1,145 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "donde parecía haber sido oculta algo", "problem": "Fehlende Kongruenz: «algo» ist maskulin/neutral, also «oculto»; besser «donde parecía haberse ocultado algo»."},
+      {"zitat": "las engranajes del objeto", "problem": "Falsches Genus: «engranaje» ist maskulin, also «los engranajes del objeto»."}
+    ],
+    "weich": [
+      {"zitat": "Decidió que ese día iría al río Grande", "problem": "Schiefer Zeitbezug: die Szene spielt nachts, der Aufbruch erfolgt erst am Morgen; gemeint «al día siguiente»."},
+      {"zitat": "tomó el reloj bajo su brazo", "problem": "Schiefe Formulierung: eine Taschenuhr trägt man nicht «unter dem Arm»; besser «se guardó el reloj en el bolsillo» oder «tomó el reloj»."},
+      {"zitat": "justo fuera de San Lorenzo", "problem": "Lehnübersetzung von engl. «just outside»; idiomatisch «a las afueras de San Lorenzo»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Verständliches, aber etwas hölzernes Spanisch mit zwei Kongruenz- bzw. Genusfehlern und mehreren schiefen Wendungen."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "delicados filigranos", "problem": "Falsches Genus bzw. falsche Form: das Wort lautet «filigrana» (feminin), also «delicadas filigranas»."},
+      {"zitat": "tinta casi negra y mármolina", "problem": "«mármolina» existiert so nicht (allenfalls «marmolina» ohne Akzent als Baustoff) und ergibt hier keinen Sinn; streichen oder z. B. «tinta casi negra»."},
+      {"zitat": "que abriaba el acceso", "problem": "Falsche Verbform: das Imperfekt von «abrir» lautet «abría»."},
+      {"zitat": "no es en tesoros materiales", "problem": "ser/estar verwechselt: «La verdadera herencia no está en tesoros materiales»."},
+      {"zitat": "sus lágrimas mezclaban con el brillo", "problem": "Fehlendes Reflexivpronomen: «sus lágrimas se mezclaban con el brillo»."},
+      {"zitat": "una cámara secre llena", "problem": "Verstümmeltes Wort: «una cámara secreta llena»."},
+      {"zitat": "había pasado desapercibla", "problem": "Nicht existierendes Wort: korrekt «había pasado desapercibida»."}
+    ],
+    "weich": [
+      {"zitat": "fotografías amarilladas", "problem": "Unübliche Bildung; idiomatisch «fotografías amarillentas»."},
+      {"zitat": "Su pulsera estaba incrustada", "problem": "Sinnfehler: eine Taschenuhr hat kein Armband («pulsera»); gemeint «su caja» oder «su tapa», zudem besser «adornada con» statt «incrustada con»."},
+      {"zitat": "descubriendo un pasadoble en la pared", "problem": "Falsches Wort: «pasadoble» ist ein Tanz bzw. Musikstück; gemeint «un pasadizo» oder «un panel falso»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich deutlich fehlerhaft: mehrere nicht existierende oder verstümmelte Wörter, falsche Verbformen und sinnwidrige Vokabeln stören den Lesefluss erheblich."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "recordándole a todos los que lo llevaban", "problem": "Fehlende Numeruskongruenz des Pronomens mit dem pluralischen Objekt: «recordándoles a todos los que lo llevaban»."}
+    ],
+    "weich": [
+      {"zitat": "encuadernado en cuero negro", "problem": "Falsche Wortwahl: «encuadernar» gilt nur für Bücher; gemeint «enfundado en cuero negro» oder «guardado en un estuche de cuero negro»."},
+      {"zitat": "Las letras fueron escritas a mano", "problem": "Schiefe Formulierung: gemeint sind die Briefe («las cartas»), und der Zustand verlangt «estaban escritas a mano»."},
+      {"zitat": "podría ser recuperado si uno está dispuesto a escuchar", "problem": "Bruch in der Zeitenfolge des Bedingungssatzes: «puede ser recuperado si uno está dispuesto» oder «podría … si uno estuviera dispuesto»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Überwiegend korrektes Spanisch mit einem Kongruenzfehler und einigen unpräzisen bzw. schiefen Formulierungen."
+  },
+  "T04": {
+    "hart": [
+      {"zitat": "sin imaginarle que", "problem": "Überzähliges Pronomen: korrekt «sin imaginar que»."},
+      {"zitat": "mucho más literal del que la ciencia ficción", "problem": "Falsche Vergleichskonstruktion: «mucho más literal de lo que la ciencia ficción alguna vez describió»."},
+      {"zitat": "se desvanía", "problem": "Falsche Verbform: das Imperfekt von «desvanecerse» lautet «se desvanecía»."}
+    ],
+    "weich": [
+      {"zitat": "las voces de Marta", "problem": "Schiefer Plural für eine einzelne Sprecherin; gemeint «la voz de Marta»."},
+      {"zitat": "empezó a hacer un tic más", "problem": "Schiefe Formulierung: ein einzelnes Ticken kann man nicht «zu machen beginnen»; besser «Cuando el reloj dio un tic más»."},
+      {"zitat": "Luis volvió al presente con su casa en silencio", "problem": "Unidiomatische Fügung und inhaltliche Dopplung (die Rückkehr in die Gegenwart wurde kurz zuvor bereits erzählt); besser «Luis se encontró de nuevo en su casa silenciosa»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Lesbar, aber mit drei klaren Grammatik- bzw. Formfehlern und mehreren unbeholfenen Wendungen."
+  },
+  "T05": {
+    "hart": [
+      {"zitat": "la vieja ático", "problem": "Falsches Genus: «ático» ist maskulin, also «del viejo ático»."}
+    ],
+    "weich": [
+      {"zitat": "filigranas que se desprendían", "problem": "Falsche Wortwahl: «desprenderse» heißt sich ablösen; gemeint «que se extendían» oder «se ramificaban»."},
+      {"zitat": "un latido que recordaba viejos recuerdos", "problem": "Störende Wiederholung desselben Wortstamms («recordaba … recuerdos»); besser «que evocaba viejos recuerdos»."},
+      {"zitat": "La letra hablaba de amor", "problem": "Falscher Freund: «letra» ist die Handschrift bzw. der Liedtext; gemeint «La carta hablaba de amor»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Weitgehend flüssiges Spanisch mit einem Genusfehler gleich im ersten Satz und einigen ungenauen Wortwahlen."
+  },
+  "T06": {
+    "hart": [
+      {"zitat": "un viejo relojesero", "problem": "Nicht existierendes Wort: korrekt «un viejo relojero»."},
+      {"zitat": "Se dio cuenta entonces que", "problem": "Queísmo: «darse cuenta» verlangt «de»: «Se dio cuenta entonces de que»."},
+      {"zitat": "se dio cuenta que no había pasado", "problem": "Erneut Queísmo: «se dio cuenta de que no había pasado»; zudem fehlt vor dem Teilsatz eine Konjunktion («y se dio cuenta …»)."},
+      {"zitat": "Mateo les contaba la historia", "problem": "Fehlende Numeruskongruenz: Bezugswort ist das singularische «alguien», also «Mateo le contaba la historia»."}
+    ],
+    "weich": [
+      {"zitat": "un filigranado finísimo", "problem": "Unübliche Bildung; idiomatisch «una filigrana finísima» oder «un afiligranado finísimo»."},
+      {"zitat": "No tardaba en notar que", "problem": "Tempus-/Aspektbruch: nach «siempre había sentido» passt «No había tardado en notar» bzw. «No tardó en notar»."},
+      {"zitat": "el mundo estaba cambiado", "problem": "Unidiomatisch; üblich «el mundo había cambiado»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Im Ganzen verständlich, aber mit einem erfundenen Wort, wiederholtem Queísmo und kleineren Tempus- und Kongruenzschwächen."
+  },
+  "T07": {
+    "hart": [
+      {"zitat": "Pasó las primeras horas de esa noche a estudiar", "problem": "Falsche Konstruktion: «pasar + Zeitangabe» verlangt das Gerundium: «Pasó las primeras horas de esa noche estudiando»."},
+      {"zitat": "Cuando abrió de nuevo", "problem": "Fehlendes Objektpronomen: «Cuando los abrió de nuevo» (los ojos)."}
+    ],
+    "weich": [
+      {"zitat": "cuando la luna está completa", "problem": "Falsche Kollokation: es heißt «cuando hay luna llena» bzw. «cuando la luna está llena»."},
+      {"zitat": "un silencio tan profundo que apenas se percibía el latido del corazón", "problem": "Sinnfehler: in tiefer Stille hört man den Herzschlag gerade; gemeint etwa «tan profundo que solo se percibía el latido del corazón»."},
+      {"zitat": "cuando el tiempo mismo se detuvo", "problem": "Tempusbruch nach dem Imperfekt «solo se podían ver»: «cuando el tiempo mismo se detenía»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Größtenteils korrektes, etwas umständliches Spanisch mit zwei eindeutigen Konstruktionsfehlern und einigen logisch oder zeitlich schiefen Stellen."
+  },
+  "T08": {
+    "hart": [
+      {"zitat": "ambos sonriendo", "problem": "Fehlende Genuskongruenz: Marta und ihre Großmutter sind weiblich, also «ambas sonriendo» (zudem idiomatisch «en brazos de su abuela» statt «en las manos»)."},
+      {"zitat": "No busques en usarlo", "problem": "Überzählige Präposition: «No busques usarlo» bzw. «No intentes usarlo»."},
+      {"zitat": "la hora que la arrebat.", "problem": "Verstümmelte Verbform: korrekt «la hora que la arrebató»."},
+      {"zitat": "mientras observaba al amanecer sobre la colina", "problem": "Falsche Präposition vor dem Sachobjekt: «mientras observaba el amanecer sobre la colina»."},
+      {"zitat": "una historia viva. y con él", "problem": "Kleinschreibung nach Punkt bzw. falsches Satzzeichen: «una historia viva y, con él, …» oder «viva. Y con él»."}
+    ],
+    "weich": [
+      {"zitat": "Sus manos temblorosas", "problem": "Störende Wiederholung direkt nach «recuerdos que parecían temblar» im Satz davor."},
+      {"zitat": "que la viuda encontró", "problem": "Sinnfehler: «la viuda» hat keinen Bezug im Text; gemeint ist Marta («que encontró en un cajón»)."},
+      {"zitat": "la ventana del horóscopo de la caja", "problem": "Unverständliche Wortwahl: ein «Horoskopfenster» gibt es an einer Uhr nicht; gemeint evtl. «la ventanilla de la caja»."},
+      {"zitat": "donde conocía la historia del pueblo", "problem": "Satz sagt etwas anderes als gemeint; korrekt etwa «donde conocían la historia del pueblo» oder «donde podría conocer la historia del pueblo»."},
+      {"zitat": "el ancestro abuelo", "problem": "Sinnlose Doppelung zweier Verwandtschaftsbezeichnungen; gemeint «el antepasado» oder «el bisabuelo»."},
+      {"zitat": "su tesoro más preciado que cualquier herencia material", "problem": "Konstruktionsmischung aus Superlativ und Komparativ: «en un tesoro más preciado que cualquier herencia material» oder «en su tesoro más preciado»."},
+      {"zitat": "sintió una sensación de paz", "problem": "Pleonasmus «sentir una sensación»; besser «la invadió una sensación de paz» oder «sintió paz»."},
+      {"zitat": "Con el reloj de bolsillo en su bolsillo", "problem": "Störende Wortwiederholung; besser «Con el reloj guardado en el bolsillo»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich schwach: mehrere Grammatik- und Schreibfehler sowie zahlreiche sinnwidrige oder unbeholfene Formulierungen."
+  },
+  "T09": {
+    "hart": [
+      {"zitat": "del lámpara de escritorio", "problem": "Falsches Genus: «lámpara» ist feminin, also «de la lámpara de escritorio»."},
+      {"zitat": "casi imposible a ver", "problem": "Falsche Präposition: «casi imposible de ver»."},
+      {"zitat": "sino de tiempo mismo", "problem": "Fehlender Artikel: «sino del tiempo mismo»."}
+    ],
+    "weich": [
+      {"zitat": "Su dueño, sin embargo, no tenía relojes", "problem": "Sinnfehler: unklarer Bezug von «su dueño» und Widerspruch zum Satz davor («entre viejos relojes»); gemeint wohl «no entendía de relojes»."},
+      {"zitat": "No había pertenecido al invento de un relojero común", "problem": "Schiefe Formulierung: eine Uhr «gehört» nicht «zur Erfindung»; gemeint «No era obra de un relojero común»."},
+      {"zitat": "Al referirse a sus libros de genealogía", "problem": "Lehnübersetzung von engl. «referring to»; idiomatisch «Al consultar sus libros de genealogía»."},
+      {"zitat": "Intrigado, el reloj se abrió", "problem": "Falscher Bezug des Partizips: grammatisch ist die Uhr «intrigado»; korrekt «Ante su mirada intrigada, el reloj se abrió»."},
+      {"zitat": "los relojes de otras piezas", "problem": "Sinnlose Fügung; gemeint «los demás relojes» oder «los relojes de las otras salas»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch mehrfach fehlerhaft und an vielen Stellen logisch oder idiomatisch schief, wirkt stellenweise wie eine Übersetzung."
+  }
+}

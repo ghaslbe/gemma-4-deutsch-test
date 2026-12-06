@@ -2,7 +2,7 @@
 
 Hugging Face: [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) · Größe: 10,82 GB · Name auf dem Server: `unsloth--gpt-oss-20b`
 
-Note Englisch: **–**
+Note Englisch: **2,2**
 
 ## Lauf 1
 

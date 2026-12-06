@@ -1,0 +1,190 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "à travers de l’angle", "problem": "Falsche Präposition: «à travers» steht ohne «de» (oder «au travers de»); die Fügung ist zudem sinnlos. Korrektur etwa: «laissait voir, de biais, les étagères»."},
+      {"zitat": "quelque chose particulier", "problem": "Fehlendes «de»: «quelque chose de particulier»."},
+      {"zitat": "je vous laisserai le garder", "problem": "Falsches Genus des Pronomens (la montre): «je vous laisserai la garder»."},
+      {"zitat": "sous toutes ses angles", "problem": "Falsches Genus: «angle» ist maskulin. Korrektur: «sous tous ses angles»."},
+      {"zitat": "il tourna le sillon d’une seule fois", "problem": "Falsche Fügung: «d’une seule fois» gibt es nicht (richtig: «une seule fois» / «d’un seul coup»); außerdem kann man eine Rille («sillon») nicht drehen."},
+      {"zitat": "fit retentir la gousset", "problem": "Falsches Genus: «gousset» ist maskulin («le gousset»); der Fehler kommt dreimal vor («fit vibrer la gousset», «sonnait la gousset»)."},
+      {"zitat": "derrière un étagère", "problem": "Falsches Genus: «une étagère»."},
+      {"zitat": "une petite porte coulissait", "problem": "Falsches Tempus: plötzliches, einmaliges Ereignis nach «Soudain» verlangt passé simple: «une petite porte coulissa»."},
+      {"zitat": "une page se décroulait", "problem": "Nicht existierendes Verb; gemeint wohl «une page se détacha» / «se déroula» (zudem passé simple nötig)."},
+      {"zitat": "pour lui rendre hommage à la fille", "problem": "Überzähliges Pronomen (doppeltes Objekt): «pour rendre hommage à la fille qu’il avait aimée»."}
+    ],
+    "weich": [
+      {"zitat": "ne se rappelait pas qu’il était venu", "problem": "Sinnfehler: gemeint ist «ne se rappelait pas comment/pourquoi il était venu»; so widerspricht sich der Satz."},
+      {"zitat": "la petite cloche, ou", "problem": "Sinnfehler: «gousset» ist die Westentasche, keine Glocke über dem Zifferblatt; das Wort wird im ganzen Text falsch verwendet."},
+      {"zitat": "allongea la lumière", "problem": "Sinnlose Kollokation; gemeint etwa «approcha la flamme» / «orienta la lumière»."},
+      {"zitat": "sans détourner son regard vers les murs", "problem": "Schiefe Konstruktion: «détourner le regard de qqch»; gemeint wohl «sans détourner le regard des murs»."},
+      {"zitat": "répondit-elle en tendant une main tremblante", "problem": "Sinnfehler: Sie «antwortet» auf ihre eigene Frage; richtig «ajouta-t-elle»."},
+      {"zitat": "Elle lui fit signe de suivre", "problem": "Fehlendes Objektpronomen; idiomatisch: «Elle lui fit signe de la suivre»."},
+      {"zitat": "un papier d’une couleur jaunie", "problem": "Unidiomatisch umständlich; richtig: «un papier jauni»."},
+      {"zitat": "écrivait le texte", "problem": "Falsche Wortwahl: Ein Text «schreibt» nicht; richtig «disait le texte» / «pouvait-on lire»."},
+      {"zitat": "un sentier de ruelles", "problem": "Schiefe Kollokation («sentier» = Pfad im Gelände); idiomatisch «un dédale de ruelles»."},
+      {"zitat": "à nouveau, s’illuminait d’une lueur argentée", "problem": "Tempusbruch (imparfait statt passé simple: «s’illumina … lorsqu’il fit tinter»); zudem «à nouveau», obwohl die Uhr zuvor nie geleuchtet hat."},
+      {"zitat": "où se trouvait la montre", "problem": "Sinnfehler: Die Uhr ist bei Lucien, nicht im Geschäft; gemeint «où il avait trouvé la montre»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stark fehlerhaftes Französisch mit zahlreichen Genus-, Präpositions- und Tempusfehlern, einem erfundenen Verb und vielen sinnwidrigen Formulierungen."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "Elle l’eut reçue", "problem": "Falsche Zeitform (passé antérieur im Hauptsatz); richtig: «Elle l’avait reçue»."},
+      {"zitat": "qu’il a été offert", "problem": "Falsches Genus/fehlende Kongruenz (Bezug: la montre): «qu’elle a été offerte»."},
+      {"zitat": "personne n’en savait qu’elle", "problem": "Überzähliges «en»: «personne ne savait qu’elle était …»."},
+      {"zitat": "un cliquetement", "problem": "Falsch geschriebenes Wort (fehlender Akzent): «un cliquètement» bzw. üblicher «un cliquetis»."},
+      {"zitat": "enfouée dans la terre", "problem": "Nicht existierende Partizipform; richtig: «enfouie»."},
+      {"zitat": "et d’un vieux journal intime", "problem": "Bruch der Aufzählung, überzähliges «de»: «des lettres, des photographies et un vieux journal intime»."},
+      {"zitat": "de ne pas confier le secret à personne", "problem": "Doppelte Verneinung: «de ne confier le secret à personne»."},
+      {"zitat": "comprenntent", "problem": "Tippfehler; richtig: «comprennent»."},
+      {"zitat": "Vous avez hérité un rôle", "problem": "Falsche Rektion: «hériter de qqch» – «Vous avez hérité d’un rôle»."},
+      {"zitat": "l’emmit dans son coffre-fort", "problem": "Nicht existierende Verbform; richtig: «la mit dans son coffre-fort» / «l’enferma»."}
+    ],
+    "weich": [
+      {"zitat": "cette petite pointe de filigrane", "problem": "Sinnfehler: «gousset» ist die Westentasche, kein Teil der Uhr; das Wort wird im ganzen Text falsch verwendet («sur l’écart des aiguilles» ist ebenfalls sinnlos)."},
+      {"zitat": "en se penchant vers l’horloge", "problem": "Falsche Wortwahl: Eine Taschenuhr ist keine «horloge»; richtig «la montre» (ebenso am Schluss «son rôle d’horloge»)."},
+      {"zitat": "davantage que la curiosité de la pièce", "problem": "Sinnloser Satz («s’aventurer davantage que la curiosité de la pièce»); gemeint wohl «il ne voulut pas pousser plus loin sa curiosité»."},
+      {"zitat": "amener l’objet", "problem": "Falsche Wortwahl: Gegenstände «apporte»-t man («apporter l’objet chez le bijoutier»), «amener» gilt für Personen."},
+      {"zitat": "la lettre commença", "problem": "Schiefe Redeeinleitung («commençait la lettre») und Sinnfehler: Der Brief ist «À ma fille» adressiert, beginnt aber mit «Maman»."},
+      {"zitat": "En y appuyant", "problem": "Falsch bezogenes Gérondif (Subjekt des Hauptsatzes ist «un cliquetement»); besser: «Lorsqu’elle y appuya, un cliquetis se fit entendre»."},
+      {"zitat": "ses enfants futurs", "problem": "Unidiomatische Wortstellung; üblich: «ses futurs enfants»."},
+      {"zitat": "où elle avait trouvé sa grand-mère", "problem": "Sinnfehler: gemeint ist offenbar «où sa grand-mère la gardait» / «où elle avait trouvé la montre»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr fehlerhaftes Französisch: erfundene Verbformen, Kongruenz- und Rektionsfehler sowie mehrere unverständliche oder sinnwidrige Sätze."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "Ce que Claire n’eut pas anticipé", "problem": "Falsche Zeitform (passé antérieur); richtig: «Ce que Claire n’avait pas anticipé»."},
+      {"zitat": "il n’était pas le temps de tourner", "problem": "Falsche Zeitenfolge und überzähliger Artikel nach «Si tu penses …»: «il n’est pas temps de tourner»."},
+      {"zitat": "s’entrelaissaient", "problem": "Nicht existierende Verbform; richtig: «s’entrelaçaient»."},
+      {"zitat": "Elle se souvint alors à l’importance", "problem": "Falsche Präposition: «se souvenir de» – «Elle se souvint alors de l’importance»."},
+      {"zitat": "n’avait plus d’importance qu’une simple relique", "problem": "Verunglückter Vergleich, fehlendes Wort: «n’avait pas plus d’importance qu’une simple relique»."}
+    ],
+    "weich": [
+      {"zitat": "grenier à lierres", "problem": "Sinnlose Fügung (nach dem Muster «grenier à foin»); gemeint etwa «un grenier envahi de lierre»."},
+      {"zitat": "elle repose ton cœur", "problem": "Unklare, schiefe Formulierung; gemeint wohl «où elle apaise ton cœur»."},
+      {"zitat": "À chaque soir de pleine lune", "problem": "Unidiomatisch; richtig ohne Präposition: «Chaque soir de pleine lune»."},
+      {"zitat": "les battements de l’horloge", "problem": "Falsche Wortwahl: Es geht um eine Taschenuhr («la montre»), nicht um eine «horloge»."},
+      {"zitat": "une silhouette d’une femme", "problem": "Schiefer Artikelgebrauch; idiomatisch: «la silhouette d’une femme» / «une silhouette de femme»."},
+      {"zitat": "battre son cœur argenté", "problem": "Schiefe Konstruktion («battre» transitiv mit «cœur»); besser: «son cœur argenté continuait de battre»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Schwülstiges, stellenweise kaum verständliches Französisch mit mehreren klaren Grammatikfehlern und einem erfundenen Verb."
+  },
+  "T04": {
+    "hart": [
+      {"zitat": "grand‑on Henri", "problem": "Verstümmeltes Wort; richtig: «grand-oncle Henri»."},
+      {"zitat": "cacher une lettre à elle", "problem": "Falscher Pronomengebrauch/Wortstellung; richtig: «lui cacher une lettre» bzw. «cacher une lettre qui lui était destinée»."},
+      {"zitat": "qui pulsat comme", "problem": "Falsche Verbform; richtig: «qui pulsaient» (Bezug «éclats») bzw. «qui pulsait»."}
+    ],
+    "weich": [
+      {"zitat": "qui grince sous chaque pas", "problem": "Tempusbruch (Präsens in Vergangenheitserzählung: «qui grinçait»); zudem ist «rampe» (Geländer) das falsche Wort für etwas, das unter den Schritten knarrt («escalier»)."},
+      {"zitat": "En poussant le levier, la montre émit", "problem": "Falsch bezogenes Gérondif (nicht die Uhr drückt den Hebel); besser: «Lorsqu’elle poussa le levier, la montre émit …»."},
+      {"zitat": "à la plume de Henri s’écrivait", "problem": "Falsche Wortwahl: Ein Brief «s’écrivait» nicht auf der Seite; richtig etwa «on pouvait lire une lettre de la main d’Henri»."},
+      {"zitat": "entrer dans cette aventure", "problem": "Unidiomatische Kollokation; üblich: «se lancer dans cette aventure»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Im Ganzen lesbares, meist korrektes Französisch, aber mit einem verstümmelten Wort, einer falschen Verbform und einigen ungelenken Konstruktionen."
+  },
+  "T05": {
+    "hart": [
+      {"zitat": "de la vitrines", "problem": "Numerusfehler: «de la vitrine»."},
+      {"zitat": "lui fit frissonner", "problem": "Falsches Pronomen bei «faire» + intransitivem Infinitiv: «la fit frissonner»."},
+      {"zitat": "que Claire avait trouvé", "problem": "Fehlender accord du participe passé (Bezug «cartes»): «avait trouvées»."},
+      {"zitat": "un petit gravure", "problem": "Falsches Genus: «une petite gravure»."},
+      {"zitat": "Soudain, le cadran indiquait", "problem": "Falsches Tempus: plötzliches Ereignis nach «Soudain» verlangt passé simple: «le cadran indiqua»."},
+      {"zitat": "de la montre continuait", "problem": "Fehlende Kongruenz (Subjekt «les aiguilles»): «continuaient»."}
+    ],
+    "weich": [
+      {"zitat": "sous les pavés usés", "problem": "Sinnfehler: Die Boutique liegt nicht «unter» dem Pflaster und den Fassaden; gemeint etwa «entre les pavés usés et les vieilles façades» / «derrière une vieille façade»."},
+      {"zitat": "retire du poignet", "problem": "Sinnfehler: Eine Taschenuhr trägt man nicht am Handgelenk; gemeint «lorsqu’on la sort du gousset» o. Ä."},
+      {"zitat": "armoire de la montre", "problem": "Falsches Wort: «armoire» (Schrank) statt «boîtier» (Gehäuse)."},
+      {"zitat": "au fil de pages jaunies", "problem": "Sinnlose Fügung («au fil de» = im Lauf von); richtig: «un carnet de notes aux pages jaunies»."},
+      {"zitat": "liées à l'horloge", "problem": "Falsche Wortwahl: Es geht um eine Taschenuhr («la montre»), nicht um eine «horloge»."},
+      {"zitat": "La prochaine journée d’automne", "problem": "Falsche Wortwahl in der Vergangenheitserzählung: «prochain» bezieht sich auf die Sprechzeit; richtig «Le lendemain» / «Le jour suivant»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Verständliches, aber deutlich fehlerhaftes Französisch mit mehreren Kongruenz- und Genusfehlern und einigen falschen bzw. sinnwidrigen Wörtern."
+  },
+  "T06": {
+    "hart": [
+      {"zitat": "Lumière glissait doucement", "problem": "Fehlender Artikel: «La lumière glissait doucement»."},
+      {"zitat": "qu’il n’arrivait plus que le toucher du cœur", "problem": "Grammatisch zerstörter, unverständlicher Relativsatz (kein vollständiges Prädikat); muss neu formuliert werden."},
+      {"zitat": "ne résidait pas à l’horloge", "problem": "Falsche Präposition: «résider dans» – «ne résidait pas dans la montre elle-même mais dans l’héritage»."},
+      {"zitat": "s’arrêtaient en 13h", "problem": "Falsche Präposition: «s’arrêtaient à/sur 13 h»."},
+      {"zitat": "impossibles à l’achèvement", "problem": "Falsche Konstruktion: «impossible à» + Infinitiv – «impossibles à achever»."},
+      {"zitat": "la montre permett à Marius", "problem": "Verstümmelte Verbform; richtig: «permettait à Marius»."},
+      {"zitat": "un nouvel horlogerie", "problem": "Falsches Genus: «une nouvelle horlogerie» (gemeint wohl ohnehin «une nouvelle montre/horloge»)."},
+      {"zitat": "avrait besoin", "problem": "Nicht existierende Verbform; richtig: «avait besoin» / «aurait besoin»."}
+    ],
+    "weich": [
+      {"zitat": "mais c’était elle qui semblait vibrer", "problem": "Sinnfehler: Das «mais» ergibt keinen Gegensatz («sans doute l’objet le plus précieux … mais c’était elle»); die Logik des Satzes ist gestört."},
+      {"zitat": "l’oreille encore humide d’émotion", "problem": "Sinnfehler/falsches Wort: gemeint «l’œil encore humide d’émotion»; zudem spricht Marius sich selbst mit «Vous» an."},
+      {"zitat": "sous les plumes de son ancien", "problem": "Unverständliche Formulierung («son ancien» ohne Bezugswort; «plumes»?)."},
+      {"zitat": "s’ouvrait à la dernière fois que", "problem": "Sinnloser Satz: Ein Griff kann sich nicht «à la dernière fois que …» öffnen."},
+      {"zitat": "tourner l’horloge jusqu’à 13h", "problem": "Falsche Wortwahl und Kollokation: gemeint «tourner les aiguilles de la montre jusqu’à 13 h»; «horloge» steht durchgehend fälschlich für «montre»."},
+      {"zitat": "royaume royal", "problem": "Pleonastische, sinnlose Fügung; gemeint etwa «une servante de la cour»."},
+      {"zitat": "L’autre, c’était le rappel", "problem": "Gestörte Korrelation: auf «D’une part» muss «D’autre part» folgen."},
+      {"zitat": "ne fut plus qu’une reliure", "problem": "Sinnfehler: «reliure» (Bucheinband) ist das falsche Wort und die Einschränkung verkehrt; gemeint wohl «ne fut plus seulement un lieu de reliques»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich sehr schwach: zahlreiche Grammatik- und Formfehler und über weite Strecken sinnentleerte, an Wortsalat grenzende Sätze, als Geschichte aber noch erkennbar."
+  },
+  "T07": {
+    "hart": [
+      {"zitat": "filigranéée", "problem": "Tippfehler (doppeltes «é»); richtig: «filigranée»."},
+      {"zitat": "bien que son créateur avait laissé", "problem": "Falscher Modus: «bien que» verlangt den subjonctif – «bien que son créateur ait laissé» (der Satz ist zudem logisch schief)."},
+      {"zitat": "sous le boît", "problem": "Verstümmeltes Wort; richtig: «sous le boîtier»."},
+      {"zitat": "deux âmes séparés", "problem": "Fehlende Kongruenz: «deux âmes séparées»."}
+    ],
+    "weich": [
+      {"zitat": "se cacher aux yeux de la guerre", "problem": "Schiefe Formulierung: Ein Krieg hat keine «Augen»; gemeint «pour se mettre à l’abri de la guerre»."},
+      {"zitat": "La clé s’ouvrit sur", "problem": "Sinnfehler: Ein Schlüssel «öffnet sich» nicht; richtig «La clé ouvrit l’ancienne boîte à bijoux»."},
+      {"zitat": "un rappel que le temps", "problem": "Calque aus dem Englischen («a reminder that»); idiomatisch: «la montre rappelait que le temps …»."},
+      {"zitat": "refermait la montre dans son poignet", "problem": "Sinnlose Fügung: gemeint «refermait la main sur la montre» / «serrait la montre dans sa paume»; auch «À mesure que» passt hier nicht («Alors que»)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Pathetisches, teils unlogisches Französisch mit mehreren klaren Form- und Kongruenzfehlern und einigen sinnwidrigen Wendungen."
+  },
+  "T08": {
+    "hart": [
+      {"zitat": "Il parcourait, yeux rivés", "problem": "Fehlendes Objekt (und fehlender Artikel): «Il parcourait les rayons, les yeux rivés sur …»."},
+      {"zitat": "il pensa, rappelant les histoires", "problem": "Falsche Wortstellung im Redebegleitsatz und fehlendes Reflexivpronomen: «pensa-t-il, se rappelant les histoires»."},
+      {"zitat": "dont le visage caché derrière un chapeau de feutre", "problem": "Fehlendes Verb im Relativsatz: «dont le visage était caché derrière un chapeau de feutre»."},
+      {"zitat": "un petit gravure", "problem": "Falsches Genus: «une petite gravure»."},
+      {"zitat": "papier jaunie", "problem": "Fehlende Kongruenz: «un morceau de papier jauni»."}
+    ],
+    "weich": [
+      {"zitat": "semblait presque flotter", "problem": "Störende Wiederholung von «presque» im selben Satz («d’un éclat presque irréel … semblait presque flotter»)."},
+      {"zitat": "fermée contre sa poitrine", "problem": "Falsche Wortwahl: gemeint «serrée contre sa poitrine»."},
+      {"zitat": "horloge ne fonctionnait pas comme un simple mécanisme", "problem": "Falsche Wortwahl: Es geht um eine Taschenuhr («la montre»), nicht um eine «horloge»."},
+      {"zitat": "il se rendit là", "problem": "Unidiomatisch: «il s’y rendit»; zudem doppelte Zeitangabe («Le soir … au crépuscule»)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Überwiegend lesbares Französisch, aber mit mehreren klaren Grammatikfehlern (fehlende Wörter, Genus, Kongruenz) und einigen Fehlgriffen in der Wortwahl."
+  },
+  "T09": {
+    "hart": [
+      {"zitat": "des reliquias", "problem": "Fremdsprachiges Wort (spanisch); richtig: «des reliques»."},
+      {"zitat": "le gousset s’illuminait", "problem": "Falsches Tempus: punktuelles Ereignis nach «À cet instant» verlangt passé simple: «s’illumina»."},
+      {"zitat": "horloge lui-même", "problem": "Falsches Genus: «l’horloge elle-même» (gemeint ohnehin «la montre elle-même»)."}
+    ],
+    "weich": [
+      {"zitat": "porte un gousset qui", "problem": "Sinnfehler: «gousset» ist die Westentasche, kein leuchtendes Bauteil der Uhr; das Wort wird im ganzen Text falsch verwendet."},
+      {"zitat": "quelques millimètres de lumière", "problem": "Sinnloser Relativsatz («une lueur … qui n’était plus que quelques millimètres de lumière»)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch weitgehend korrektes, flüssiges Französisch, jedoch mit einem fremdsprachigen Wort, einem Genus- und einem Tempusfehler sowie dem durchgehend falsch verstandenen Wort «gousset»."
+  }
+}
