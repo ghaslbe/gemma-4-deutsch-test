@@ -1,0 +1,35 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Among his most prized creations was a silver pocket watch", "problem": "Sinnfehler: Die Uhr wird als eine seiner ‚creations‘ bezeichnet, im nächsten Absatz hat aber sein Vater sie gebaut und er hat sie geerbt; gemeint ‚Among his most prized possessions‘."},
+      {"zitat": "adorned with a delicate silver dial and a brass case", "problem": "Schiefe Wortwahl: Zifferblatt und Gehäuse sind Bestandteile, kein Schmuck (‚adorned with‘); zudem widerspricht ‚brass case‘ der ‚silver pocket watch‘. Etwa ‚The watch had a delicate dial and a silver case‘."},
+      {"zitat": "she felt an inexplicable connection to its surface", "problem": "Schiefer Bezug: Man fühlt sich der Uhr verbunden, nicht ihrer ‚Oberfläche‘; gemeint ‚an inexplicable connection to it‘."},
+      {"zitat": "as Emma sat alone in the workshop", "problem": "Wortwiederholung: ‚alone‘ steht bereits im direkt vorangehenden Satz (‚even when she was alone‘); eines streichen oder ersetzen."},
+      {"zitat": "who would hold the key to unlocking its secrets", "problem": "Störende Wortwiederholung: ‚secrets‘ steht bereits im direkt vorangehenden Satz (‚sharing its secrets‘) und im Satz davor (‚the watch’s secrets‘); z. B. ‚unlocking its mysteries‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch korrektes, aber formelhaftes Englisch mit ungenauen Bezügen und auffälligen Wortwiederholungen."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "She reached out, surprised to find Elias standing beside her.", "problem": "Falsche Wortwahl: Nach der Hand auf der Schulter ist ‚She turned‘ gemeint; ‚reached out‘ (die Hand ausstrecken) passt nicht zu ‚surprised to find‘."},
+      {"zitat": "They vowed to use the watch for good, using its secrets", "problem": "Störende Wortwiederholung ‚use … using‘ im selben Satz; z. B. ‚They vowed to use the watch for good, drawing on its secrets …‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreie Grammatik in schlichtem, etwas monotonem Englisch; nur zwei kleine Unsauberkeiten."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [
+      {"zitat": "passing it down from his parents to his grandchildren", "problem": "Sinnfehler: Elias kann die Uhr nicht ‚von seinen Eltern an seine Enkel‘ weitergeben und sie zugleich jahrzehntelang behalten; gemeint etwa ‚it had passed from his parents to him, and would one day go to his grandchildren‘."},
+      {"zitat": "He became a master of the watch, using its power", "problem": "Wortwiederholung: Die Partizipialfügung mit ‚using‘ steht bereits im direkt vorangehenden Satz (‚using it to navigate the hidden world‘); z. B. ‚and drew on its power to help …‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch sauberes, schlichtes Englisch mit einem logisch verunglückten Satz und einer Wiederholung."
+  }
+}

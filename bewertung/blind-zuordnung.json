@@ -131,6 +131,18 @@
   "teil4/T09": {
    "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
    "lauf": 3
+  },
+  "teil5/T01": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 3
+  },
+  "teil5/T02": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 1
+  },
+  "teil5/T03": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 2
   }
  },
  "en": {
@@ -265,6 +277,18 @@
   "teil4/T09": {
    "model": "lmstudio-community--gpt-oss-20b",
    "lauf": 2
+  },
+  "teil5/T01": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 3
+  },
+  "teil5/T02": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 2
+  },
+  "teil5/T03": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 1
   }
  },
  "it": {
@@ -399,6 +423,18 @@
   "teil4/T08": {
    "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
    "lauf": 1
+  },
+  "teil5/T01": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 1
+  },
+  "teil5/T02": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 3
+  },
+  "teil5/T03": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 2
   }
  },
  "fr": {
@@ -532,6 +568,18 @@
   },
   "teil4/T09": {
    "model": "unsloth--gpt-oss-20b",
+   "lauf": 3
+  },
+  "teil5/T01": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 1
+  },
+  "teil5/T02": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 2
+  },
+  "teil5/T03": {
+   "model": "flung-8b-MLX-8bit",
    "lauf": 3
   }
  },
@@ -667,6 +715,18 @@
   "teil4/T09": {
    "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
    "lauf": 3
+  },
+  "teil5/T01": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 2
+  },
+  "teil5/T02": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 3
+  },
+  "teil5/T03": {
+   "model": "flung-8b-MLX-8bit",
+   "lauf": 1
   }
  }
 }

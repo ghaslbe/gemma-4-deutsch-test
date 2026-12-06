@@ -303,6 +303,34 @@
       "weich": 8
     }
   },
+  "flung-8b-MLX-8bit": {
+    "note": 1.7,
+    "noten_laeufe": [
+      1.5,
+      1.5,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„passing it down from his parents to his grandchildren“ – Sinnfehler: Elias kann die Uhr nicht ‚von seinen Eltern an seine Enkel‘ weitergeben und sie zugleich jahrzehntelang behalten; gemeint etwa ‚it had passed from his parents to him, and would one day go to his grandchildren‘.",
+      "„He became a master of the watch, using its power“ – Wortwiederholung: Die Partizipialfügung mit ‚using‘ steht bereits im direkt vorangehenden Satz (‚using it to navigate the hidden world‘); z. B. ‚and drew on its power to help …‘.",
+      "„She reached out, surprised to find Elias standing beside her.“ – Falsche Wortwahl: Nach der Hand auf der Schulter ist ‚She turned‘ gemeint; ‚reached out‘ (die Hand ausstrecken) passt nicht zu ‚surprised to find‘.",
+      "„They vowed to use the watch for good, using its secrets“ – Störende Wortwiederholung ‚use … using‘ im selben Satz; z. B. ‚They vowed to use the watch for good, drawing on its secrets …‘.",
+      "„Among his most prized creations was a silver pocket watch“ – Sinnfehler: Die Uhr wird als eine seiner ‚creations‘ bezeichnet, im nächsten Absatz hat aber sein Vater sie gebaut und er hat sie geerbt; gemeint ‚Among his most prized possessions‘.",
+      "„adorned with a delicate silver dial and a brass case“ – Schiefe Wortwahl: Zifferblatt und Gehäuse sind Bestandteile, kein Schmuck (‚adorned with‘); zudem widerspricht ‚brass case‘ der ‚silver pocket watch‘. Etwa ‚The watch had a delicate dial and a silver case‘."
+    ],
+    "kommentare": [
+      "Grammatisch sauberes, schlichtes Englisch mit einem logisch verunglückten Satz und einer Wiederholung.",
+      "Fehlerfreie Grammatik in schlichtem, etwas monotonem Englisch; nur zwei kleine Unsauberkeiten.",
+      "Grammatisch korrektes, aber formelhaftes Englisch mit ungenauen Bezügen und auffälligen Wortwiederholungen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 9
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.3,
     "noten_laeufe": [

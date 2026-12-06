@@ -1,6 +1,6 @@
 # Englisch
 
-Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0). Ein Lauf ohne sichtbaren Text zählt als 6,0; ein abgeschnittener Text wird nur nach der vorhandenen Sprache benotet. Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar.
+Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0). Ein Lauf ohne sichtbaren Text zählt als 6,0; ein abgeschnittener Text wird nur nach der vorhandenen Sprache benotet. Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar. Ob ein Text als unbrauchbar gilt (Note 6,0), entscheidet der Lektor der jeweiligen Sprache; bei FLUNG 8B haben die Lektoren für Deutsch und Italienisch so entschieden, die für Französisch und Spanisch bei ähnlich vielen Fehlern knapp nicht (Note 5,0). Der Schlüssel zählt Fehler je Text, nicht je Wort: Kurze Texte wie die von FLUNG kommen dabei eher zu gut weg.
 
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
@@ -12,11 +12,13 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 6 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 105,3 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-4bit.md) |
 | 7 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,7 | Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler | 106,0 | [Texte](geschichten/en/gemma-4-26b-a4b-it-4bit.md) |
 | 8 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 1,7 | Je Geschichte im Schnitt 0,3 harte und 2,7 weiche Fehler | 76,0 | [Texte](geschichten/en/lmstudio-community--gpt-oss-20b.md) |
-| 9 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,0 | Je Geschichte im Schnitt 0,3 harte und 3,3 weiche Fehler | 106,2 | [Texte](geschichten/en/gemma-4-26b-a4b-it-mxfp4.md) |
-| 10 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 2,2 | Je Geschichte im Schnitt 1,0 harte und 3,7 weiche Fehler | 87,2 | [Texte](geschichten/en/unsloth--gpt-oss-20b.md) |
-| 11 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 2,2 | Je Geschichte im Schnitt 0,7 harte und 4,7 weiche Fehler | 38,2 | [Texte](geschichten/en/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
-| 12 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 2,8 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,0 harte und 1,0 weiche Fehler | 22,6 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
-| 13 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | – | [Texte](geschichten/en/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 9 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 1,7 | Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler | 4,9 | [Texte](geschichten/en/flung-8b-MLX-8bit.md) |
+| 10 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,0 | Je Geschichte im Schnitt 0,3 harte und 3,3 weiche Fehler | 106,2 | [Texte](geschichten/en/gemma-4-26b-a4b-it-mxfp4.md) |
+| 11 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 2,2 | Je Geschichte im Schnitt 1,0 harte und 3,7 weiche Fehler | 87,2 | [Texte](geschichten/en/unsloth--gpt-oss-20b.md) |
+| 12 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 2,2 | Je Geschichte im Schnitt 0,7 harte und 4,7 weiche Fehler | 38,2 | [Texte](geschichten/en/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 13 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 2,8 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,0 harte und 1,0 weiche Fehler | 22,6 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
+| 14 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | – | [Texte](geschichten/en/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 15 | [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | – |  | 5,9 | [Texte](geschichten/en/gemma-4-31b-it-uncensored-heretic-ara-mlx-affine.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -150,6 +152,23 @@ Einzelnoten der Läufe: 1,5 / 1,0 / 2,5
 - „The tick of its pendulum“ – Falscher Begriff: Eine Taschenuhr hat kein Pendel (‚pendulum‘); gemeint ‚the tick of its movement‘ / ‚its ticking‘. Kehrt später wieder (‚The watch’s pendulum swung‘).
 - „turned the tiny keyhole with her fingernail“ – Sinnfehler: Ein Schlüsselloch lässt sich nicht drehen; gemeint etwa ‚probed the tiny keyhole‘ oder ‚turned the tiny dial‘.
 - „Her great-great-uncle had hidden it“ – Widersprüchlicher Bezug: Im Satz davor gehörte die Uhr dem ‚great-grandfather‘; hier ist plötzlich vom ‚great-great-uncle‘ die Rede.
+
+## Xylolabs/flung-8b-MLX-8bit – Note 1,7
+
+[Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) · [Texte](geschichten/en/flung-8b-MLX-8bit.md)
+
+Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler
+
+Einzelnoten der Läufe: 1,5 / 1,5 / 2,0
+
+**Weiche Fehler (Auswahl)**
+
+- „passing it down from his parents to his grandchildren“ – Sinnfehler: Elias kann die Uhr nicht ‚von seinen Eltern an seine Enkel‘ weitergeben und sie zugleich jahrzehntelang behalten; gemeint etwa ‚it had passed from his parents to him, and would one day go to his grandchildren‘.
+- „He became a master of the watch, using its power“ – Wortwiederholung: Die Partizipialfügung mit ‚using‘ steht bereits im direkt vorangehenden Satz (‚using it to navigate the hidden world‘); z. B. ‚and drew on its power to help …‘.
+- „She reached out, surprised to find Elias standing beside her.“ – Falsche Wortwahl: Nach der Hand auf der Schulter ist ‚She turned‘ gemeint; ‚reached out‘ (die Hand ausstrecken) passt nicht zu ‚surprised to find‘.
+- „They vowed to use the watch for good, using its secrets“ – Störende Wortwiederholung ‚use … using‘ im selben Satz; z. B. ‚They vowed to use the watch for good, drawing on its secrets …‘.
+- „Among his most prized creations was a silver pocket watch“ – Sinnfehler: Die Uhr wird als eine seiner ‚creations‘ bezeichnet, im nächsten Absatz hat aber sein Vater sie gebaut und er hat sie geerbt; gemeint ‚Among his most prized possessions‘.
+- „adorned with a delicate silver dial and a brass case“ – Schiefe Wortwahl: Zifferblatt und Gehäuse sind Bestandteile, kein Schmuck (‚adorned with‘); zudem widerspricht ‚brass case‘ der ‚silver pocket watch‘. Etwa ‚The watch had a delicate dial and a silver case‘.
 
 ## mlx-community/gemma-4-26b-a4b-it-mxfp4 – Note 2,0
 

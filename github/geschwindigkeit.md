@@ -17,7 +17,8 @@ Sortiert nach **Wörtern pro Sekunde**: sichtbarer Text geteilt durch die gesamt
 | 11 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | oMLX | 15,44 GB | 25,0 | 121,9 | 21,2 s | 0,18 s | 1780 | 24,2 s | 15 |
 | 12 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | oMLX | 33,02 GB | 9,4 | 14,9 | 53,8 s | 0,29 s | 0 | 49,8 s | 15 |
 | 13 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | oMLX | 8,06 GB | 7,6 | 58,0 | 69,1 s | 0,33 s | 2967 | 11,9 s | 15 |
-| 14 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | MLX-Skript (M1 Max) | 9,61 GB | 3,2 | 5,5 | 79,3 s | 79,33 s | 0 | 3,0 s | 3 |
+| 14 | [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | LM Studio | 27,39 GB | 5,0 | 15,3 | 102,2 s | 1,16 s | 256 | – | 11 |
+| 15 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | MLX-Skript (M1 Max) | 9,61 GB | 3,2 | 5,4 | 88,4 s | 88,39 s | 0 | 3,0 s | 15 |
 
 Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in der Zeit je Geschichte enthalten. Ein Strich bedeutet: Das Modell lag bei der Messung schon im Speicher.
 
@@ -38,7 +39,8 @@ Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in d
 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 121,4 | 121,1 | 121,8 | 122,1 | 122,0 | 118,8 – 122,6 |
 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 14,9 | 14,9 | 14,9 | 14,9 | 14,9 | 14,8 – 15,0 |
 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 58,2 | 58,4 | 58,1 | 57,5 | 57,5 | 57,5 – 59,0 |
-| [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,5 | – | – | – | – | 3,6 – 6,0 |
+| [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | 15,3 | 15,4 | 15,3 | 15,2 | – | 15,2 – 15,7 |
+| [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,5 | 5,9 | 5,4 | 5,2 | 5,6 | 3,6 – 6,1 |
 
 ## Wörter pro Sekunde je Sprache
 
@@ -57,7 +59,8 @@ Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in d
 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 22,6 | 22,6 | 24,3 | 25,0 | 28,2 |
 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 9,4 | 11,9 | 8,6 | 9,1 | 10,5 |
 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 8,1 | 10,1 | 8,0 | 0,0 | 4,0 |
-| [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 3,2 | – | – | – | – |
+| [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | 5,1 | 5,9 | 4,6 | 4,6 | – |
+| [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 3,2 | 4,9 | 3,1 | 3,1 | 3,6 |
 
 ## Anmerkungen
 
@@ -67,3 +70,4 @@ Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in d
 - Die beiden QAT-4-Bit-Modelle (lmstudio-community und mlx-community) haben in allen 15 Läufen wortgleiche Texte erzeugt, offenbar dieselben Gewichte unter zwei Namen.
 - Die gpt-oss-Zahlen (Server LM Studio) sind nur eingeschränkt mit den oMLX-Zahlen vergleichbar: anderer Server und anderes Dateiformat (GGUF statt MLX), keine Referenzmessung, und während der Messung lud ein weiteres Programm auf demselben Rechner Modelle. Antworten brachen deshalb mehrfach ab und wurden wiederholt; bei zwei der drei Modelle wurden außerdem auffällig langsame Läufe neu gemessen. Der Wert von lmstudio-community/gpt-oss-20b (112 Token/s, im ersten Lauf 140) ist vermutlich durch diese Fremdlast gedrückt.
 - Bei lmstudio-community/gpt-oss-20b verbrauchte das Nachdenken in 2 von 15 Läufen fast das ganze Limit von 4000 Token: einmal blieb der Text ganz aus (Italienisch), einmal wurde er abgeschnitten (Deutsch).
+- FLUNG 8B lief auf einem anderen, langsameren Rechner (M1 Max, 32 GB) als alle anderen Modelle (M5 Max). Seine rund 5,5 Token/s sind deshalb nicht mit den übrigen Zahlen vergleichbar. Die Zeit je Geschichte gilt außerdem für deutlich kürzere Texte.

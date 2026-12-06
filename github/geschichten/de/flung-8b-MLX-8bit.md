@@ -2,7 +2,7 @@
 
 Hugging Face: [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) · Größe: 9,61 GB · Name auf dem Server: `flung-8b-MLX-8bit`
 
-Note Deutsch: **–**
+Note Deutsch: **6,0**
 
 ## Lauf 1
 

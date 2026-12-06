@@ -1,0 +1,112 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "ville lointée", "problem": "Nicht existierendes Wort; richtig: «ville lointaine»."},
+      {"zitat": "un ancieux atelier", "problem": "Nicht existierendes Wort; richtig: «un ancien atelier»."},
+      {"zitat": "artisanen", "problem": "Nicht existierendes Wort; richtig: «artisan»."},
+      {"zitat": "les oœurs", "problem": "Nicht existierendes Wort; gemeint wohl «les cœurs» / «les curieux»."},
+      {"zitat": "Pierre travaait", "problem": "Verstümmelte Verbform; richtig: «travaillait»."},
+      {"zitat": "aimuse d'histoire", "problem": "Nicht existierendes Wort; gemeint «amoureuse/amatrice d’histoire»."},
+      {"zitat": "au atelier", "problem": "Falsche Kontraktion vor Vokal; richtig: «à l’atelier»."},
+      {"zitat": "captinée", "problem": "Nicht existierendes Wort; richtig: «captivée»."},
+      {"zitat": "une montre particule", "problem": "Falsche Wortform; richtig: «une montre particulière»."},
+      {"zitat": "brillaissaient", "problem": "Nicht existierende Verbform; richtig: «brillaient»."},
+      {"zitat": "Elle demandait de Pierre", "problem": "Falsche Präposition: «demander à qqn» – «Elle demanda à Pierre»."},
+      {"zitat": "contrenait", "problem": "Nicht existierende Verbform; richtig: «contenait»."},
+      {"zitat": "pouait", "problem": "Verstümmelte Verbform; richtig: «pouvait»."},
+      {"zitat": "découvé", "problem": "Falsches Partizip; richtig: «découvert»."},
+      {"zitat": "commencença", "problem": "Nicht existierende Verbform; richtig: «commença»."},
+      {"zitat": "elle découvait", "problem": "Falsche Verbform; richtig: «elle découvrait»."},
+      {"zitat": "cachues", "problem": "Nicht existierende Partizipform; richtig: «cachées»."},
+      {"zitat": "elle trouvait une clé", "problem": "Falsches Tempus: einmalige Ereignisse nach «Un jour» verlangen passé simple («elle trouva»); derselbe Fehler bei «venait», «demandait», «répondait»."},
+      {"zitat": "mouvrait", "problem": "Nicht existierende Verbform; gemeint «ouvrait» / «menait à»."},
+      {"zitat": "entploré", "problem": "Nicht existierendes Wort; Sinn nicht erschließbar (etwa «marqué»)."},
+      {"zitat": "des histoires profonds", "problem": "Fehlende Kongruenz: «des histoires profondes»."},
+      {"zitat": "les plus intérieux", "problem": "Nicht existierendes Wort; gemeint etwa «les plus intéressés» / «les plus persévérants»."}
+    ],
+    "weich": [
+      {"zitat": "des matures chaque semaine", "problem": "Unverständlich: «matures» ergibt als Substantiv hier keinen Sinn (gemeint wohl «des montres»)."},
+      {"zitat": "chacun lui offrait une montre unique", "problem": "Sinnfehler: Nicht die Kunden schenken dem Uhrmacher Uhren; gemeint «il offrait à chacun une montre unique»."},
+      {"zitat": "dont les goussets", "problem": "Sinnfehler: «gousset» ist die Westentasche, kein Bauteil der Uhr; das Wort wird durchgehend falsch verwendet («entre les goussets»)."},
+      {"zitat": "des portes à des histoires", "problem": "Unidiomatische Präposition (zweimal): «des portes vers/sur des histoires»."},
+      {"zitat": "La fille a admiré cette promesse", "problem": "Tempusbruch: unmotivierter Wechsel ins passé composé («a admiré», «s’est touchée», «a commencé») neben imparfait/passé simple."},
+      {"zitat": "La fille s'est touchée", "problem": "Sinnfehler durch falsches Reflexiv (= «berührte sich selbst»); gemeint «La jeune fille en fut touchée/émue»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Kaum brauchbares Französisch: nahezu jeder Satz enthält erfundene oder verstümmelte Wörter, dazu falsche Zeiten und Sinnfehler; als Geschichte gerade noch erkennbar."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "un ancieux atelier", "problem": "Nicht existierendes Wort; richtig: «un ancien atelier»."},
+      {"zitat": "de horlogie", "problem": "Nicht existierendes Wort und fehlende Elision; richtig: «d’horlogerie»."},
+      {"zitat": "Ce atelier", "problem": "Falsches Demonstrativ vor Vokal; richtig: «Cet atelier»."},
+      {"zitat": "très précisées", "problem": "Falsche Wortform; richtig: «très précises»."},
+      {"zitat": "artisaniques", "problem": "Nicht existierendes Wort; richtig: «artisanales»."},
+      {"zitat": "célébreu", "problem": "Nicht existierendes Wort; richtig: «célèbre»."},
+      {"zitat": "de la horologie", "problem": "Nicht existierendes Wort (Anglizismus «horology») und fehlende Elision; richtig: «de l’horlogerie» (mehrfach, auch «en horologie», «de horologie»)."},
+      {"zitat": "raquaient", "problem": "Nicht existierende Verbform; gemeint etwa «recelaient» / «cachaient»."},
+      {"zitat": "entrait à La Maison du Gousset", "problem": "Falsches Tempus und falsche Präposition: einmaliges Ereignis nach «Un jour» → «entra dans La Maison du Gousset»; der Imparfait-Fehler zieht sich durch den ganzen Text («accueillait», «présentait», «demandait» …)."},
+      {"zitat": "horologiques", "problem": "Nicht existierendes Adjektiv; richtig: «mécanismes horlogers» / «d’horlogerie»."},
+      {"zitat": "chacun conçés", "problem": "Falsche Partizipform und Kongruenz; richtig: «chacun conçu»."},
+      {"zitat": "extrêmale", "problem": "Nicht existierendes Wort; richtig: «extrême»."},
+      {"zitat": "fabriée", "problem": "Verstümmeltes Partizip; richtig: «fabriquée»."},
+      {"zitat": "choisies pour leur", "problem": "Fehlende Kongruenz (Bezug «matériaux», maskulin): «choisis»."},
+      {"zitat": "précaleur", "problem": "Nicht existierendes Wort; Sinn nicht erschließbar (etwa «éclat» / «valeur»)."},
+      {"zitat": "étiller", "problem": "Nicht existierendes Verb; richtig: «étudier»."},
+      {"zitat": "cachvait", "problem": "Verstümmelte Verbform; richtig: «cachait»."},
+      {"zitat": "Il découvait", "problem": "Falsche Verbform; richtig: «Il découvrit» / «découvrait»."},
+      {"zitat": "les corrigers", "problem": "Falsche Infinitivform und fehlendes «de»: «de détecter les erreurs et de les corriger»."},
+      {"zitat": "Au long terme", "problem": "Falsche feste Wendung; richtig: «À long terme» / «À la longue»."},
+      {"zitat": "que le atelier", "problem": "Fehlende Elision; richtig: «que l’atelier»."},
+      {"zitat": "la compromie", "problem": "Nicht existierendes Wort; richtig: «le compromis»."},
+      {"zitat": "un tépreuve", "problem": "Nicht existierendes Wort; gemeint «une preuve» / «un témoignage»."},
+      {"zitat": "artotion", "problem": "Nicht existierendes Wort; Sinn nicht erschließbar (etwa «dévotion» / «art»)."}
+    ],
+    "weich": [
+      {"zitat": "entre les rues montagneuses", "problem": "Sinnfehler: Straßen sind nicht «montagneuses», und eine Stadt liegt nicht «zwischen Straßen»; gemeint etwa «une ville reculée, aux rues escarpées»."},
+      {"zitat": "Il était un étudiant", "problem": "Calque aus dem Englischen («He was a student»); idiomatisch: «C’était un étudiant en horlogerie»."},
+      {"zitat": "qui permettrait de détecter", "problem": "Tempusbruch: Konditional statt imparfait («qui permettait de détecter»)."},
+      {"zitat": "était un atelier qui reposait", "problem": "Störende Wiederholung im selben Satz («le atelier du Gousset était un atelier qui …»)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Kaum brauchbares Französisch: durchsetzt mit erfundenen Wörtern, falschen Elisionen, Kongruenz- und Tempusfehlern; als Geschichte gerade noch erkennbar."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "il yexistait", "problem": "Tippfehler/überzähliges «y»; richtig: «il existait»."},
+      {"zitat": "un ancieux atelier", "problem": "Nicht existierendes Wort; richtig: «un ancien atelier»."},
+      {"zitat": "de horlogie", "problem": "Nicht existierendes Wort und fehlende Elision; richtig: «d’horlogerie»."},
+      {"zitat": "venduait", "problem": "Nicht existierende Verbform; richtig: «vendait»."},
+      {"zitat": "leur mystie", "problem": "Nicht existierendes Wort (zweimal); richtig: «leur mystère»."},
+      {"zitat": "regardient", "problem": "Verstümmelte Verbform; richtig: «regardaient»."},
+      {"zitat": "son appours", "problem": "Nicht existierendes Wort; gemeint wohl «son appui» / «son aide»."},
+      {"zitat": "venait à l'atelier", "problem": "Falsches Tempus: einmaliges Ereignis nach «Un jour» verlangt passé simple («vint à l’atelier»); der Fehler zieht sich durch den Text («regardait», «proposissait» …)."},
+      {"zitat": "Émile lui regardait", "problem": "Falsches Pronomen: «regarder» ist transitiv – «Émile le regarda»."},
+      {"zitat": "proposissait", "problem": "Nicht existierende Verbform; richtig: «proposa» / «proposait»."},
+      {"zitat": "Il appait", "problem": "Nicht existierende Verbform; gemeint wohl «Il apprit» / «Il s’aperçut»."},
+      {"zitat": "et lui révèle", "problem": "Falsche Zeitenfolge (Präsens in Vergangenheitserzählung); richtig: «et lui révélait»."},
+      {"zitat": "quelque chose inattendu", "problem": "Fehlendes «de»: «quelque chose d’inattendu»."},
+      {"zitat": "Il découvait", "problem": "Falsche Verbform; richtig: «Il découvrit» / «découvrait»."},
+      {"zitat": "révlaient", "problem": "Verstümmelte Verbform; richtig: «révélaient»."},
+      {"zitat": "Enveillé", "problem": "Nicht existierendes Wort; gemeint «Émerveillé» / «Éveillé»."},
+      {"zitat": "commencença", "problem": "Nicht existierende Verbform; richtig: «commença»."},
+      {"zitat": "Avec temps", "problem": "Fehlender Artikel: «Avec le temps»."},
+      {"zitat": "la fame", "problem": "Englisches Wort; richtig: «la renommée»."},
+      {"zitat": "se grandître", "problem": "Nicht existierende Verbform; richtig: «à grandir»."},
+      {"zitat": "les cherchaient", "problem": "Falsches Pronomen (Bezug «la montre»): «la cherchaient»."},
+      {"zitat": "conscientant", "problem": "Nicht existierendes Wort; richtig: «conscient de la valeur»."},
+      {"zitat": "les véritables de notre passé", "problem": "Falsche Wortform (Adjektiv statt Substantiv); richtig: «les vérités de notre passé»."}
+    ],
+    "weich": [
+      {"zitat": "Pierre a regardé la montre", "problem": "Tempusbruch: unmotivierter Wechsel ins passé composé neben imparfait/passé simple; «avec profondeur» ist zudem unidiomatisch («attentivement»)."},
+      {"zitat": "la montre se battait", "problem": "Sinnfehler: «se battre» = kämpfen; gemeint «que la montre battait»."},
+      {"zitat": "inspiratoire", "problem": "Falsches Wort (medizinischer Fachbegriff der Atmung); gemeint «source d’inspiration pour tous ceux …»."},
+      {"zitat": "à tous ceux qui cherchaient à explorer les secrets cachés", "problem": "Störende Wiederholung in direkt benachbarten Sätzen («ceux qui cherchaient à comprendre les secrets … tous ceux qui cherchaient à explorer les secrets cachés»); «secrets cachés» kehrt im ganzen Text formelhaft wieder."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Kaum brauchbares Französisch: fast jeder Satz enthält erfundene oder verstümmelte Formen, dazu Pronomen- und Tempusfehler und ein englisches Wort; als Geschichte gerade noch erkennbar."
+  }
+}

@@ -1,6 +1,6 @@
 # Deutsch
 
-Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0). Ein Lauf ohne sichtbaren Text zählt als 6,0; ein abgeschnittener Text wird nur nach der vorhandenen Sprache benotet. Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar.
+Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0). Ein Lauf ohne sichtbaren Text zählt als 6,0; ein abgeschnittener Text wird nur nach der vorhandenen Sprache benotet. Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar. Ob ein Text als unbrauchbar gilt (Note 6,0), entscheidet der Lektor der jeweiligen Sprache; bei FLUNG 8B haben die Lektoren für Deutsch und Italienisch so entschieden, die für Französisch und Spanisch bei ähnlich vielen Fehlern knapp nicht (Note 5,0). Der Schlüssel zählt Fehler je Text, nicht je Wort: Kurze Texte wie die von FLUNG kommen dabei eher zu gut weg.
 
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
@@ -17,8 +17,9 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 11 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 4,0 | Je Geschichte im Schnitt 5,0 harte und 8,7 weiche Fehler | 59,8 | [Texte](geschichten/de/unsloth--gpt-oss-20b.md) |
 | 12 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,8 | Je Geschichte im Schnitt 13,7 harte und 7,0 weiche Fehler | 37,4 | [Texte](geschichten/de/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
 | 13 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat | 25,8 | [Texte](geschichten/de/gemma-4-26b-a4b-mxfp4.md) |
-| 14 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | 36,6 | [Texte](geschichten/de/lmstudio-community--gemma-4-26b-a4b-it.md) |
-| 15 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | – |  | 3,2 | [Texte](geschichten/de/flung-8b-MLX-8bit.md) |
+| 14 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,2 | [Texte](geschichten/de/flung-8b-MLX-8bit.md) |
+| 15 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | 36,6 | [Texte](geschichten/de/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 16 | [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | – |  | 5,1 | [Texte](geschichten/de/gemma-4-31b-it-uncensored-heretic-ara-mlx-affine.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -344,4 +345,32 @@ Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat
 - Keine Geschichte, kein zusammenhängender deutscher Text
 
 *Kein Fehler der Quantisierung: Dem Modell fehlt das Instruktions-Training („-it“), es ist nicht für Chat-Anfragen gedacht.*
+
+## Xylolabs/flung-8b-MLX-8bit – Note 6,0
+
+[Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) · [Texte](geschichten/de/flung-8b-MLX-8bit.md)
+
+Unbrauchbar: kein zusammenhängender Text in der Zielsprache
+
+Einzelnoten der Läufe: 6,0 / 6,0 / 6,0
+
+**Harte Fehler (Auswahl)**
+
+- „In einem malerigen Ortsgebiet“ – Nicht existierendes Wort „malerigen“; „malerischen“.
+- „den alten Walden“ – Nicht existierende Form; „den alten Wäldern“.
+- „existiert es“ – Überzähliges „es“ nach vorangestellter Ortsangabe: „existiert ein …“.
+- „ein einzigartiges Ort, der“ – Falsches Genus: „ein einzigartiger Ort“.
+- „der dem Namen der Silbernen Taschenuhr benannt wird“ – Falsche Konstruktion: „der nach der silbernen Taschenuhr benannt ist“ bzw. „der den Namen … trägt“.
+- „langelzige“ – Nicht existierendes Wort; gemeint wohl „lange“.
+- „die es kennen erkennen“ – Zerbrochener Relativsatz: Prädikat passt nicht (gemeint „das nur diejenigen erkennen, die es kennen“).
+- „dass der Taschenuhr“ – Falsches Genus (mehrfach, auch „den Taschenuhr“): „die Taschenuhr“.
+
+**Weiche Fehler (Auswahl)**
+
+- „in diesem Ort hier leben“ – Redundante Doppelung „in diesem Ort hier“.
+- „es prägt“ – Sinnwidrige Verbwahl und unklarer Bezug; gemeint wohl „sie hat/trägt“.
+- „die aus der Vergangenheit verstanden sind“ – Sinnlose Fügung; gemeint wohl „die aus der Vergangenheit stammen“.
+- „fliegen“ – Sinnfehler: Ein Wald „fliegt“ nicht zwischen Wäldern; gemeint wohl „liegt“.
+- „die bereits in den vergangenen Jahren berührt waren“ – Sinn unklar: „berührt waren“ ergibt hier keine Aussage.
+- „entdeckte, die es ermöglicht“ – Tempusbruch ins Präsens; „ermöglichte“.
 

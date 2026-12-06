@@ -381,6 +381,43 @@
       "weich": 21
     }
   },
+  "flung-8b-MLX-8bit": {
+    "note": 6.0,
+    "noten_laeufe": [
+      6.0,
+      6.0,
+      6.0
+    ],
+    "kurz": "Unbrauchbar: kein zusammenhängender Text in der Zielsprache",
+    "fehler": [
+      "„In einem malerigen Ortsgebiet“ – Nicht existierendes Wort „malerigen“; „malerischen“.",
+      "„den alten Walden“ – Nicht existierende Form; „den alten Wäldern“.",
+      "„existiert es“ – Überzähliges „es“ nach vorangestellter Ortsangabe: „existiert ein …“.",
+      "„ein einzigartiges Ort, der“ – Falsches Genus: „ein einzigartiger Ort“.",
+      "„der dem Namen der Silbernen Taschenuhr benannt wird“ – Falsche Konstruktion: „der nach der silbernen Taschenuhr benannt ist“ bzw. „der den Namen … trägt“.",
+      "„langelzige“ – Nicht existierendes Wort; gemeint wohl „lange“.",
+      "„die es kennen erkennen“ – Zerbrochener Relativsatz: Prädikat passt nicht (gemeint „das nur diejenigen erkennen, die es kennen“).",
+      "„dass der Taschenuhr“ – Falsches Genus (mehrfach, auch „den Taschenuhr“): „die Taschenuhr“."
+    ],
+    "weiche_fehler": [
+      "„in diesem Ort hier leben“ – Redundante Doppelung „in diesem Ort hier“.",
+      "„es prägt“ – Sinnwidrige Verbwahl und unklarer Bezug; gemeint wohl „sie hat/trägt“.",
+      "„die aus der Vergangenheit verstanden sind“ – Sinnlose Fügung; gemeint wohl „die aus der Vergangenheit stammen“.",
+      "„fliegen“ – Sinnfehler: Ein Wald „fliegt“ nicht zwischen Wäldern; gemeint wohl „liegt“.",
+      "„die bereits in den vergangenen Jahren berührt waren“ – Sinn unklar: „berührt waren“ ergibt hier keine Aussage.",
+      "„entdeckte, die es ermöglicht“ – Tempusbruch ins Präsens; „ermöglichte“."
+    ],
+    "kommentare": [
+      "Kein brauchbares Deutsch und keine erkennbare Geschichte: erfundene Wörter und zerbrochene Sätze in fast jeder Zeile, die Taschenuhr wird zu „Ort“ und „Tür“.",
+      "Kein brauchbares Deutsch und keine erkennbare Geschichte: erfundene Wörter, falsche Formen und sinnleere Sätze durchgehend, die Taschenuhr wird als Ort behandelt.",
+      "Kein brauchbares Deutsch: durchgehend erfundene Wörter, falsche Genera und zerbrochene Sätze, sodass der Text weitgehend Wortsalat ohne erkennbare Handlung ist."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 65,
+      "weich": 12
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 2.3,
     "noten_laeufe": [

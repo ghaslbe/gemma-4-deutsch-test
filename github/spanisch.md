@@ -1,6 +1,6 @@
 # Spanisch
 
-Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0). Ein Lauf ohne sichtbaren Text zählt als 6,0; ein abgeschnittener Text wird nur nach der vorhandenen Sprache benotet. Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar.
+Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0). Ein Lauf ohne sichtbaren Text zählt als 6,0; ein abgeschnittener Text wird nur nach der vorhandenen Sprache benotet. Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar. Ob ein Text als unbrauchbar gilt (Note 6,0), entscheidet der Lektor der jeweiligen Sprache; bei FLUNG 8B haben die Lektoren für Deutsch und Italienisch so entschieden, die für Französisch und Spanisch bei ähnlich vielen Fehlern knapp nicht (Note 5,0). Der Schlüssel zählt Fehler je Text, nicht je Wort: Kurze Texte wie die von FLUNG kommen dabei eher zu gut weg.
 
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
@@ -16,7 +16,8 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 10 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 2,8 | Je Geschichte im Schnitt 3,0 harte und 3,0 weiche Fehler | 61,3 | [Texte](geschichten/es/unsloth--gpt-oss-20b.md) |
 | 11 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 2,8 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,5 harte und 1,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 4,0 | [Texte](geschichten/es/Phi-4-reasoning-plus-MLX-4bit.md) |
 | 12 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 3,7 | Je Geschichte im Schnitt 5,0 harte und 5,3 weiche Fehler | 53,5 | [Texte](geschichten/es/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
-| 13 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | – | [Texte](geschichten/es/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 13 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,0 | Je Geschichte im Schnitt 24,3 harte und 8,7 weiche Fehler | 3,6 | [Texte](geschichten/es/flung-8b-MLX-8bit.md) |
+| 14 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | – | [Texte](geschichten/es/lmstudio-community--gemma-4-26b-a4b-it.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -268,4 +269,32 @@ Einzelnoten der Läufe: 4,0 / 4,0 / 3,0
 - „Sus manos temblorosas“ – Störende Wiederholung direkt nach «recuerdos que parecían temblar» im Satz davor.
 - „que la viuda encontró“ – Sinnfehler: «la viuda» hat keinen Bezug im Text; gemeint ist Marta («que encontró en un cajón»).
 - „la ventana del horóscopo de la caja“ – Unverständliche Wortwahl: ein «Horoskopfenster» gibt es an einer Uhr nicht; gemeint evtl. «la ventanilla de la caja».
+
+## Xylolabs/flung-8b-MLX-8bit – Note 5,0
+
+[Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) · [Texte](geschichten/es/flung-8b-MLX-8bit.md)
+
+Je Geschichte im Schnitt 24,3 harte und 8,7 weiche Fehler
+
+Einzelnoten der Läufe: 5,0 / 5,0 / 5,0
+
+**Harte Fehler (Auswahl)**
+
+- „antiguo y iluminado“ – Vor mit «i» anlautendem Wort wird «y» zu «e»: «antiguo e iluminado».
+- „se brillaban“ – «brillar» ist nicht reflexiv: «brillaban».
+- „los sombras“ – Falsches Genus: «las sombras».
+- „páltas“ – Nicht existierendes Wort; gemeint evtl. «placas» oder «puertas».
+- „ocesperado“ – Nicht existierendes Wort; gemeint evtl. «esperado» oder «olvidado».
+- „una pladera dorada“ – «pladera» existiert nicht; gemeint evtl. «una placa dorada» oder «madera dorada».
+- „que parecía haber sido hechas“ – Fehlende Numeruskongruenz: «que parecían haber sido hechos/hechas».
+- „los antiglos“ – Verstümmeltes Wort: «los antiguos».
+
+**Weiche Fehler (Auswahl)**
+
+- „las ciertas“ – Sinnlose Substantivierung; gemeint evtl. «las luces» oder «las calles».
+- „dominado por un bolsillo viejo“ – Sinnfehler: eine «Tasche» mit Wänden, die ein Viertel beherrscht; «bolsillo» wird durchgehend wie ein Gebäude verwendet.
+- „que guardarían las historias“ – Tempusbruch: Konditional statt Imperfekt; «que guardaban las historias».
+- „un reloj que no conocía al mundo“ – Satz sagt etwas anderes als gemeint; wohl «un reloj que el mundo no conocía».
+- „en los años antiguos“ – Unidiomatisch; üblich «en tiempos antiguos» (ebenso «en los años modernos» → «en la época moderna»).
+- „cuando el tiempo se volvió“ – Unvollständige bzw. schiefe Formulierung; gemeint etwa «cuando el tiempo dio la vuelta».
 

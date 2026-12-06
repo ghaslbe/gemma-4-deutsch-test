@@ -348,6 +348,43 @@
       "weich": 20
     }
   },
+  "flung-8b-MLX-8bit": {
+    "note": 6.0,
+    "noten_laeufe": [
+      6.0,
+      6.0,
+      6.0
+    ],
+    "kurz": "Unbrauchbar: kein zusammenhängender Text in der Zielsprache",
+    "fehler": [
+      "„N una città“ – Tippfehler/fehlender Buchstabe; korrekt «In una città».",
+      "„spottata“ – Nicht existierendes Wort (engl. «spotted»); gemeint «situata / sperduta».",
+      "„si viveva la taschina“ – Überzähliges «si», falsche Konstruktion; korrekt «viveva / si trovava».",
+      "„notosciuta“ – Nicht existierendes Wort; korrekt «conosciuta / nota».",
+      "„storiale“ – Nicht existierendes Wort; korrekt «storica».",
+      "„magità“ – Nicht existierendes Wort; korrekt «magia» (kommt zweimal vor).",
+      "„nei occhi“ – Falsche Artikelform vor Vokal; korrekt «negli occhi» (kommt zweimal vor).",
+      "„famuta“ – Nicht existierendes Wort; korrekt «famosa»."
+    ],
+    "weiche_fehler": [
+      "„Orologio della Taschina d'Argento“ – Sinnfehler: «orologio da taschino» ist zu einem Ort/Wesen namens «taschina» umgedeutet; ergibt keinen Sinn.",
+      "„che non aveva mai ricordato“ – Sinn unverständlich (gemeint evtl. «che nessuno aveva mai svelato»).",
+      "„il mondo di vita“ – Schief; gemeint «il modo di vivere».",
+      "„Durante il orologio“ – Sinnfehler: «während der Uhr» ist bedeutungslos.",
+      "„il coraggio successivo“ – Sinnlose Kollokation.",
+      "„Da quel punto fine“ – Unidiomatisch; korrekt «Da quel momento in poi»."
+    ],
+    "kommentare": [
+      "Pseudo-italienischer Wortsalat mit erfundenen Wörtern in fast jedem Satz; ein Handlungsgerüst ist erahnbar, sprachlich aber unbrauchbar.",
+      "Wortsalat in Pseudo-Italienisch mit spanischen Einsprengseln und erfundenen Wörtern; weder sprachlich noch als Geschichte verwertbar.",
+      "Kein brauchbares Italienisch und keine Erzählung: beschreibender Wortsalat mit erfundenen Wörtern und elementaren Grammatikfehlern in jedem Satz."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 108,
+      "weich": 16
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.8,
     "noten_laeufe": [

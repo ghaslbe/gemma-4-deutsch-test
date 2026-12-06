@@ -1,0 +1,22 @@
+{
+ "model": "flung-8b-MLX-8bit",
+ "server_id": "flung-8b-MLX-8bit",
+ "runtime": "MLX-Skript",
+ "lang": "it",
+ "seed": 44,
+ "max_tokens": 4000,
+ "ttft_s": 64.02,
+ "total_s": 64.0,
+ "completion_tokens": 356,
+ "reasoning_tokens": 0,
+ "tok_per_s": 5.6,
+ "words": 202,
+ "finish": "stop",
+ "usage": {
+  "completion_tokens": 356
+ },
+ "nfe_per_block": 54.7,
+ "text": "Il Segreto dell'Orologio della Taschina d'Argento\n\nNella città estfera di Argento, dove i venti si scurrano tra i monti massici, esiste una taschina storica che ha stata ricervata per miglia anni. Questa taschina non è solo notata per sua bellezza architectura, ma anche per l'altro secreto dell'orologio che si trova tra suoi piedi.\n\nLe storie suggono che la taschina era inventata da un personiero ingenzioso che ave cercato di identificare un'orologio che potrebbe trasformare la vita quotidiana. Questo orologio era pensato per offrire un nuovo significaggio per le persone, aiutando a superare i problemi e a vivere una vita più gratissiosa.\n\nOli anni, molti persone si venono per visitare la taschina, con speranza di scoprire l'orologio che si trova tra suoi piedi. Questo orologio contiene una serie di codimenti e passaggi che non sono pratti per essere disponibili tutti, ma che potrebbero offrire un cambiamento profondo a chi che lo trovano.\n\nQuesti credono che la taschina contiene un segreto intentioso, disponibile a chi che sono in grado di cercare e di cercarlo. Inoltre, alcuni persone visitono la taschina, con la speranza di scoprire l'orologio che si trova tra suoi piedi, e vedere se potrebbero avfruire un cambiamento significativo nella loro vita quotidiana.",
+ "reasoning": "",
+ "load_s": 3.0
+}

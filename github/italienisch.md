@@ -1,6 +1,6 @@
 # Italienisch
 
-Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0). Ein Lauf ohne sichtbaren Text zählt als 6,0; ein abgeschnittener Text wird nur nach der vorhandenen Sprache benotet. Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar.
+Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0). Ein Lauf ohne sichtbaren Text zählt als 6,0; ein abgeschnittener Text wird nur nach der vorhandenen Sprache benotet. Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar. Ob ein Text als unbrauchbar gilt (Note 6,0), entscheidet der Lektor der jeweiligen Sprache; bei FLUNG 8B haben die Lektoren für Deutsch und Italienisch so entschieden, die für Französisch und Spanisch bei ähnlich vielen Fehlern knapp nicht (Note 5,0). Der Schlüssel zählt Fehler je Text, nicht je Wort: Kurze Texte wie die von FLUNG kommen dabei eher zu gut weg.
 
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
@@ -16,7 +16,9 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 10 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 2,8 | Je Geschichte im Schnitt 2,3 harte und 5,3 weiche Fehler | 60,5 | [Texte](geschichten/it/unsloth--gpt-oss-20b.md) |
 | 11 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,7 weiche Fehler | 27,0 | [Texte](geschichten/it/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
 | 12 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 4,3 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 5,5 harte und 4,5 weiche Fehler | 50,7 | [Texte](geschichten/it/lmstudio-community--gpt-oss-20b.md) |
-| 13 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | – | [Texte](geschichten/it/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 13 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,1 | [Texte](geschichten/it/flung-8b-MLX-8bit.md) |
+| 14 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | – | [Texte](geschichten/it/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 15 | [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | – |  | 4,6 | [Texte](geschichten/it/gemma-4-31b-it-uncensored-heretic-ara-mlx-affine.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -290,4 +292,32 @@ Einzelnoten der Läufe: 2,5 / 4,5 / 6,0
 - „custodirà più di tempo“ – Calque von «more than time»; idiomatisch «custodirà più del semplice tempo».
 - „afferrò il pendolo“ – Sinnfehler: Eine Taschenuhr hat kein Pendel; gemeint «afferrò l'orologio».
 - „appena al di là della manica“ – Falsche Wortwahl: «manica» (Ärmel) ergibt keinen Sinn; gemeint wohl «corona».
+
+## Xylolabs/flung-8b-MLX-8bit – Note 6,0
+
+[Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) · [Texte](geschichten/it/flung-8b-MLX-8bit.md)
+
+Unbrauchbar: kein zusammenhängender Text in der Zielsprache
+
+Einzelnoten der Läufe: 6,0 / 6,0 / 6,0
+
+**Harte Fehler (Auswahl)**
+
+- „N una città“ – Tippfehler/fehlender Buchstabe; korrekt «In una città».
+- „spottata“ – Nicht existierendes Wort (engl. «spotted»); gemeint «situata / sperduta».
+- „si viveva la taschina“ – Überzähliges «si», falsche Konstruktion; korrekt «viveva / si trovava».
+- „notosciuta“ – Nicht existierendes Wort; korrekt «conosciuta / nota».
+- „storiale“ – Nicht existierendes Wort; korrekt «storica».
+- „magità“ – Nicht existierendes Wort; korrekt «magia» (kommt zweimal vor).
+- „nei occhi“ – Falsche Artikelform vor Vokal; korrekt «negli occhi» (kommt zweimal vor).
+- „famuta“ – Nicht existierendes Wort; korrekt «famosa».
+
+**Weiche Fehler (Auswahl)**
+
+- „Orologio della Taschina d'Argento“ – Sinnfehler: «orologio da taschino» ist zu einem Ort/Wesen namens «taschina» umgedeutet; ergibt keinen Sinn.
+- „che non aveva mai ricordato“ – Sinn unverständlich (gemeint evtl. «che nessuno aveva mai svelato»).
+- „il mondo di vita“ – Schief; gemeint «il modo di vivere».
+- „Durante il orologio“ – Sinnfehler: «während der Uhr» ist bedeutungslos.
+- „il coraggio successivo“ – Sinnlose Kollokation.
+- „Da quel punto fine“ – Unidiomatisch; korrekt «Da quel momento in poi».
 

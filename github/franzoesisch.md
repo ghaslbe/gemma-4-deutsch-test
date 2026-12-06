@@ -1,6 +1,6 @@
 # Französisch
 
-Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0). Ein Lauf ohne sichtbaren Text zählt als 6,0; ein abgeschnittener Text wird nur nach der vorhandenen Sprache benotet. Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar.
+Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0). Ein Lauf ohne sichtbaren Text zählt als 6,0; ein abgeschnittener Text wird nur nach der vorhandenen Sprache benotet. Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar. Ob ein Text als unbrauchbar gilt (Note 6,0), entscheidet der Lektor der jeweiligen Sprache; bei FLUNG 8B haben die Lektoren für Deutsch und Italienisch so entschieden, die für Französisch und Spanisch bei ähnlich vielen Fehlern knapp nicht (Note 5,0). Der Schlüssel zählt Fehler je Text, nicht je Wort: Kurze Texte wie die von FLUNG kommen dabei eher zu gut weg.
 
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
@@ -16,7 +16,9 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 10 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,0 weiche Fehler | 31,3 | [Texte](geschichten/fr/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
 | 11 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 4,2 | Je Geschichte im Schnitt 7,7 harte und 7,0 weiche Fehler | 58,9 | [Texte](geschichten/fr/unsloth--gpt-oss-20b.md) |
 | 12 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 4,8 | 2 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 1,0 harte und 5,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 0,0 | [Texte](geschichten/fr/Phi-4-reasoning-plus-MLX-4bit.md) |
-| 13 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | – | [Texte](geschichten/fr/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 13 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,0 | Je Geschichte im Schnitt 23,0 harte und 4,7 weiche Fehler | 3,1 | [Texte](geschichten/fr/flung-8b-MLX-8bit.md) |
+| 14 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | – | [Texte](geschichten/fr/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 15 | [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | – |  | 4,6 | [Texte](geschichten/fr/gemma-4-31b-it-uncensored-heretic-ara-mlx-affine.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -286,4 +288,32 @@ Einzelnoten der Läufe: 2,5 / 6,0 / 6,0
 - „gravés à la main“ – Falsche Wortwahl: Striche auf einer Karte werden nicht «graviert». Korrektur: «tracés à la main».
 - „demeure, ses murs lézardés et ses vitres éteintes ne faisaient“ – Falsch bezogenes Partizip («Arrivé» meint Lucas, Subjekt sind aber die Mauern). Besser: «Lorsqu’il arriva devant l’imposante demeure, ses murs lézardés …».
 - „en révélant un passage secret“ – Störende Wiederholung von «révéler» in direkt benachbarten Sätzen («révélant une poignée … en révélant un passage», gleich darauf «révélait d’anciens objets»); besser: «dévoilant un passage secret».
+
+## Xylolabs/flung-8b-MLX-8bit – Note 5,0
+
+[Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) · [Texte](geschichten/fr/flung-8b-MLX-8bit.md)
+
+Je Geschichte im Schnitt 23,0 harte und 4,7 weiche Fehler
+
+Einzelnoten der Läufe: 5,0 / 5,0 / 5,0
+
+**Harte Fehler (Auswahl)**
+
+- „ville lointée“ – Nicht existierendes Wort; richtig: «ville lointaine».
+- „un ancieux atelier“ – Nicht existierendes Wort; richtig: «un ancien atelier».
+- „artisanen“ – Nicht existierendes Wort; richtig: «artisan».
+- „les oœurs“ – Nicht existierendes Wort; gemeint wohl «les cœurs» / «les curieux».
+- „Pierre travaait“ – Verstümmelte Verbform; richtig: «travaillait».
+- „aimuse d'histoire“ – Nicht existierendes Wort; gemeint «amoureuse/amatrice d’histoire».
+- „au atelier“ – Falsche Kontraktion vor Vokal; richtig: «à l’atelier».
+- „captinée“ – Nicht existierendes Wort; richtig: «captivée».
+
+**Weiche Fehler (Auswahl)**
+
+- „des matures chaque semaine“ – Unverständlich: «matures» ergibt als Substantiv hier keinen Sinn (gemeint wohl «des montres»).
+- „chacun lui offrait une montre unique“ – Sinnfehler: Nicht die Kunden schenken dem Uhrmacher Uhren; gemeint «il offrait à chacun une montre unique».
+- „dont les goussets“ – Sinnfehler: «gousset» ist die Westentasche, kein Bauteil der Uhr; das Wort wird durchgehend falsch verwendet («entre les goussets»).
+- „des portes à des histoires“ – Unidiomatische Präposition (zweimal): «des portes vers/sur des histoires».
+- „La fille a admiré cette promesse“ – Tempusbruch: unmotivierter Wechsel ins passé composé («a admiré», «s’est touchée», «a commencé») neben imparfait/passé simple.
+- „La fille s'est touchée“ – Sinnfehler durch falsches Reflexiv (= «berührte sich selbst»); gemeint «La jeune fille en fut touchée/émue».
 

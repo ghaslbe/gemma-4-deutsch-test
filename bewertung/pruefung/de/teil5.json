@@ -1,0 +1,106 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "In einer malerigen Walden", "problem": "Nicht existierende Wörter „malerigen“ und „Walden“; gemeint wohl „In einem malerischen Wald“."},
+      {"zitat": "den alten Bälder", "problem": "Nicht existierendes Wort „Bälder“; gemeint wohl „den alten Wäldern“."},
+      {"zitat": "der Silberne Taschenuhr", "problem": "Falsches Genus (im Text wechselnd „der/das/dieser Taschenuhr“, Pronomen „er“): „die silberne Taschenuhr“."},
+      {"zitat": "ein tiefendes Geheimnis", "problem": "Nicht existierendes Wort „tiefendes“; „ein tiefes Geheimnis“."},
+      {"zitat": "in jeheren Generationen", "problem": "Nicht existierendes Wort „jeheren“; gemeint wohl „in früheren Generationen“ bzw. „seit jeher“."},
+      {"zitat": "aus einem geschalten Statten", "problem": "Nicht existierende Wörter „geschalten“ und „Statten“ (Letzteres kehrt wieder); Sinn nicht erschließbar."},
+      {"zitat": "die die Natur verlanget hatte", "problem": "Zerbrochener Relativsatz mit falscher Verbform „verlanget“ und unklarem Bezug."},
+      {"zitat": "Der Werkwerk", "problem": "Nicht existierendes Wort; gemeint wohl „Das Uhrwerk“."},
+      {"zitat": "den Aufzeug lieferte", "problem": "Nicht existierendes Wort „Aufzeug“; Sinn unklar."},
+      {"zitat": "ein tiefendes Hoffnung", "problem": "Falsches Genus: „eine tiefe Hoffnung“."},
+      {"zitat": "die das Silberne Taschenuhr gebeten", "problem": "Unvollständiges Prädikat (Hilfsverb fehlt) und sinnloses Verb; gemeint wohl „gebaut hatten“."},
+      {"zitat": "waren einigen", "problem": "Falsche Form: „waren einige“."},
+      {"zitat": "die Wille der Natur", "problem": "Falsches Genus: „den Willen der Natur“."},
+      {"zitat": "in Herzen lieten", "problem": "Nicht existierende Verbform „lieten“ und fehlender Artikel; gemeint wohl „im Herzen trugen“."},
+      {"zitat": "zwischen den Heren", "problem": "Nicht existierendes Wort „Heren“; gemeint wohl „Herzen“."},
+      {"zitat": "und der Wahrheit sein", "problem": "Überzähliges „sein“ nach „dienen sollte … als Schlüssel“."},
+      {"zitat": "dass er es den Menschen helfen würde", "problem": "Überzähliges „es“ (und falsches Pronomen „er“): „dass sie den Menschen helfen würde“."},
+      {"zitat": "aussehenht", "problem": "Nicht existierende Verbform; „aussieht“."},
+      {"zitat": "In den Jahren naherten", "problem": "Nicht existierendes Wort „naherten“; gemeint wohl „In den Jahren danach“."},
+      {"zitat": "als Symbolisch", "problem": "Falsche Wortart: „als Symbol“."},
+      {"zitat": "von Wissenschaftern", "problem": "Falsche Wortform: „von Wissenschaftlern“."},
+      {"zitat": "die Entwahrheit des Menschen", "problem": "Nicht existierendes Wort „Entwahrheit“; gemeint wohl „die Wahrheit“."},
+      {"zitat": "entstanden hatten", "problem": "Falsches Verb/Hilfsverb: „entstehen“ ist intransitiv; gemeint „erschaffen hatten“."},
+      {"zitat": "verellten sie sich nicht mehr an", "problem": "Nicht existierendes Verb „verellten“ und zerbrochener Satz; gemeint wohl „erinnerten sie sich nicht mehr daran“."},
+      {"zitat": "Der Geheimnis", "problem": "Falsches Genus: „Das Geheimnis“."},
+      {"zitat": "wiederher zu finden", "problem": "Nicht existierendes Wort „wiederher“; „wiederzufinden“."}
+    ],
+    "weich": [
+      {"zitat": "störte sich ein einzigartiges Objekt", "problem": "Sinnlose Verbwahl; gemeint wohl „befand sich ein einzigartiges Objekt“."},
+      {"zitat": "verlockt wurde", "problem": "Sinnfehler: Ein Geheimnis wird nicht „verlockt“; gemeint wohl „gehütet/weitergegeben wurde“."},
+      {"zitat": "die Natur zu begrenzen", "problem": "Falsche Wortwahl; gemeint wohl „die Natur zu begreifen“."}
+    ],
+    "unbrauchbar": true,
+    "abgeschnitten": false,
+    "kommentar": "Kein brauchbares Deutsch: durchgehend erfundene Wörter, falsche Genera und zerbrochene Sätze, sodass der Text weitgehend Wortsalat ohne erkennbare Handlung ist."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "In einem malerigen Ortsgebiet", "problem": "Nicht existierendes Wort „malerigen“; „malerischen“."},
+      {"zitat": "den alten Walden", "problem": "Nicht existierende Form; „den alten Wäldern“."},
+      {"zitat": "existiert es", "problem": "Überzähliges „es“ nach vorangestellter Ortsangabe: „existiert ein …“."},
+      {"zitat": "ein einzigartiges Ort, der", "problem": "Falsches Genus: „ein einzigartiger Ort“."},
+      {"zitat": "der dem Namen der Silbernen Taschenuhr benannt wird", "problem": "Falsche Konstruktion: „der nach der silbernen Taschenuhr benannt ist“ bzw. „der den Namen … trägt“."},
+      {"zitat": "langelzige", "problem": "Nicht existierendes Wort; gemeint wohl „lange“."},
+      {"zitat": "die es kennen erkennen", "problem": "Zerbrochener Relativsatz: Prädikat passt nicht (gemeint „das nur diejenigen erkennen, die es kennen“)."},
+      {"zitat": "dass der Taschenuhr", "problem": "Falsches Genus (mehrfach, auch „den Taschenuhr“): „die Taschenuhr“."},
+      {"zitat": "tief Worte enthält", "problem": "Fehlende Adjektivendung: „tiefe Worte“."},
+      {"zitat": "früheriger", "problem": "Nicht existierendes Wort; „früherer“."},
+      {"zitat": "Monater", "problem": "Nicht existierendes Wort; gemeint vielleicht „Mönch“ oder „Monarch“."},
+      {"zitat": "zum Erinnerern", "problem": "Nicht existierendes Wort; gemeint „zur Erinnerung“."},
+      {"zitat": "Der Tür wurde", "problem": "Falsches Genus (zweimal): „Die Tür“ – zudem unklar, warum plötzlich von einer Tür die Rede ist."},
+      {"zitat": "aus einzigartigen Stüden", "problem": "Nicht existierendes Wort „Stüden“; gemeint wohl „Stücken“ oder „Steinen“."},
+      {"zitat": "eine tiefende silberne Farbe", "problem": "Nicht existierendes Wort „tiefende“; „tiefe“."},
+      {"zitat": "schwig", "problem": "Verstümmeltes Wort; „schwierig“."},
+      {"zitat": "sich lange auf den Weg gehen müssen", "problem": "Falsches Verb in fester Wendung: „sich auf den Weg machen“."},
+      {"zitat": "merken es, dass", "problem": "Überzähliges „es“: „merken, dass“."},
+      {"zitat": "gelunden haben", "problem": "Nicht existierende Verbform; gemeint „gelangt sind“."},
+      {"zitat": "in ihre Leben berührt haben", "problem": "Zerbrochene Konstruktion: „ihr Leben berührt haben“ bzw. „in ihr Leben getreten sind“."}
+    ],
+    "weich": [
+      {"zitat": "in diesem Ort hier leben", "problem": "Redundante Doppelung „in diesem Ort hier“."},
+      {"zitat": "es prägt", "problem": "Sinnwidrige Verbwahl und unklarer Bezug; gemeint wohl „sie hat/trägt“."},
+      {"zitat": "die aus der Vergangenheit verstanden sind", "problem": "Sinnlose Fügung; gemeint wohl „die aus der Vergangenheit stammen“."}
+    ],
+    "unbrauchbar": true,
+    "abgeschnitten": false,
+    "kommentar": "Kein brauchbares Deutsch und keine erkennbare Geschichte: erfundene Wörter und zerbrochene Sätze in fast jeder Zeile, die Taschenuhr wird zu „Ort“ und „Tür“."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "In einer tiefen Walden", "problem": "Nicht existierendes Wort „Walden“ mit falschem Genus; gemeint „In einem tiefen Wald“."},
+      {"zitat": "den alten Bälder", "problem": "Nicht existierendes Wort „Bälder“; gemeint wohl „den alten Wäldern“."},
+      {"zitat": "stand es sich", "problem": "Überzählige Wörter „es sich“; „stand ein …“ bzw. „befand sich ein …“."},
+      {"zitat": "ein einzigartiges Ort", "problem": "Falsches Genus: „ein einzigartiger Ort“."},
+      {"zitat": "beannt", "problem": "Verstümmeltes Wort; gemeint „bekannt“ bzw. „genannt“."},
+      {"zitat": "das Silbernen Taschenuhr", "problem": "Falsches Genus und falsche Endung (mehrfach, auch „Der Silbernen Taschenuhr“): „die silberne Taschenuhr“."},
+      {"zitat": "für einen tiefen Geheimnis", "problem": "Falsches Genus/Kasus: „für ein tiefes Geheimnis“."},
+      {"zitat": "verstente", "problem": "Nicht existierende Verbform (zweimal); „verstanden“."},
+      {"zitat": "einigen Fähigkeiten erhielten", "problem": "Falscher Kasus: „einige Fähigkeiten erhielten“."},
+      {"zitat": "die Tiefen des Inneres", "problem": "Falsche Genitivform: „des Inneren“."},
+      {"zitat": "undrichtbar", "problem": "Nicht existierendes Wort; gemeint wohl „undurchdringlich“."},
+      {"zitat": "Jiele Besucher", "problem": "Tippfehler: „Viele Besucher“."},
+      {"zitat": "Besucher dieses Ort", "problem": "Fehlende Genitivendung: „dieses Ortes“."},
+      {"zitat": "wurden störte", "problem": "Falsche Verbform: „wurden gestört“."},
+      {"zitat": "zurückgührten", "problem": "Nicht existierende Verbform; gemeint „zurückführten“ bzw. „herrührten“."},
+      {"zitat": "die man hier hören konnten", "problem": "Fehlende Kongruenz: „hören konnte“."},
+      {"zitat": "verständbar", "problem": "Nicht existierendes Wort; „verständlich“."},
+      {"zitat": "ein Ort, das nur", "problem": "Falsches Relativpronomen: „ein Ort, den nur …“."},
+      {"zitat": "die sie sich nie mehr finden könnten", "problem": "Überzähliges „sich“ und falscher Modus: „die sie nie mehr finden konnten“."}
+    ],
+    "weich": [
+      {"zitat": "fliegen", "problem": "Sinnfehler: Ein Wald „fliegt“ nicht zwischen Wäldern; gemeint wohl „liegt“."},
+      {"zitat": "die bereits in den vergangenen Jahren berührt waren", "problem": "Sinn unklar: „berührt waren“ ergibt hier keine Aussage."},
+      {"zitat": "entdeckte, die es ermöglicht", "problem": "Tempusbruch ins Präsens; „ermöglichte“."},
+      {"zitat": "abschließend", "problem": "Falsche Wortwahl: Geheimnisse sind nicht „abschließend“; gemeint wohl „verschlossen“."},
+      {"zitat": "zu laut, als sie nicht", "problem": "Zerbrochene Vergleichsfügung; gemeint wohl „zu leise, als dass sie verständlich gewesen wären“."},
+      {"zitat": "konnten oft mit Erinnerungen vertragen", "problem": "Sinnlose Fügung: „vertragen“ ohne Objekt; Aussage nicht erschließbar."}
+    ],
+    "unbrauchbar": true,
+    "abgeschnitten": false,
+    "kommentar": "Kein brauchbares Deutsch und keine erkennbare Geschichte: erfundene Wörter, falsche Formen und sinnleere Sätze durchgehend, die Taschenuhr wird als Ort behandelt."
+  }
+}

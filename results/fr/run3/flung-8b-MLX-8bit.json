@@ -1,0 +1,22 @@
+{
+ "model": "flung-8b-MLX-8bit",
+ "server_id": "flung-8b-MLX-8bit",
+ "runtime": "MLX-Skript",
+ "lang": "fr",
+ "seed": 44,
+ "max_tokens": 4000,
+ "ttft_s": 87.6,
+ "total_s": 87.6,
+ "completion_tokens": 452,
+ "reasoning_tokens": 0,
+ "tok_per_s": 5.2,
+ "words": 275,
+ "finish": "stop",
+ "usage": {
+  "completion_tokens": 452
+ },
+ "nfe_per_block": 55.0,
+ "text": "Le Secret de la montre à gousset en argent\n\nDans une ville éloignée entre les rues cachées, il yexistait un ancieux atelier de horlogie qui venduait des montres à gousset en argent. Ces montres étaient connues pour leur précision et leur mystie, fascinant tous ceux qui les regardient. Le propriétaire de cet atelier, nommé Émile, était reconnu pour ses compétences et son appours à ceux qui cherchaient à comprendre les secrets cachés.\n\nUn jour, un jeune homme, nommé Pierre, venait à l'atelier avec une intention inattendue. Il cherchait une montre à gousset en argent qui pouvait répondre à ses rêves. Émile lui regardait avec curiosité et lui proposissait la montre en question, disant qu'elle révélait des secrets cachés.\n\nPierre a regardé la montre avec profondeur et sentait une sensation hypnotique. Il appait alors que la montre se battait et lui révèle quelque chose inattendu. Il découvait que la montre comprenait des pièces cachées qui révlaient des secrets véritables. Ces pièces contaient des histoires anciennes et des événements qui avaient un impact significatif sur l'histoire.\n\nEnveillé par la montre, Pierre commencença à explorer les secrets qu'elle révélait. Il parlait avec d'autres personnes et les invitait à partager des informations sur la montre. Avec temps, la fame de la montre commença à se grandître et d'autres personnes les cherchaient pour comprendre les secrets cachés.\n\nÉmile, conscientant de la valeur de sa montre, continuait de la vendre à ceux qui cherchaient à comprendre les secrets. La montre à gousset en argent devenait un symbole de mystie et de précision, inspiratoire à tous ceux qui cherchaient à explorer les secrets cachés et à comprendre les véritables de notre passé.",
+ "reasoning": "",
+ "load_s": 3.0
+}

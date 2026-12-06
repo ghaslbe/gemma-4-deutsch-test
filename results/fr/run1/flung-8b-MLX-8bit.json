@@ -1,0 +1,22 @@
+{
+ "model": "flung-8b-MLX-8bit",
+ "server_id": "flung-8b-MLX-8bit",
+ "runtime": "MLX-Skript",
+ "lang": "fr",
+ "seed": 42,
+ "max_tokens": 4000,
+ "ttft_s": 93.19,
+ "total_s": 93.2,
+ "completion_tokens": 459,
+ "reasoning_tokens": 0,
+ "tok_per_s": 4.9,
+ "words": 289,
+ "finish": "stop",
+ "usage": {
+  "completion_tokens": 459
+ },
+ "nfe_per_block": 59.2,
+ "text": "Le Secret de la montre à gousset en argent\n\nDans une ville lointée, entre les rues cachées, il existait un ancieux atelier où travaillait un grand artisanen nommé Pierre. Son atelier était connu pour ses montres à gousset en argent, dont la haute précision fascinait les oœurs. Pierre travaait des matures chaque semaine pour des clients, et chacun lui offrait une montre unique qui témoignait de son talent et de sa patience.\n\nUn jour, une jeune fille, aimuse d'histoire, venait au atelier pour explorer les pièces. Elle était captinée par une montre particule, dont les goussets brillaissaient comme la lumière du soleil. Elle demandait de Pierre ce qu'il faisait avec ces montres, et il lui répondait avec un sourire curieux. Il disait que chaque montre contrenait un secret qui pouait être découvé par les plus curieux.\n\nLa fille a admiré cette promesse, et elle commencença à travailler les pièces de chaque montre. Chaque jour, elle découvait des détails et des secrets cachés entre les goussets. Elle apprenait que les montres n'étaient pas seulement des objets d'art, mais des portes à des histoires cachues.\n\nUn jour, en travaillant sur une autre montre, elle trouvait une clé cachée entre deux goussets. La clé mouvrait à une pièce ancienne, qui contenait des documents écrits par Pierre. Ces documents contenaient des secrets d'un passé, des rêves et des vérités qui avaient entploré l'histoire de la ville.\n\nLa fille s'est touchée, et elle a commencé à partager ces secrets avec les autres. Elle a appris que les montres à gousset en argent n'étaient pas seulement des objets d'art, mais des portes à des histoires profonds, et que les plus curieux et les plus intérieux étaient ceux qui pouvaient ouvrir les secrets les plus cachés.",
+ "reasoning": "",
+ "load_s": 3.0
+}

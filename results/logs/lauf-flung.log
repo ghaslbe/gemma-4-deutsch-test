@@ -1,3 +1,16 @@
 == flung-8b-MLX-8bit: geladen in 3.0s
    de run1 | 3.6 tok/s | 85.7s | 309 tok | 173 Wörter | finish=stop
    de run2 | 6.0 tok/s | 52.2s | 313 tok | 167 Wörter | finish=stop
+   de run3 | 5.5 tok/s | 79.3s | 438 tok | 255 Wörter | finish=stop
+   en run1 | 6.1 tok/s | 101.5s | 617 tok | 526 Wörter | finish=stop
+   en run2 | 5.3 tok/s | 107.5s | 566 tok | 491 Wörter | finish=stop
+   en run3 | 5.9 tok/s | 84.1s | 494 tok | 414 Wörter | finish=stop
+   it run1 | 5.2 tok/s | 92.3s | 482 tok | 278 Wörter | finish=stop
+   it run2 | 5.4 tok/s | 85.5s | 461 tok | 263 Wörter | finish=stop
+   it run3 | 5.6 tok/s | 64.0s | 356 tok | 202 Wörter | finish=stop
+   fr run1 | 4.9 tok/s | 93.2s | 459 tok | 289 Wörter | finish=stop
+   fr run2 | 5.3 tok/s | 99.4s | 522 tok | 308 Wörter | finish=stop
+   fr run3 | 5.2 tok/s | 87.6s | 452 tok | 275 Wörter | finish=stop
+   es run1 | 5.6 tok/s | 117.5s | 656 tok | 421 Wörter | finish=stop
+   es run2 | 5.7 tok/s | 88.4s | 507 tok | 322 Wörter | finish=stop
+   es run3 | 5.4 tok/s | 88.8s | 483 tok | 307 Wörter | finish=stop

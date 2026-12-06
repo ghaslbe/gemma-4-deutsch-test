@@ -348,6 +348,43 @@
       "weich": 14
     }
   },
+  "flung-8b-MLX-8bit": {
+    "note": 5.0,
+    "noten_laeufe": [
+      5.0,
+      5.0,
+      5.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 23,0 harte und 4,7 weiche Fehler",
+    "fehler": [
+      "„ville lointée“ – Nicht existierendes Wort; richtig: «ville lointaine».",
+      "„un ancieux atelier“ – Nicht existierendes Wort; richtig: «un ancien atelier».",
+      "„artisanen“ – Nicht existierendes Wort; richtig: «artisan».",
+      "„les oœurs“ – Nicht existierendes Wort; gemeint wohl «les cœurs» / «les curieux».",
+      "„Pierre travaait“ – Verstümmelte Verbform; richtig: «travaillait».",
+      "„aimuse d'histoire“ – Nicht existierendes Wort; gemeint «amoureuse/amatrice d’histoire».",
+      "„au atelier“ – Falsche Kontraktion vor Vokal; richtig: «à l’atelier».",
+      "„captinée“ – Nicht existierendes Wort; richtig: «captivée»."
+    ],
+    "weiche_fehler": [
+      "„des matures chaque semaine“ – Unverständlich: «matures» ergibt als Substantiv hier keinen Sinn (gemeint wohl «des montres»).",
+      "„chacun lui offrait une montre unique“ – Sinnfehler: Nicht die Kunden schenken dem Uhrmacher Uhren; gemeint «il offrait à chacun une montre unique».",
+      "„dont les goussets“ – Sinnfehler: «gousset» ist die Westentasche, kein Bauteil der Uhr; das Wort wird durchgehend falsch verwendet («entre les goussets»).",
+      "„des portes à des histoires“ – Unidiomatische Präposition (zweimal): «des portes vers/sur des histoires».",
+      "„La fille a admiré cette promesse“ – Tempusbruch: unmotivierter Wechsel ins passé composé («a admiré», «s’est touchée», «a commencé») neben imparfait/passé simple.",
+      "„La fille s'est touchée“ – Sinnfehler durch falsches Reflexiv (= «berührte sich selbst»); gemeint «La jeune fille en fut touchée/émue»."
+    ],
+    "kommentare": [
+      "Kaum brauchbares Französisch: nahezu jeder Satz enthält erfundene oder verstümmelte Wörter, dazu falsche Zeiten und Sinnfehler; als Geschichte gerade noch erkennbar.",
+      "Kaum brauchbares Französisch: durchsetzt mit erfundenen Wörtern, falschen Elisionen, Kongruenz- und Tempusfehlern; als Geschichte gerade noch erkennbar.",
+      "Kaum brauchbares Französisch: fast jeder Satz enthält erfundene oder verstümmelte Formen, dazu Pronomen- und Tempusfehler und ein englisches Wort; als Geschichte gerade noch erkennbar."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 69,
+      "weich": 14
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.7,
     "noten_laeufe": [

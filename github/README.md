@@ -1,8 +1,8 @@
 # Lokale Modelle im Sprachtest: „Das Geheimnis der silbernen Taschenuhr“
 
-> **Nachtrag läuft:** Drei weitere Modelle werden gerade gemessen und stehen schon ohne Noten und mit unvollständigen Läufen in den Tabellen: FLUNG 8B (Textmodell von Black Forest Labs, lokal auf einem M1 Max), das gemma-4 31B „heretic“ und das gemma-4 26B als GGUF (beide über LM Studio).
+> **Nachtrag läuft:** Zwei weitere gemma-4-Modelle werden gerade über LM Studio gemessen und stehen noch ohne Noten und mit unvollständigen Läufen in den Tabellen: das gemma-4 31B „heretic“ und das gemma-4 26B als GGUF.
 
-Zwölf lokale Modelle (acht gemma-4-Varianten, Phi-4 und drei gpt-oss-20b-Varianten) haben dieselbe Kurzgeschichte in fünf Sprachen geschrieben, je dreimal. Gemessen wurde die Geschwindigkeit, benotet wurde die Sprache.
+Dreizehn lokale Modelle (acht gemma-4-Varianten, Phi-4, drei gpt-oss-20b-Varianten und FLUNG 8B) haben dieselbe Kurzgeschichte in fünf Sprachen geschrieben, je dreimal. Gemessen wurde die Geschwindigkeit, benotet wurde die Sprache.
 
 ## Ergebnis
 
@@ -13,6 +13,7 @@ Zwölf lokale Modelle (acht gemma-4-Varianten, Phi-4 und drei gpt-oss-20b-Varian
 - **8 Bit lohnt sich beim 26B-A4B kaum:** Die doppelt so große 8-Bit-Variante hat den besten 26B-Schnitt (1,60), aber nur um ein Zehntel, ist in Deutsch sogar schwächer (2,5) und rund 30 % langsamer.
 - **Nachdenkende Modelle bringen hier nichts:** Das 26B-Modell mit Denkphase (q4_0-mlx-aligned) und Phi-4 schreiben nicht besser, brauchen aber 21 bzw. 69 Sekunden je Geschichte. Phi-4 lieferte in 9 von 15 Läufen keinen vollständigen Text, weil das Nachdenken das Limit von 4000 Token aufbrauchte (dreimal gar kein Text, sechsmal abgeschnitten).
 - **gpt-oss-20b ist sprachlich klar schwächer als gemma-4:** Die drei Varianten kommen auf Schnittnoten von 2,94 bis 3,74 und liegen damit hinter allen anderen gewerteten Modellen (gemma-4: 1,38 bis 2,14; Phi-4: 2,56). Nur ihr Englisch ist brauchbar (1,7 bis 2,2). In Deutsch stehen 3,0 bis 4,8, mit im Schnitt 7 harten Fehlern je Geschichte: erfundene Wörter („filigrischen“, „Großmutterin“), falsches Genus („das Taschenuhr“). Französisch ist ähnlich schwach (6 harte Fehler je Geschichte). Schneller als die 4-Bit-Varianten des gemma-4 26B-A4B (6 bis 7 Sekunden je Geschichte) sind sie auch nicht: Sie brauchen 10 bis 15 Sekunden, weil jede Antwort mit einer Denkphase beginnt.
+- **FLUNG 8B kann nur Englisch:** Das erste Textmodell von Black Forest Labs ([Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit)) schreibt ordentliches Englisch (Note 1,7, kein harter Fehler), in allen anderen Sprachen aber Wortsalat: Deutsch und Italienisch 6,0 (unbrauchbar), Französisch und Spanisch 5,0, mit 20 bis 45 harten Fehlern je Text. Beispiele aus den deutschen Texten: „malerigen Walden“, „langelzige Geschichte“, „der Taschenuhr“. Außerhalb des Englischen sind die Texte zudem nur halb so lang wie verlangt (170 bis 420 statt 500 bis 600 Wörter). Laut Modellkarte ist FLUNG ein Forschungsmodell, überwiegend auf Englisch trainiert.
 
 Die Noten sind eine Tendenz, kein Messwert: drei Texte je Modell und Sprache, geprüft von einem KI-Lektor, nicht von einem Menschen gegengelesen.
 
@@ -34,15 +35,15 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | LM Studio | 11,28 GB | 3,0 | 1,7 | 4,3 | 3,5 | 2,2 | **2,94** | 57,2 | 112,0 | 10,9 s |
 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | LM Studio | 10,82 GB | 4,0 | 2,2 | 2,8 | 4,2 | 2,8 | **3,20** | 60,9 | 147,7 | 10,0 s |
 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | LM Studio | 14,82 GB | 4,8 | 2,2 | 4,0 | 4,0 | 3,7 | **3,74** | 37,4 | 103,5 | 15,2 s |
+| [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | MLX-Skript (M1 Max) | 9,61 GB | 6,0 | 1,7 | 6,0 | 5,0 | 5,0 | **4,74** | 3,2 | 5,4 | 88,4 s |
 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | LM Studio | 16,76 GB | – | – | – | – | – | **–** | 36,6 | 116,8 | 14,8 s |
-| [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | MLX-Skript (M1 Max) | 9,61 GB | – | – | – | – | – | **–** | 3,2 | 5,5 | 79,3 s |
+| [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | LM Studio | 27,39 GB | – | – | – | – | – | **–** | 5,0 | 15,3 | 102,2 s |
 
 ## Nicht gewertet
 
 - [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) (14,51 GB): Basismodell ohne Instruktions-Training („-it“ fehlt im Namen). Es lieferte in zwei deutschen Probeläufen nur Wortsalat und wurde nicht weiter getestet.
 - [lmstudio-community/gpt-oss-120b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-120b-GGUF) (59,03 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Über LM Studio scheiterte das Laden auch nach mehreren Versuchen („Engine protocol startup was aborted“). Nicht getestet.
 - [lmstudio-community/phi-4-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/phi-4-GGUF) (8,43 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Über LM Studio brach jede Antwort nach wenigen Sekunden ab (die Engine wurde mitten in der Antwort beendet). Nicht getestet.
-- [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) (27,39 GB): Die Messung über LM Studio läuft gerade.
 
 ## Berichte
 
@@ -56,10 +57,10 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 
 ## Testaufbau
 
-- Rechner: Apple M5 Max mit 128 GB. Server-Software: oMLX für die MLX-Modelle (gemma-4, Phi-4), LM Studio für die GGUF-Modelle (gpt-oss); beide mit OpenAI-kompatibler Schnittstelle
+- Rechner: Apple M5 Max mit 128 GB. Server-Software: oMLX für die MLX-Modelle (gemma-4, Phi-4), LM Studio für die GGUF-Modelle (gpt-oss) und später nachgeladene gemma-4-Modelle; beide mit OpenAI-kompatibler Schnittstelle. Ausnahme FLUNG 8B: Weder oMLX noch LM Studio führen es aus, es lief deshalb mit dem Skript der MLX-Umsetzung auf einem Apple M1 Max mit 32 GB (`bench_flung.py`)
 - Aufgabe: eine Kurzgeschichte von 500 bis 600 Wörtern mit dem Titel „Das Geheimnis der silbernen Taschenuhr“; Auftrag und Titel jeweils in der Zielsprache (Wortlaut in `bench.py`)
 - Fünf Sprachen, je drei Läufe pro Modell mit den Seeds 42, 43 und 44
-- Temperatur 0,7; kein System-Prompt; Streaming; höchstens 4000 Token je Antwort
+- Temperatur 0,7; kein System-Prompt; Streaming; höchstens 4000 Token je Antwort. FLUNG 8B arbeitet anders (es verfeinert 128 Token gleichzeitig) und lief mit seinen Voreinstellungen: 64 Schritte je Block, Temperatur 0,3, top-p 0,9, ohne Streaming
 - Vor der Messung wird das Modell geladen, die Ladezeit zählt nicht zur Zeit je Geschichte
 - Bremsschutz (nur oMLX): Vor und nach jedem Modell wird ein Referenzmodell gemessen (ungebremst rund 140 Token/s). Liegt es unter 120 Token/s, wird gewartet und wiederholt. Über LM Studio gab es keine Referenzmessung; dort wurden nur Läufe wiederholt, die deutlich langsamer waren als die übrigen desselben Modells
 - Skripte: `bench.py` (Messung), `noten.py` (Noten aus den Fehlerlisten), `make_reports.py` (Berichte); Rohdaten unter `results/<sprache>/run<n>/`, Fehlerlisten unter `bewertung/pruefung/`
