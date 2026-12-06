@@ -102,3 +102,20 @@
    geladen in 2.3s (Referenz vorher: None tok/s)
    de run1 | 147.7 tok/s | 8.0s | 1167 tok (denk 151) | 651 Wörter | finish=stop
    Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   de run2 | 147.8 tok/s | 10.2s | 1156 tok (denk 239) | 589 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   de run3 | 147.3 tok/s | 11.8s | 1391 tok (denk 309) | 706 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   fr run1 | 146.3 tok/s | 13.9s | 1681 tok (denk 431) | 847 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   es run3 | 147.0 tok/s | 16.7s | 1534 tok (denk 394) | 846 Wörter | finish=stop
+== unsloth/gpt-oss-20b: 0 Läufe offen (Versuch 3)
+== openai-gpt-oss-20b-light-uncensored-neo-imatrix: 15 Läufe offen (Versuch 1)
+   geladen in 0.5s (Referenz vorher: None tok/s)
+   de run1 | 122.8 tok/s | 9.4s | 1146 tok (denk 531) | 376 Wörter | finish=stop
+   de run2 | 98.2 tok/s | 11.2s | 1089 tok (denk 280) | 517 Wörter | finish=stop
+   de run3 | 100.1 tok/s | 18.4s | 1831 tok (denk 814) | 652 Wörter | finish=stop
+   en run1 | 99.9 tok/s | 15.9s | 1571 tok (denk 836) | 607 Wörter | finish=stop
+   Fehler ([Errno 54] Connection reset by peer), neuer Versuch in 20 s …
+   en run2 | 97.5 tok/s | 15.5s | 1490 tok (denk 715) | 645 Wörter | finish=stop
