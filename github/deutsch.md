@@ -4,35 +4,15 @@ Bewertet wird jede Geschichte auf Grammatik, Wortwahl, Rechtschreibung und Stil.
 
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
-| 1 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 1,7 | Sauberstes Deutsch im Feld, aber sehr langsam | 6,6 | [Texte](geschichten/de/gemma-4-31B-it-MLX-8bit.md) |
-| 2 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 2,0 | Gutes Deutsch, nur kleine Schnitzer | 48,9 | [Texte](geschichten/de/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
-| 3 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 2,0 | Gutes Deutsch, nur kleine Schnitzer | 48,2 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-4bit.md) |
-| 4 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 2,3 | Gutes Deutsch, denkt aber erst lange auf Englisch nach | 12,8 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
-| 5 | [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | 2,7 | Ordentlich, einige Wortfehler; denkt vorab und ist langsam | 3,7 | [Texte](geschichten/de/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine.md) |
-| 6 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 3,0 | Flüssig, aber mit Sinnfehler und fremdem Schriftzeichen | 49,5 | [Texte](geschichten/de/gemma-4-26b-a4b-it-4bit.md) |
-| 7 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 3,0 | Schöner Stil, aber mehrere Grammatikfehler | 39,2 | [Texte](geschichten/de/gemma-4-26B-A4B-it-MLX-8bit.md) |
-| 8 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 3,3 | Lesbar, aber Tippfehler und falsche Verbformen | 49,5 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
-| 9 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 3,3 | Gute Ideen, aber gehäuft Kasus- und Satzbaufehler | 39,9 | [Texte](geschichten/de/gemma-4-26b-a4b-it-mxfp4.md) |
-| 10 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat | 25,8 | [Texte](geschichten/de/gemma-4-26b-a4b-mxfp4.md) |
+| 1 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 2,0 | Gutes Deutsch, nur kleine Schnitzer | 79,0 | [Texte](geschichten/de/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
+| 2 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 2,0 | Gutes Deutsch, nur kleine Schnitzer | 80,1 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-4bit.md) |
+| 3 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 3,0 | Flüssig, aber mit Sinnfehler und fremdem Schriftzeichen | 84,0 | [Texte](geschichten/de/gemma-4-26b-a4b-it-4bit.md) |
+| 4 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 3,0 | Schöner Stil, aber mehrere Grammatikfehler | 59,4 | [Texte](geschichten/de/gemma-4-26B-A4B-it-MLX-8bit.md) |
+| 5 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 3,3 | Lesbar, aber Tippfehler und falsche Verbformen | 86,6 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
+| 6 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 3,3 | Gute Ideen, aber gehäuft Kasus- und Satzbaufehler | 84,6 | [Texte](geschichten/de/gemma-4-26b-a4b-it-mxfp4.md) |
+| 7 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat | 25,8 | [Texte](geschichten/de/gemma-4-26b-a4b-mxfp4.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
-
-## lmstudio-community/gemma-4-31B-it-MLX-8bit – Note 1,7
-
-[lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) · [Texte](geschichten/de/gemma-4-31B-it-MLX-8bit.md)
-
-Sauberstes Deutsch im Feld, aber sehr langsam
-
-**Stärken**
-
-- Natürlicher Satzbau, stimmige Wortwahl, keine Tippfehler
-- Runde, abgeschlossene Handlung
-
-**Gefundene Fehler**
-
-- „Drehe den Kronrad“ – falsches Genus (das Kronrad; üblich wäre „die Krone“)
-- „es gäbe keinen mechanischen Defekt“ – in indirekter Rede korrekt „es gebe“
-- „das ferne Klingen von Pferdehufen“ – schiefe Wortwahl (Klappern)
 
 ## lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit – Note 2,0
 
@@ -71,44 +51,6 @@ Gutes Deutsch, nur kleine Schnitzer
 - „Das Prasseln des Regens … blieb mitten im Fall stehen“ – schiefes Bild
 
 *Bei gleichem Seed wortgleich mit lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit – offenbar dieselben Gewichte.*
-
-## mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned – Note 2,3
-
-[mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) · [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md)
-
-Gutes Deutsch, denkt aber erst lange auf Englisch nach
-
-**Stärken**
-
-- Flüssiger, stimmungsvoller Text
-- Korrekter Genitiv („anstatt des gewohnten mechanischen Tickens“)
-
-**Gefundene Fehler**
-
-- „eine Schönheit, die ihn den Atem raubte“ – falscher Kasus (ihm)
-- „etwas, das Elias nicht wusste“ – falsches Verb (kannte)
-- „Neugierig, fast unwissend“ – unpassende Wortwahl
-- Der Zettel wird gefunden, sein Inhalt aber nie verraten
-
-*Schreibt vor der Geschichte über 2000 Denk-Token. Mit dem Limit von 1500 Token kam im ersten Versuch gar kein sichtbarer Text; gewertet ist der Versuch mit 4000 Token.*
-
-## zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine – Note 2,7
-
-[zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) · [Texte](geschichten/de/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine.md)
-
-Ordentlich, einige Wortfehler; denkt vorab und ist langsam
-
-**Stärken**
-
-- Klarer Aufbau, guter Brieftext
-
-**Gefundene Fehler**
-
-- „Die Uhr war stillgelegt“ – falsches Wort (stehen geblieben)
-- „Die Zeiger verharren starr“ – Tempusbruch (verharrten)
-- „Museum der Stillstille“ – erfundenes Wort
-
-*Im ersten Versuch nach 1500 Token mitten im Satz abgeschnitten, weil rund die Hälfte für Denk-Token draufging.*
 
 ## mlx-community/gemma-4-26b-a4b-it-4bit – Note 3,0
 

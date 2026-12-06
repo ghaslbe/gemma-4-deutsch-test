@@ -1,0 +1,17 @@
+**Le Secret de la montre à gousset en argent**
+
+L’héritage du grand-père était une collection d’objets hétéroclites : des livres reliés en cuir, des cartes marines jaunies et une boîte en acajou qui semblait contenir tout le mystère de sa vie. Julien, fasciné par l’homme qu’il n’avait connu que par des récits de voyage, dévoua ses premières heures de libération à l’exploration de ce coffret. C’est là, nichée dans un écrin de velours bleu délavé, qu’il la trouva : une montre à gousset en argent, lourde et froide, dont le boîtier était gravé de motifs végétaux d'une précision presque surnaturelle.
+
+L’objet ne semblait pas suivre les lois de la mécanique ordinaire. Lorsqu’il pressa le bouton de remontage, le tic-tac ne résonna pas avec la régularité monotone des horloges classiques. Il y avait une hésitation, un rythme organique, comme si le mécanisme possédait un cœur battant. Julien s'assit près de la fenêtre, la lumière déclinante de l'automne faisant briller l'argent poli.
+
+En observant de plus près le cadran, il remarqua une inscription minuscule, gravée sur le pourtour intérieur du couvercle : « Pour ceux qui savent attendre le moment juste. » Intrigué, il tourna les aiguilles vers l'arrière, un geste qui lui parut soudainement audacieux, presque sacrilège. À peine eut-il dépassé la douzième heure que le mécanisme émit un cliquetis cristallin et que la montre se mit à vibrer contre sa paume.
+
+Soudain, le décor changea. Ce n'était pas une hallucination, mais une superposition de réalités. Le salon de la demeure familiale sembla se dissoudre, les murs s'étirant comme de la cire fondue. Le silence fut remplacé par le fracas des vagues et le cri des mouettes. Julien se retrouva debout sur un pont de bois mouvant, sous un ciel d'un bleu électrique. Il comprit alors que la montre n'était pas un simple instrument de mesure du temps, mais une clé, un ancrage permettant de naviguer entre les époques.
+
+L'image se stabilisa sur une scène de port du XIXe siècle. Il vit un homme, de dos, portant un manteau de capitaine, qui consultait la même montre. L'homme se retourna : c'était son grand-père, jeune, l'air déterminé et grave. Le vieil homme sembla regarder directement Julien, comme s'il percevait sa présence à travers le voile des décennies. Il leva la main, montrant une direction précise sur une carte qui flottait dans l'air.
+
+Un souffle de vent violent balaya la scène. Julien ferma les yeux, paniqué par l'instabilité de la vision. Lorsqu'il les rouvrit, il était de retour dans son fauteuil, dans le silence feutré de la bibliothèque. La montre était là, immobile, son cadran de nacre brillant sous la lueur de la lampe.
+
+Le cœur battant, Julien comprit que son grand-père ne lui avait pas laissé une simple curiosité de collectionneur, mais une mission. La montre ne mesurait pas le temps qui passe, elle désignait les moments où le temps s'ouvre. En examinant la carte que son grand-père semblait avoir pointée, il remarqua une petite tache d'encre sur le bord de la boîte en acajou, une coordonnée géographique qui n'apparaissait que sous un certain angle de lumière.
+
+Le secret de la montre à gousset en argent n'était pas de connaître l'heure, mais de savoir où le temps, enfin, nous attend. Julien referma le boîtier avec précaution, un sourire énigmatique aux lèvres. L'aventure, la véritable, ne faisait que commencer.

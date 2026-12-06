@@ -1,0 +1,17 @@
+**El secreto del reloj de bolsillo de plata**
+
+Julián siempre había creído que las leyes de la física eran inamovibles, hasta que heredó el objeto que descansaba en la lona de tercielo de la caja de su abuelo. Era un reloj de bolsillo de plata, pulido hasta alcanzar un brillo lunar, con una tapa grabada con un loto que parecía cobrar vida cuando la luz incidía sobre sus pétalos. No había lógicamente ninguna razón para que un objeto tan pequeño contuviera un misterio que hiciera vibrar las manos de Julián cada vez que lo sostenía.
+
+El abuelo de Julián había sido un hombre de silencios lúgubres y sonrisas enigmáticas, un cronometrador que siempre parecía estar esperando algo que nadie más podía ver. Al morir, solo dejó aquel reloj y una nota ladeada que decía: «No lo consultes para saber la hora, sino para saber cuánto te queda».
+
+La primera vez que Julián decidió abrir la tapa trasera, no buscaba magia, sino entender la mecánica del mecanismo. Sin embargo, al presionar el pequeño botón lateral, el segundero no avanzó hacia adelante, sino que retrocedió con un sonido metálico, rítmico, como un corazón cansado. En ese instante, el mundo a su alrededor pareció suspirar. El tic-tac se volvió más profundo, resonando no en sus oídos, sino en su propio pecho.
+
+Confundido, Julián observó la esfera. Las agujas giraban frenéticamente hacia atrás. De repente, la luz de su estudio comenzó a distorsionarse, adquiriendo un tono sepia, y el sonido del tráfico lloviznaba afuera se desvaneció, reemplazado por un silencio absoluto y sepulcral. Al levantar la vista, la habitación ya no era la misma. Los libros en las estanterías tenían lomos gastados por décadas que aún no habían transcurrido, y el aire olía a ozono y a papel antiguo.
+
+Comprendió entonces el secreto: el reloj no medía el paso del tiempo, sino que permitía al portador desplazarse a través de las grietas de la cronología. El reloj de plata era un ancla.
+
+Durante semanas, Julián lidiaba con la tentación. El objeto era un imán para la curiosidad. Empezó a experimentar, aprendiendo que si giraba la corona hacia la derecha, el mundo se aceleraba en un torbellino de luces, y si la giraba hacia la izquierda, el tiempo se congelaba como un lago bajo la escarcha. Podía caminar por una ciudad congelada, observando a las personas como estatuas de sal, o viajar años hacia atrás para observar la juventud de su padre o la mirada perdida de su abuelo.
+
+Pero el secreto tenía un precio que la nota no había advertido. Cada vez que usaba el reloj, una parte de su propia vitalidad parecía filtrarse hacia el mecanismo. Notaba que su piel se volvía más pálida y que sus movimientos, aunque rápidos en el mundo real, se sentían pesados y lánguidos. El reloj no solo le regalaba tiempo; le robaba el suyo para alimentar su capacidad de manipular la realidad.
+
+Una tarde, mientras observaba un atardecer eterno en un mundo detenido, Julián miró su reflejo en la tapa de plata. Se dio cuenta de que sus ojos ya no tenían el brillo de la juventud, sino la fatiga de los siglos. El reloj, con su brillo lúteo, le había dado todo el tiempo del mundo, pero le había quitado la capacidad de vivirlo. Comprendió, finalmente, que el secreto no era el viaje, sino la trampa: la eternidad es una prisión si no se tiene un final que le dé sentido al camino. Con un gesto tembloroso, cerró la tapa y decidió que, por primera vez en mucho tiempo, dejaría que el tiempo simplemente pasara.

@@ -1,0 +1,17 @@
+El secreto del reloj de bolsillo de plata
+
+Julián heredó el reloj de bolsillo de plata de su abuelo Elías, un hombre que había pasado su vida rodeado de mapas antiguos y brújulas oxidadas. La pieza era exquisita: una caja de plata grabada con motivos de enredaderas que parecían moverse bajo la luz de las velas, y un cristal ligeramente amarillento por el paso de las décadas. Sin embargo, había algo extraño en el mecanismo. El reloj no marcaba las horas, sino que las manecillas se movían de forma errática, a veces acelerando el ritmo, otras veces deteniéndose por completo, como si el tiempo mismo fuera una criatura caprichosa.
+
+Durante semanas, Julián intentó reparar el artefacto. Llevó la pieza a relojeros de la ciudad, pero todos volvían con la misma conclusión: «El mecanismo es perfecto, pero la lógica es imposible». No había piezas faltas, no había desgaste; simplemente, el reloj parecía tener su propia voluntad.
+
+Una noche de tormenta, mientras Julián limpiaba la plata con un paño de seda, notó algo que antes había pasado por alto. Al presionar un pequeño relieve en forma de hoja en el lateral de la caja, el segundero no avanzó, sino que el entorno pareció vibrar. El sonido de la lluvia contra el cristal de la ventana se desvaneció, reemplazado por un silencio absoluto y denso. Al levantar la vista, Julián se quedó sin aliento.
+
+La habitación seguía siendo la misma, pero los colores eran diferentes. La luz de la lámpara era de un azul profundo y el polvo que flotaba en el aire parecía suspendido en una resina invisible. Al mirar por la ventana, no vio la calle de su ciudad, sino un paisaje de colinas doradas bajo un cielo de dos lunas. El reloj no medía el tiempo cronológico; era una llave hacia el «entretiempo», un espacio donde los segundos se estiraban como el chicle.
+
+Asustado, Julián intentó girar la corona para regresar, pero el mecanismo se resistió. Comprendió entonces el secreto que su abuelo había guardado con celo: el reloj no era un instrumento de medición, sino un ancla. Elías no era un coleccionista de antigüedades, era un guardián. El viejo había pasado su vida en ese espacio liminal, el breve instante de quietud que ocurre entre un segundo y el siguiente.
+
+Con el corazón acelerado, Julián comprendió que si el reloj se detenía por completo, él quedaría atrapado en esa pausa eterna, en ese segundo infinito donde el tiempo no existe. Con manos temblorosas, buscó el patrón de las enredaderas grabadas. Recordó las notas de su abuelo sobre la simetría y el flujo. Al alinear la pequeña hoja con el grabado de la raíz, un clic metálico resonó en la habitación.
+
+De repente, el estruendo de la lluvia regresó con la fuerza de un trueno. La luz de la lámpara volvió a ser amarilla y el polvo volvió a caer de forma natural. Julián exhaló un suspiro de alivio, pero al mirar el reloj, su expresión cambió. Las manecillas volvían a moverse con su ritmo errático, pero ahora, el grabado de la plata parecía más brillante, como si la pieza estuviera alimentándose de su asombro.
+
+El secreto del reloj no era viajar al pasado o al futuro, sino entender que el tiempo es una ilusión. Julián guardó la pieza en su bolsillo, sabiendo que, a partir de ese momento, cada segundo sería un tesoro y cada segundo, una aventura.

@@ -1,0 +1,36 @@
+{
+  "model": "gemma-4-26b-a4b-it-4bit",
+  "lang": "en",
+  "seed": 44,
+  "max_tokens": 4000,
+  "ttft_s": 0.05,
+  "total_s": 4.7,
+  "completion_tokens": 636,
+  "reasoning_tokens": 0,
+  "tok_per_s": 136.1,
+  "words": 498,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 636,
+    "total_tokens": 690,
+    "input_tokens": 54,
+    "output_tokens": 636,
+    "prompt_tokens_details": {
+      "cached_tokens": 47
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "time_to_first_token": 0.04,
+    "time_to_first_visible_token": 0.04,
+    "total_time": 4.71,
+    "prompt_eval_duration": 0.04,
+    "generation_duration": 4.67,
+    "prompt_tokens_per_second": 199.01,
+    "generation_tokens_per_second": 136.09
+  },
+  "text": "The silver pocket watch sat on the velvet cushion, catching the dim light of the attic own. It was an heirloom, passed down through four generations of the Thorne family, but it was unlike any other timepiece. It didn't tick; it hummed. It didn't track hours; it seemed to track something much deeper.\n\nElias, the youngest descendant, held the cool metal in his palm. His grandfather had left him a cryptic note: *“The truth is not in the hands, but in the silence between them.”*\n\nFor weeks, Elias had studied the watch. The silver casing was engraved with intricate constellations that seemed to shift when viewed in peripheral vision. The hands were thin as needles, pointing to numbers that weren't quite Roman and weren't quite Arabic. It was a beautiful, frustrating enigma.\n\nOne rainy Tuesday, Elias sat by the window, the scent of old paper and cedar surrounding him. He noticed something he had missed before. When the clock struck noon, the second hand didn't sweep; it shuddered. He realized that the watch wasn't broken—it was waiting.\n\nHe began to experiment. He turned the winding stem clockwise, then counter-clockwise, searching for a hidden mechanism. He tried holding it under moonlight and under the midday sun. Nothing. Then, he remembered his grandfather’s final words: *“Listen to the silence.”*\n\nElias took the watch to the quietest corner of the library. He sat perfectly still, holding his breath. He stopped looking at the hands and instead focused on the faint, rhythmic pulse vibrating through the silver. As the room grew silent, the hum grew louder, becoming a melodic resonance. \n\nSuddenly, the watch face clicked. A tiny, hidden compartment slid open at the base of the dial. Inside was not a gear or a spring, but a microscopic, translucent sliver of glass—a lens.\n\nElias held the lens up to his eye and looked at the watch face again. The constellations on the casing shifted. Through the lens, the numbers transformed. They weren't numbers at all; they were coordinates. The silver hands weren't pointing to time, but to a specific direction in space.\n\nAs he adjusted the focus, the walls of the library seemed to melt away. For a fleeting second, Elias didn't see his dusty room; he saw a vast, swirling nebula of violet and gold. He saw the birth of stars and the slow dance of galaxies. The watch was not a tool for measuring time, but a window into the fabric of the universe itself.\n\nThe vision vanished as quickly as it had come, leaving Elias breathless in the dim light. The watch returned to its silent, silver state. He realized then that his family weren't just keepers of an heirloom; they were guardians of a cosmic map.\n\nThe secret of the silver pocket watch was not about knowing what time it was, but understanding where—and when—we truly are. Elias closed the lid with a steady hand, a faint smile playing on his lips. The journey had only just begun.",
+  "reasoning": "",
+  "load_s": 0.1
+}

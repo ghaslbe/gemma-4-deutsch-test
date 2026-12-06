@@ -1,12 +1,14 @@
 {
   "model": "gemma-4-26b-a4b-it-4bit",
-  "load_s": 26.4,
-  "ttft_s": 0.07,
-  "total_s": 11.1,
+  "lang": "de",
+  "seed": 42,
+  "max_tokens": 4000,
+  "ttft_s": 0.06,
+  "total_s": 7.1,
   "completion_tokens": 955,
-  "tok_per_s": 86.3,
+  "reasoning_tokens": 0,
+  "tok_per_s": 134.9,
   "words": 600,
-  "reasoning_chars": 0,
   "finish": "stop",
   "usage": {
     "prompt_tokens": 63,
@@ -20,13 +22,15 @@
     "completion_tokens_details": {
       "reasoning_tokens": 0
     },
-    "time_to_first_token": 0.05,
-    "time_to_first_visible_token": 0.05,
-    "total_time": 11.12,
-    "prompt_eval_duration": 0.05,
-    "generation_duration": 11.07,
-    "prompt_tokens_per_second": 139.39,
-    "generation_tokens_per_second": 86.31
+    "time_to_first_token": 0.04,
+    "time_to_first_visible_token": 0.04,
+    "total_time": 7.12,
+    "prompt_eval_duration": 0.04,
+    "generation_duration": 7.08,
+    "prompt_tokens_per_second": 174.61,
+    "generation_tokens_per_second": 134.85
   },
-  "text": "**Das Geheimnis der silbernen Taschenuhr**\n\nDer Antiquitätenladen von Herrn Kaltmann roch stets nach einer Mischung aus altem Papier, Bienenwachs und der vergehenden Zeit. Für Elias war dieser Ort ein Zufluchtsort vor der hektischen, digitalen Welt da draußen. Er liebte die mechanischen Wunderwerke, die in den Glasvitrinen ruhten. Doch eines Dienstags änderte sich alles.\n\nIn einer verstaubten Ecke, fast unter einem Stapel alter Landkarten begraben, fand Elias sie: eine silberne Taschenuhr. Ihr Gehäuse war kunstvoll mit filigranen Weinreben graviert, und obwohl sie seit Jahrzehnten unberührt schien, glänzte das Silber unter dem fahlen Licht der Deckenlampe wie neu. Als Elias sie in die Hand nahm, fühlte sich das Metall seltsam warm an, fast wie menschliche Haut.\n\n„Ein besonderes Stück“, krächzte die Stimme von Herrn Kaltmann. Der alte Mann war aus dem Schatten eines Regals getreten. Seine Augen blitzten hinter den dicken Gläsern seiner Brille. „Sie wurde seit fünfzig Jahren nicht mehr aufgezogen. Man sagt, sie gehöre jemandem, der die Zeit nicht nur misst, sondern beherrscht.“\n\nElias lachte nervös. „Das ist doch nur ein Märchen, Herr Kaltмann.“ Doch als er den Zeiger der Uhr vorsichtig berührte, geschah etwas Merkwürdiges. Ein leises, metallisches Klicken ertönte, und die Uhr begann zu ticken. Es war kein gewöhnliches Ticken; es klang wie ein Herzschlag, tief und rhythmisch.\n\nIn den folgenden Tagen konnte Elias nicht an die Uhr denken. Er kaufte sie und nahm sie mit in seine kleine Wohnung. Doch das Geheimnis der Uhr offenbarte sich erst in einer regnerischen Nacht. Als er die Uhr aufzog, geschah das Unfassbare: Die Welt um ihn herum verlangsamte sich.\n\nDie Regentropfen vor seinem Fenster schwebten wie gläserne Perlen in der Luft. Das ferne Grollen des Donners erstarrte zu einem dumpfen Grollen, das in der Zeit eingefroren schien. Elias stand auf, seine Bewegungen wirkten schwerfällig, als würde er durch Wasser waten. Er betrachtete die Uhr. Die Zeiger bewegten sich nicht linear, sondern zitterten zwischen den Sekunden.\n\nEr erkannte: Die Uhr war kein Zeitmesser. Sie war ein Anker. Wenn er die Krone drehte, konnte er die Zeit dehnen. Er konnte Momente der Stille erzwingen, wenn die Welt zu laut wurde. Doch der Preis wurde schnell offenbar, als er versuchte, die Zeit wieder zu beschleunigen.\n\nMit jedem Versuch, die Welt wieder in Bewegung zu versetzen, fühlte sich Elias schwächer. Seine Haare wurden grauer, seine Haut feiner. Er begriff mit erschreckender Klarheit: Die Uhr nahm nicht die Zeit aus der Welt, sie nahm die Zeit aus dem Betrachter. Er verbrauchte sein eigenes Leben, um die Sekunden um ihn herum zu manipulieren.\n\nEines Abends, als er das Gesicht der Uhr betrachtete, sah er in den silbernen Spiegelungen nicht mehr sich selbst, sondern das Gesicht eines alten Mannes. Die Angst packte ihn. Er wollte die Uhr weglegen, doch sie schien nun fest mit seiner Hand verwachsen zu sein.\n\nElias erinnerte sich an die Worte von Herrn Kaltmann. Er begriff, dass die Uhr nicht für jemanden bestimmt war, der die Zeit beherrschte, sondern für jemanden, der lernen musste, sie fließen zu lassen. Mit zitternden Fingern nahm er die Uhr und suchte den kleinsten Hebel am Gehäuse. Er drückte nicht auf die Krone, sondern auf die Gravur der Weinreben.\n\nEin lautes Knacken, wie das Brechen von Glas, erfüllte den Raum. Die Uhr glitt auseinander, die Zahnräder fielen wie glitzernder Sand auf den Tisch. Die Zeit raste mit ungebrochener Geschwindigkeit zurück in den Raum.\n\nAls die Sonne am nächsten Morgen aufging, war die silberne Uhr nur noch ein leeres Gehäuse. Elias war wieder ein junger Mann, doch in seinem Herzen trug er die Weisheit eines Mannes, der weiß, dass die kostbarste Zeit die ist, die man nicht festhalten kann."
+  "text": "**Das Geheimnis der silbernen Taschenuhr**\n\nDer Antiquitätenladen von Herrn Kaltmann roch stets nach einer Mischung aus altem Papier, Bienenwachs und der vergehenden Zeit. Für Elias war dieser Ort ein Zufluchtsort vor der hektischen, digitalen Welt da draußen. Er liebte die mechanischen Wunderwerke, die in den Glasvitrinen ruhten. Doch eines Dienstags änderte sich alles.\n\nIn einer verstaubten Ecke, fast unter einem Stapel alter Landkarten begraben, fand Elias sie: eine silberne Taschenuhr. Ihr Gehäuse war kunstvoll mit filigranen Weinreben graviert, und obwohl sie seit Jahrzehnten unberührt schien, glänzte das Silber unter dem fahlen Licht der Deckenlampe wie neu. Als Elias sie in die Hand nahm, fühlte sich das Metall seltsam warm an, fast wie menschliche Haut.\n\n„Ein besonderes Stück“, krächzte die Stimme von Herrn Kaltmann. Der alte Mann war aus dem Schatten eines Regals getreten. Seine Augen blitzten hinter den dicken Gläsern seiner Brille. „Sie wurde seit fünfzig Jahren nicht mehr aufgezogen. Man sagt, sie gehöre jemandem, der die Zeit nicht nur misst, sondern beherrscht.“\n\nElias lachte nervös. „Das ist doch nur ein Märchen, Herr Kaltмann.“ Doch als er den Zeiger der Uhr vorsichtig berührte, geschah etwas Merkwürdiges. Ein leises, metallisches Klicken ertönte, und die Uhr begann zu ticken. Es war kein gewöhnliches Ticken; es klang wie ein Herzschlag, tief und rhythmisch.\n\nIn den folgenden Tagen konnte Elias nicht an die Uhr denken. Er kaufte sie und nahm sie mit in seine kleine Wohnung. Doch das Geheimnis der Uhr offenbarte sich erst in einer regnerischen Nacht. Als er die Uhr aufzog, geschah das Unfassbare: Die Welt um ihn herum verlangsamte sich.\n\nDie Regentropfen vor seinem Fenster schwebten wie gläserne Perlen in der Luft. Das ferne Grollen des Donners erstarrte zu einem dumpfen Grollen, das in der Zeit eingefroren schien. Elias stand auf, seine Bewegungen wirkten schwerfällig, als würde er durch Wasser waten. Er betrachtete die Uhr. Die Zeiger bewegten sich nicht linear, sondern zitterten zwischen den Sekunden.\n\nEr erkannte: Die Uhr war kein Zeitmesser. Sie war ein Anker. Wenn er die Krone drehte, konnte er die Zeit dehnen. Er konnte Momente der Stille erzwingen, wenn die Welt zu laut wurde. Doch der Preis wurde schnell offenbar, als er versuchte, die Zeit wieder zu beschleunigen.\n\nMit jedem Versuch, die Welt wieder in Bewegung zu versetzen, fühlte sich Elias schwächer. Seine Haare wurden grauer, seine Haut feiner. Er begriff mit erschreckender Klarheit: Die Uhr nahm nicht die Zeit aus der Welt, sie nahm die Zeit aus dem Betrachter. Er verbrauchte sein eigenes Leben, um die Sekunden um ihn herum zu manipulieren.\n\nEines Abends, als er das Gesicht der Uhr betrachtete, sah er in den silbernen Spiegelungen nicht mehr sich selbst, sondern das Gesicht eines alten Mannes. Die Angst packte ihn. Er wollte die Uhr weglegen, doch sie schien nun fest mit seiner Hand verwachsen zu sein.\n\nElias erinnerte sich an die Worte von Herrn Kaltmann. Er begriff, dass die Uhr nicht für jemanden bestimmt war, der die Zeit beherrschte, sondern für jemanden, der lernen musste, sie fließen zu lassen. Mit zitternden Fingern nahm er die Uhr und suchte den kleinsten Hebel am Gehäuse. Er drückte nicht auf die Krone, sondern auf die Gravur der Weinreben.\n\nEin lautes Knacken, wie das Brechen von Glas, erfüllte den Raum. Die Uhr glitt auseinander, die Zahnräder fielen wie glitzernder Sand auf den Tisch. Die Zeit raste mit ungebrochener Geschwindigkeit zurück in den Raum.\n\nAls die Sonne am nächsten Morgen aufging, war die silberne Uhr nur noch ein leeres Gehäuse. Elias war wieder ein junger Mann, doch in seinem Herzen trug er die Weisheit eines Mannes, der weiß, dass die kostbarste Zeit die ist, die man nicht festhalten kann.",
+  "reasoning": "",
+  "load_s": 0.1
 }

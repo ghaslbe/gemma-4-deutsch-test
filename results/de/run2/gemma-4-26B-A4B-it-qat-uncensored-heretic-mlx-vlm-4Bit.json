@@ -1,15 +1,14 @@
 {
   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
-  "load_s": 27.2,
-  "ttft_s": 0.08,
-  "total_s": 11.6,
-  "completion_tokens": 898,
-  "tok_per_s": 77.6,
-  "words": 566,
-  "reasoning_chars": 0,
-  "reasoning_tokens": 0,
-  "max_tokens": 4000,
+  "lang": "de",
   "seed": 43,
+  "max_tokens": 4000,
+  "ttft_s": 0.05,
+  "total_s": 6.5,
+  "completion_tokens": 898,
+  "reasoning_tokens": 0,
+  "tok_per_s": 138.4,
+  "words": 566,
   "finish": "stop",
   "usage": {
     "prompt_tokens": 63,
@@ -23,14 +22,15 @@
     "completion_tokens_details": {
       "reasoning_tokens": 0
     },
-    "time_to_first_token": 0.05,
-    "time_to_first_visible_token": 0.05,
-    "total_time": 11.62,
-    "prompt_eval_duration": 0.05,
-    "generation_duration": 11.57,
-    "prompt_tokens_per_second": 132.12,
-    "generation_tokens_per_second": 77.63
+    "time_to_first_token": 0.04,
+    "time_to_first_visible_token": 0.04,
+    "total_time": 6.53,
+    "prompt_eval_duration": 0.04,
+    "generation_duration": 6.49,
+    "prompt_tokens_per_second": 197.79,
+    "generation_tokens_per_second": 138.34
   },
   "text": "**Das Geheimnis der silbernen Taschenuhr**\n\nDer Staub tanzte in den goldenen Sonnenstrahlen, die durch die schmalen Fenster des Dachbodens fielen. Elias wischte sich den Schweiß von der Stirn und öffnete die alte Holzkiste, die sein Großvater vor seinem Tod hinterlassen hatte. Er hatte nach Erinnerungen gesucht, nach alten Briefen oder verblichenen Fotografien, doch was er fand, war etwas ganz anderes.\n\nZwischen zerfurchten Büchern und vergilbten Zeitungen lag ein kleines, in Samt gehülltes Etui. Als Elias es öffnete, hielt er unwillkürlich den Atem an. Darin lag eine silberne Taschenuhr. Sie war schwerer, als er erwartet hatte, und ihr Gehäuse war mit filigranen Gravuren versehen, die wie wirkende Ranken über das Metall wucherten. Doch das Seltsame war nicht das Design, sondern das Geräusch. Obwohl die Uhr seit Jahrzehnten nicht mehr gewartet worden war, tickte sie. Ein rhythmisches, fast schon pulsierendes *Tick-Tack*, das so tief und ruhig klang wie ein Herzschlag.\n\nElias setzte die Uhr in die Handfläche. Die Kühle des Silbers drang in seine Finger ein, doch das Ticken schien eine seltsame Wärme auszustrahlen. Neugierig drehte er die Uhr um. Auf der Rückseite war eine winzige, fast unsichtbare Inschrift eingraviert: *„Halt den Augenblick, den du verloren hast.“*\n\nEin Schauer lief ihm über den Rücken. Er erinnerte sich an die Geschichten seines Großvaters über die „verlorenen Momente“ – jene Augenblicke, die man im Alltag übersehen hatte, der Sommernachmittag, der zu schnell verging, oder das Lachen eines geliebten Menschen, das man nie wieder hören würde. Er hatte es immer für eine Alterskrankheit des alten Mannes gehalten, doch jetzt fühlte es sich anders an.\n\nElias drückte vorsichtig auf den Drücker der Uhr, um das Deckelgehäuse zu öffnen. Anstatt der üblichen Ziffernblatt-Anzeige sah er ein winziges, mechanisches Diorama. Es war so fein gearbeitet, dass er kaum glauben konnte, dass es aus Metall bestand. In der Mitte des Zifferblatts bewegte sich eine winzige silberne Figur. Es war ein kleiner Junge, der unter einem großen Baum saß und in ein Buch vertieft war.\n\nPlötzlich veränderte sich die Umgebung in der Uhr. Die winzigen silbernen Blätter des Baumes begannen sich im Takt des Tickens zu bewegen. Ein sanftes, kaum wahrnehmbares Rauschen erfüllte den Raum, und plötzlich roch Elias den Duft von frisch gemähtem Gras und Sommerregen. Er schloss die Augen und öffnete sie wieder, doch er war nicht mehr auf seinem Dachboden.\n\nEr stand auf einer Wiese, die Welt um ihn herum war in ein weiches, goldenes Licht getaucht. Vor ihm saß der kleine Junge unter dem Baum. Es war er selbst – er war sieben Jahre alt. Er sah sich selbst dabei zu, wie er völlig versunken in ein Buch war, die Welt um sich herum völlig vergessen. Es war ein Moment absoluter, reiner Ruhe.\n\nElias verstand es plötzlich. Die Uhr war kein bloßes Zeitmessgerät. Sie war ein Anker. Sie hielt nicht die Zeit fest, die verging, sondern die Essenz der Zeit, die wir nicht bewusst erleben. Die silberne Taschenuhr war ein Tresor für die flüchtigen Augenblicke der Ewigkeit.\n\nAls er die Uhr wieder schloss, fand er sich auf dem staubigen Dachboden wieder. Die Welt war wieder grau und still, doch das Ticken der Uhr in seiner Hand klang nun wie ein Versprechen. Er steckte die Uhr sicher in seine Tasche. Er würde sie nicht mehr als bloßes Erbstück betrachten, sondern als eine Erinnerung daran, dass die Zeit nicht gezählt werden muss, um sie wirklich zu besitzen. Er musste nur lernen, sie zu fühlen.",
-  "reasoning": ""
+  "reasoning": "",
+  "load_s": 0.1
 }

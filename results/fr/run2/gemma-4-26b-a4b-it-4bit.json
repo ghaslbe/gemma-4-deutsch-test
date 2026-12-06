@@ -1,0 +1,36 @@
+{
+  "model": "gemma-4-26b-a4b-it-4bit",
+  "lang": "fr",
+  "seed": 43,
+  "max_tokens": 4000,
+  "ttft_s": 0.05,
+  "total_s": 5.7,
+  "completion_tokens": 787,
+  "reasoning_tokens": 0,
+  "tok_per_s": 139.6,
+  "words": 494,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 787,
+    "total_tokens": 849,
+    "input_tokens": 62,
+    "output_tokens": 787,
+    "prompt_tokens_details": {
+      "cached_tokens": 55
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "time_to_first_token": 0.04,
+    "time_to_first_visible_token": 0.04,
+    "total_time": 5.68,
+    "prompt_eval_duration": 0.04,
+    "generation_duration": 5.64,
+    "prompt_tokens_per_second": 198.93,
+    "generation_tokens_per_second": 139.52
+  },
+  "text": "Le vieux grenier de la demeure des Valmont sentait la poussière, le bois séculaire et les souvenirs oubliés. Élias, le dernier héritier de la lignée, passait ses journées à trier les débris d’une vie qui s’étiolait. C’est au fond d’un coffret en acajou, dissimulé sous des piles de lettres jaunies, qu’il la trouva : une montre à gousset en argent.\n\nSon éclat était singulier, presque surnaturel, comme si le métal avait capturé la lueur de lunes disparues. Les gravures sur le couvercle représentaient des constellations que l’astronomie moderne ne reconnaissait pas. Lorsqu’il pressa le poussoir, le mécanisme ne produisit pas le tic-tac habituel, mais un murmure fluide, semblable au souffle d’un océan lointain.\n\nÉlias remarqua alors que les aiguilles ne marquaient pas l’heure, mais semblaient osciller entre deux réalités. En fixant le cadran, il ressentit un vertige. La pièce autour de lui commença à changer. Les murs décrépis du grenier se lissèrent, les boiseries retrouvèrent leur vernis éclatant, et l’odeur de la poussière fit place à celle, fraîche, des fleurs de jasmin.\n\nSoudain, une silhouette apparut près de la fenêtre. C’était une femme, vêtue d’une robe de soie émeraude, dont le visage semblait gravé dans la lumière. Elle lui sourit avec une mélancolie profonde. Élias comprit que la montre n’était pas un instrument de mesure, mais une clé. Elle n’était pas conçue pour compter les secondes qui passent, mais pour naviguer dans les interstices du temps.\n\nLe secret de la montre était l’accès aux « instants suspendus », ces moments de l’histoire où le passé et le présent s’entrelacent. En tournant la couronne de l’objet, Élias pouvait observer les époques, mais il ne pouvait pas les toucher. Il était un témoin, un fantôme dans le mécanisme de l’univers.\n\nCependant, une étrange fatigue commença à peser sur ses épaules. Il comprit que chaque seconde passée dans cette vision lui coûtait une part de son propre temps. Le prix de la contemplation était l’effacement. En regardant ses mains, il vit que la peau s’affinait, devenant presque translucide. La montre dévorait son présent pour lui offrir un passé magnifique.\n\nUn dilemme déchirant s'installa dans son cœur. Devait-il rester dans cette splendeur spectrale, vivant par procuration les splendeurs d'un monde disparu, ou refermer le couvercle et retourner à la solitude de son présent monotone mais réel ?\n\nLe soir tomba sur la demeure des Valmont. Le silence revint, pesant. Élias regarda la montre, puis la silhouette qui l'attendait dans le reflet du verre. Avec un soupir qui ressemblait à un adieu, il pressa le mécanisme pour la dernière fois. Le clic fut sec, définitif.\n\nLe décor redevint l'ombre et la poussière. La montre était redevenue un simple objet de métal froid. Élias rangea l'artefact dans le coffret, mais il ne put s'empêcher de regarder ses mains. Elles étaient vieilles, marquées par le temps, mais elles étaient réelles. Le secret était gardé, mais le prix de la curiosité resterait gravé dans son âme, comme les constellations sur l'argent pur.",
+  "reasoning": "",
+  "load_s": 0.1
+}

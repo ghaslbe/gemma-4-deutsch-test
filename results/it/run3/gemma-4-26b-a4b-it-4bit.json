@@ -1,0 +1,36 @@
+{
+  "model": "gemma-4-26b-a4b-it-4bit",
+  "lang": "it",
+  "seed": 44,
+  "max_tokens": 4000,
+  "ttft_s": 0.05,
+  "total_s": 6.3,
+  "completion_tokens": 867,
+  "reasoning_tokens": 0,
+  "tok_per_s": 139.3,
+  "words": 508,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 867,
+    "total_tokens": 931,
+    "input_tokens": 64,
+    "output_tokens": 867,
+    "prompt_tokens_details": {
+      "cached_tokens": 57
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "time_to_first_token": 0.04,
+    "time_to_first_visible_token": 0.04,
+    "total_time": 6.26,
+    "prompt_eval_duration": 0.04,
+    "generation_duration": 6.23,
+    "prompt_tokens_per_second": 196.54,
+    "generation_tokens_per_second": 139.27
+  },
+  "text": "Il segreto dell’orologio da taschino d’argento\n\nL’antichità del negozio di antiquariato di via dei Filosofi sembrava misurata non in anni, ma in secoli. Quando Julian entrò, il suono del campanello sopra la porta parve un rintocco funebre. Tra scaffali carichi di polvere e mobili che profumavano di cera e tempo, l’oggetto che lo aveva chiamato non tardò a rivelarsi: un piccolo orologio da taschino in argento finemente cesellato, adagiato su un velluto blu sbiadito.\n\nIl proprietario, un uomo il cui volto era una mappa di rughe profonde, non chiese il prezzo. Si limitò a dire: «Quell'orologio non segna le ore, ragazzo. Segna i momenti che non sono ancora accaduti».\n\nJulian, scettico e attratto da una strana magnetismo, acquistò l'oggetto. Quella sera, nel silenzio del suo appartamento, aprì il coperchio. L'argento era freddo, quasi gelido. Le lancette non si muovevano, ma il ticchettio era udibile, un battito cardiaco metallico che sembrava risuonare direttamente nelle sue ossa.\n\nIl primo segnale arrivò il mattino seguente. Mentre Julian osservava il quadrante, le lancette iniziarono a ruotare freneticamente all'indietro, per poi fermarsi improvvisamente. Un istante dopo, il telefono squillò: era la notizia di un incidente stradale che aveva coinvolto un suo vecchio amico. L’orologio aveva anticipato il lutto.\n\nTerrorizzato, Julian provò a chiudere il coperchio, ma non riusciva a staccare gli occhi dal metallo lucido. Nei giorni successivi, il segreto dell'orologio divenne una maledizione. Ogni volta che le lancette si muovevano in modo irregolare, un evento imprevisto – un incontro fortuito, una perdita improvvisa, un presagio di sventura – si verificava nella sua vita. L'orologio non era un semplice strumento di misura, era un ponte tra il presente e l'inevitabile.\n\nLa paranoia iniziò a consumarlo. Julian smise di uscire, temendo che il prossimo movimento delle lancette potesse annunciare la sua fine. Eppiamo che il tempo sembrava accelerare: più lui cercava di prevedere il futuro, più il ticchettio diventava assordante, come se l'oggetto stesse consumando la sua stessa energia vitale.\n\nUna notte, mentre la luna filtrava tra le persiane, Julian notò che l'orologio era cambiato. Le decorazioni d'argento sembravano essersi trasformate in piccoli volti tormentati. Le lancette iniziarono a muoversi con una velocità vertiginosa, girando in senso orario con una precisione chirurgica. Julian sentì il cuore accelerare al ritmo del meccanismo.\n\nCapì allora la verità: l'orologio non stava solo prevedendo il futuro, lo stava consumando. Ogni secondo guadagnato dalla conoscenza del domani era un secondo sottratto alla vita stessa.\n\nCon le mani tremanti, Julian prese un martello. Doveva distruggerlo, interrompere quel ciclo di terrore. Ma mentre sollevava lo strumento, le lancette si fermarono di colpo. Il silenzio che seguì fu più pesante di qualsiasi rumore. L'orologio non segnava più il tempo; segnava l'istante esatto della sua fine.\n\nJulian guardò il quadrante e vide il suo riflesso nell'argento. Non era più il giovane uomo che aveva acquistato l'oggetto. Era un vecchio, con lo sguardo spento e la pelle pallida. L'orologio aveva reclamato il suo tributo. Con un ultimo, debole ticchettio, le lancette si fermarono e Julian, insieme al segreto dell'argento, svanì nel silenzio del tempo.",
+  "reasoning": "",
+  "load_s": 0.1
+}

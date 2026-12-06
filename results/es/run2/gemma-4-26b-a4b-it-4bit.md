@@ -1,0 +1,17 @@
+El secreto del reloj de bolsillo de plata
+
+Julián heredó el reloj de plata con la misma carga de melancolía que su abuelo había dejado en el testamento. Era una pieza exquisita, con grabados de enredaderas que parecían moverse bajo la luz de las velas, pero lo que más inquietaba a la familia no era su belleza, sino su comportamiento. El reloj no marcaba las horas de forma lineal; a veces se adelantaba días, otras veces parecía detenerse en un presente eterno, y su segundero avanzaba con un ritmo que recordaba al latido de un corazón cansado.
+
+Durante semanas, Julián lo guardó en el cajón de su mesilla, temiendo que el objeto fuera una reliquia maldita. Sin embargo, la curiosidad es un veneno dulce. Una noche de tormenta, el tic-tac del reloj se volvió tan fuerte que parecía resonar en las paredes de la habitación. Movido por un impulso inexplicable, Julián tomó la pieza y la observó bajo la lámpara.
+
+Fue entonces cuando notó algo que nadie más había visto: el grabado de las enredaderas no era puramente decorativo. Al girar la pequeña corona de plata, los diseños de la tapa se desplazaban sutilmente, como si fueran los engranajes de un mapa. Julián, con dedos temblorosos, comenzó a girar la corona hacia la izquierda. De repente, el sonido de la lluvia desapareció. El trueno que se escuchaba afuera se congeló en un estruendo silencioso.
+
+Al levantar la vista, Julián comprendió el secreto. La ventana mostraba la tormenta como una fotografía estática: las gotas de agua colgaban de los cristales como diamantes suspendidos en el aire, y un rayo permanecía trazado en el cielo con la fijeza de una cicatriz blanca. El tiempo se había detenido. El reloj de bolsillo no medía el paso de los segundos; era el ancla que sostenía el flujo de la realidad.
+
+Asustado, intentó girar la corona hacia la derecha para restaurar el orden, pero el mecanismo se bloqueó con un crujido metálico. En ese momento, una sombra se proyectó sobre la pared. No era su sombra. Era una figura delgada, casi transparente, que parecía emerger de los grabados de la tapa. Era la imagen de su abuelo, pero con una expresión de advertencia.
+
+Julián comprendió entonces la terrible verdad: el reloj no era un regalo, era una responsabilidad. Su abuelo no había muerto de vejez, sino que se había quedado atrapado en los intersticios de los segundos, en ese espacio entre un latido y el siguiente. El reloj consumía el tiempo de quien lo poseía para mantener el equilibrio del universo. Al detener el tiempo, Julián había abierto una brecha, y ahora el vacío intentaba llenarse.
+
+Con el corazón martilleando contra sus costillas, Julián comprendió que la única forma de salvar el flujo del mundo era entregarse a él. Con un suspiro de resignación, ajustó la corona con una fuerza desesperada, buscando el punto exacto donde el pasado y el futuro se encuentran. El mecanismo de plata emitió un destello cegador y un clic seco.
+
+A la mañana siguiente, la luz del sol inundó la habitación. La lluvia había cesado y el silencio era absoluto. En la mesilla de noche, el reloj de plata descansaba con su tapa cerrada, brillando con una pureza renovada. No había rastro de Julián, solo una ligera mota de polvo que flotaba en el aire, como si el tiempo, finalmente, hubiera vuelto a su curso sin dejar rastro de lo que había perdido.

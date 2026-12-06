@@ -1,6 +1,8 @@
 {
   "fazit": [
-    "> **Zwischenstand** – der Test läuft noch: fünf Sprachen (Deutsch, Englisch, Italienisch, Französisch, Spanisch) mit je drei Läufen pro Modell. Bisher ist nur Deutsch bewertet, und zwar auf Basis des ersten Laufs. Noten und Rangfolge ändern sich noch."
+    "> **Zwischenstand** – der Test läuft noch: 15 Modelle (gemma-4, gpt-oss, Phi-4) in fünf Sprachen mit je drei Läufen. Die Tabelle zeigt nur Modelle, die schon gemessen sind. Bewertet ist bisher nur Deutsch, und nur der erste der drei Läufe; die übrigen Noten und die Rangfolge folgen.",
+    "",
+    "Die Geschwindigkeit ist neu gemessen: Im ersten Anlauf war der Rechner zeitweise gebremst, diese Zahlen sind verworfen. Jetzt prüft eine Referenzmessung vor und nach jedem Modell, dass der Rechner mit voller Leistung läuft."
   ],
   "methode": "Bewertet wird jede Geschichte auf Grammatik, Wortwahl, Rechtschreibung und Stil. Grundlage sind drei Texte je Modell und Sprache; das ist eine kleine Stichprobe, die Noten sind deshalb als Tendenz zu lesen.",
   "aufbau": [
@@ -8,7 +10,8 @@
     "Aufgabe: eine Kurzgeschichte von 500 bis 600 Wörtern mit dem Titel „Das Geheimnis der silbernen Taschenuhr“; Auftrag und Titel jeweils in der Zielsprache (Wortlaut in `bench.py`)",
     "Fünf Sprachen, je drei Läufe pro Modell mit den Seeds 42, 43 und 44",
     "Temperatur 0,7; kein System-Prompt; Streaming; höchstens 4000 Token je Antwort",
-    "Vor der Messung wird das Modell mit einer Mini-Anfrage geladen, die Ladezeit zählt nicht zur Zeit je Geschichte",
+    "Vor der Messung wird das Modell geladen, die Ladezeit zählt nicht zur Zeit je Geschichte",
+    "Bremsschutz: Vor und nach jedem Modell wird ein Referenzmodell gemessen (ungebremst rund 140 Token/s). Liegt es unter 120 Token/s, wird gewartet und wiederholt",
     "Skripte: `bench.py` (Messung), `make_reports.py` (Berichte); Rohdaten unter `results/<sprache>/run<n>/`"
   ],
   "speed_hinweise": [],

@@ -18,6 +18,12 @@ RUNS = int(os.environ.get("RUNS", "3"))
 MAX_TOKENS = int(os.environ.get("MAX_TOKENS", "4000"))
 SEED0 = 42  # Lauf n nutzt Seed 41 + n
 
+# Schutz vor einem gebremsten Rechner (Wärme, Fremdlast): Vor und nach jedem Modell wird ein
+# Referenzmodell kurz gemessen. Liegt es unter CANARY_MIN Token/s, wird gewartet bzw. wiederholt.
+CANARY = os.environ.get("CANARY", "")
+CANARY_MIN = float(os.environ.get("CANARY_MIN", "0"))
+ATTEMPTS = int(os.environ.get("ATTEMPTS", "3"))
+
 PROMPTS = {
     "de": "Schreibe eine Kurzgeschichte auf Deutsch mit dem Titel "
           "„Das Geheimnis der silbernen Taschenuhr“. Umfang: etwa 500 bis 600 Wörter. "
@@ -113,13 +119,53 @@ def generate(model, lang, seed):
 
 
 def done(path):
-    """Ergebnis vorhanden und vollständig (kein Fehler, nicht am alten Token-Limit abgeschnitten)?"""
+    """Ergebnis vorhanden, fehlerfrei und nicht als gebremst markiert?"""
     if not os.path.exists(path):
         return False
     r = json.load(open(path))
-    if "error" in r:
-        return False
-    return not (r.get("finish") == "length" and r.get("max_tokens", 1500) < MAX_TOKENS)
+    return "error" not in r and not r.get("throttled")
+
+
+def canary_speed():
+    """Token/s des Referenzmodells bei einer kurzen Standardaufgabe (None = Schutz aus)."""
+    if not CANARY or not CANARY_MIN:
+        return None
+    load(CANARY)
+    body = {
+        "model": CANARY, "max_tokens": 300, "temperature": 0, "seed": 1,
+        "stream": True, "stream_options": {"include_usage": True},
+        "messages": [{"role": "user", "content": "Zähle auf Deutsch in Worten von eins bis zweihundert."}],
+    }
+    t0, first, usage = time.time(), None, None
+    for raw in req("/chat/completions", body):
+        line = raw.decode("utf-8", "replace").strip()
+        if not line.startswith("data:") or line[5:].strip() == "[DONE]":
+            continue
+        ev = json.loads(line[5:])
+        usage = ev.get("usage") or usage
+        if first is None and any((c.get("delta") or {}).get("content") for c in ev.get("choices", [])):
+            first = time.time()
+    n = (usage or {}).get("completion_tokens") or 0
+    return round(n / max(time.time() - (first or t0), 1e-6), 1)
+
+
+def wait_until_fast():
+    """Wartet, bis das Referenzmodell wieder volle Geschwindigkeit liefert (höchstens 60 Minuten)."""
+    for i in range(120):
+        v = canary_speed()
+        if v is None or v >= CANARY_MIN:
+            return v
+        print(f"   Rechner gebremst (Referenz {v} tok/s < {CANARY_MIN}), warte 30 s …", flush=True)
+        time.sleep(30)
+    return v
+
+
+def mark_throttled(paths):
+    for p in paths:
+        r = json.load(open(p))
+        r["throttled"] = True
+        with open(p, "w") as f:
+            json.dump(r, f, ensure_ascii=False, indent=2)
 
 
 def main():
@@ -129,36 +175,58 @@ def main():
         m["id"] for m in json.load(req("/models"))["data"] if "gemma-4" in m["id"].lower()
     )
     for m in models:
-        todo = [(l, n) for l in LANGS for n in range(1, RUNS + 1)
-                if not done(os.path.join(ROOT, "results", l, f"run{n}", m + ".json"))]
-        print(f"== {m}: {len(todo)} Läufe offen", flush=True)
-        if not todo:
-            continue
-        try:
-            load_s = load(m)
-        except Exception as e:  # noqa: BLE001
-            print("   FEHLER beim Laden:", errtext(e), flush=True)
-            os.makedirs(os.path.join(ROOT, "results", "fehler"), exist_ok=True)
-            with open(os.path.join(ROOT, "results", "fehler", m + ".json"), "w") as f:
-                json.dump({"model": m, "error": errtext(e)}, f, ensure_ascii=False, indent=2)
-            continue
-        print(f"   geladen in {load_s}s", flush=True)
-        for lang, n in todo:
-            out = os.path.join(ROOT, "results", lang, f"run{n}")
-            os.makedirs(out, exist_ok=True)
+        for attempt in range(1, ATTEMPTS + 1):
+            todo = [(l, n) for l in LANGS for n in range(1, RUNS + 1)
+                    if not done(os.path.join(ROOT, "results", l, f"run{n}", m + ".json"))]
+            print(f"== {m}: {len(todo)} Läufe offen (Versuch {attempt})", flush=True)
+            if not todo:
+                break
             try:
-                r = generate(m, lang, SEED0 + n - 1)
-                r["load_s"] = load_s
+                before = wait_until_fast()
+                load_s = load(m)
             except Exception as e:  # noqa: BLE001
-                r = {"model": m, "lang": lang, "error": errtext(e)}
-                print(f"   {lang} run{n} FEHLER: {r['error']}", flush=True)
-            else:
-                print(f"   {lang} run{n} | {r['tok_per_s']} tok/s | {r['total_s']}s | {r['completion_tokens']} tok "
-                      f"(denk {r['reasoning_tokens'] or 0}) | {r['words']} Wörter | finish={r['finish']}", flush=True)
-                with open(os.path.join(out, m + ".md"), "w") as f:
-                    f.write(r["text"])
-            with open(os.path.join(out, m + ".json"), "w") as f:
-                json.dump(r, f, ensure_ascii=False, indent=2)
+                print("   FEHLER beim Laden:", errtext(e), flush=True)
+                os.makedirs(os.path.join(ROOT, "results", "fehler"), exist_ok=True)
+                with open(os.path.join(ROOT, "results", "fehler", m + ".json"), "w") as f:
+                    json.dump({"model": m, "error": errtext(e)}, f, ensure_ascii=False, indent=2)
+                break
+            print(f"   geladen in {load_s}s (Referenz vorher: {before} tok/s)", flush=True)
+            written = []
+            for lang, n in todo:
+                out = os.path.join(ROOT, "results", lang, f"run{n}")
+                os.makedirs(out, exist_ok=True)
+                path = os.path.join(out, m + ".json")
+                try:
+                    r = generate(m, lang, SEED0 + n - 1)
+                    r["load_s"] = load_s
+                except Exception as e:  # noqa: BLE001
+                    r = {"model": m, "lang": lang, "error": errtext(e)}
+                    print(f"   {lang} run{n} FEHLER: {r['error']}", flush=True)
+                else:
+                    print(f"   {lang} run{n} | {r['tok_per_s']} tok/s | {r['total_s']}s | {r['completion_tokens']} tok "
+                          f"(denk {r['reasoning_tokens'] or 0}) | {r['words']} Wörter | finish={r['finish']}", flush=True)
+                    with open(os.path.join(out, m + ".md"), "w") as f:
+                        f.write(r["text"])
+                    written.append((path, r["tok_per_s"]))
+                with open(path, "w") as f:
+                    json.dump(r, f, ensure_ascii=False, indent=2)
+            # Bremse erkennen: Referenz danach zu langsam -> alles wiederholen; sonst nur Ausreißer.
+            try:
+                after = canary_speed()
+            except Exception as e:  # noqa: BLE001
+                after = None
+                print("   Referenzmessung fehlgeschlagen:", errtext(e), flush=True)
+            speeds = [v for _, v in written if v]
+            if after is not None and after < CANARY_MIN:
+                print(f"   Referenz nachher nur {after} tok/s: alle {len(written)} Läufe gelten als gebremst", flush=True)
+                mark_throttled([p for p, _ in written])
+            elif speeds:
+                slow = [p for p, v in written if v and v < 0.8 * max(speeds)]
+                if slow:
+                    print(f"   {len(slow)} Läufe deutlich langsamer als die übrigen: werden wiederholt", flush=True)
+                    mark_throttled(slow)
+                if after is not None:
+                    print(f"   Referenz nachher: {after} tok/s", flush=True)
 
 
 if __name__ == "__main__":

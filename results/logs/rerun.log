@@ -1,2 +1,0 @@
-== gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned
-   load 24.7s | ttft 0.2s | 75.3 tok/s | 3220 tok | 532 Wörter | finish=stop

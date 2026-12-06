@@ -79,8 +79,9 @@ def main():
         return ((info.get(m) or {}).get("estimated_size_formatted") or "–").replace(".", ",")
 
     def ok_runs(m, lang=None):
+        """Fehlerfreie Läufe; als gebremst markierte zählen nicht in die Geschwindigkeit."""
         langs = [lang] if lang else list(LANGS)
-        return [r for l in langs for r in data[m].get(l, []) if "error" not in r]
+        return [r for l in langs for r in data[m].get(l, []) if "error" not in r and not r.get("throttled")]
 
     def wps(r):
         return r["words"] / r["total_s"] if r.get("total_s") else None

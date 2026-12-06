@@ -1,0 +1,19 @@
+**Il segreto dell’orologio da taschino d’argento**
+
+Elias non era un uomo avvezzo ai misteri, ma l’oggetto che aveva trovato nel fondo di un baule polveroso nella soffitta di suo nonno non sembrava appartenere al mondo ordinario. Era un orologio da taschino in argento massiccio, finemente inciso con motivi di foglie di edera che sembravano arrampicarsi lungo la cassa con un movimento quasi vivo. Nonostante l’età, la superficie non presentava alcun segno di ossidazione; brillava di una luce fredda, quasi lunare.
+
+Quando Elias lo aprì, il ticchettio non fu il solito suono meccanico e ritmico che ci si aspetta da un oggetto simile. Era un battito sordo, profondo, simile a quello di un cuore che batte sotto uno strato di neve. Non c’erano numeri sul quadrante, solo una serie di glifi astratti che sembravano mutare posizione ogni volta che Elias distoglieva lo sguardo.
+
+«Non aprirlo mai dopo il tramonto», gli aveva detto una volta suo nonno, con la voce incrinata dalla paura. Elias aveva scambiato quel monito per le solite superstizioni di un vecchio eccentrico. Ma quella sera, mentre la luna cresceva alta nel cielo terso, la curiosità divenne un prurito insopportabile.
+
+Si sedette alla scrivania, acceso solo da una singola candela la cui fiamma danzava nervosa. Con le dita tremanti, fece scattare il gancio dell'orologio. In quel momento, il silenzio della stanza divenne assoluto. Non si sentiva nemmeno il crepitio del legno che ardeva nel camino. Il mondo esterno, oltre la finestra, sembrava essersi congelato in un istante eterno.
+
+Elias notò che le lancette, sottili come fili di seta, stavano girando all'indietro a una velocità vertiginosa. Mentre lo osservava, la realtà intorno a lui iniziò a sfaldarsi. Le pareti della stanza sembrarono sciogliersi come cera, e il pavimento sotto i suoi piedi divenne fluido, come se stesse camminando sulla superficie di un lago scuro.
+
+Spaventato, cercò di richiudere l'orologio, ma le sue dita non riuscivano a stringere il metallo. L'oggetto sembrava essere diventato parte della sua stessa carne. Fu allora che lo vide: nel riflesso del vetro dell'orologio, non vide il proprio volto, ma una sequenza di immagini che scorrevano come fotogrammi di un film dimenticato. Vide suo nonno da giovane, lo vide correre in un prato che non esisteva più, e vide se stesso, molto più vecchio, seduto in quella stessa stanza, con lo stesso orologio tra le mani.
+
+Il segreto dell'orologio non era la misurazione del tempo, ma il suo controllo. Non era uno strumento per contare i secondi, ma un’ancora che legava l'osservatore al flusso della causalità. Chiunque avesse guardato troppo a lungo in quel quadrante avrebbe smesso di vivere il tempo e avrebbe iniziato a subirlo, diventando un prigioniero di ogni istante passato e futuro contemporaneamente.
+
+Un sussulto lo scosse. Il ticchettio accelerò, diventando un rimbombo assordante. Elias sentì il peso di anni che non aveva ancora vissuto schiacciargli il petto. In un ultimo, disperato sforzo, colpì il tavolo con il pugno, facendo cadere l'orologio sul pavimento.
+
+Il rumore dell'impatto fu come uno sparo. Improvvisamente, il calore del camino tornò a farsi sentire, il vento ululò di nuovo contro i vetri e il silenzio fu rotto dal ronzio familiare del mondo. Elias rimase a terra, col respiro corto e il cuore che batteva all'impazzata. Guardò l'orologio d'argento: era lì, immobile sul tappeto, con il vetro crepato. Ma le lancette erano ferme. Il tempo, finalmente, era tornato a scorrere, ma Elias sapeva che, da quel momento in poi, non avrebbe mai più guardato un orologio senza sentire il terrore che il tempo, in fondo, non fosse affatto un fiume, ma un mare profondo e imperscrutabile.

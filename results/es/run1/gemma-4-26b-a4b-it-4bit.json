@@ -1,0 +1,36 @@
+{
+  "model": "gemma-4-26b-a4b-it-4bit",
+  "lang": "es",
+  "seed": 42,
+  "max_tokens": 4000,
+  "ttft_s": 0.06,
+  "total_s": 5.7,
+  "completion_tokens": 789,
+  "reasoning_tokens": 0,
+  "tok_per_s": 140.0,
+  "words": 569,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 789,
+    "total_tokens": 846,
+    "input_tokens": 57,
+    "output_tokens": 789,
+    "prompt_tokens_details": {
+      "cached_tokens": 50
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "time_to_first_token": 0.04,
+    "time_to_first_visible_token": 0.04,
+    "total_time": 5.68,
+    "prompt_eval_duration": 0.04,
+    "generation_duration": 5.64,
+    "prompt_tokens_per_second": 184.34,
+    "generation_tokens_per_second": 139.96
+  },
+  "text": "El secreto del reloj de bolsillo de plata\n\nJulián heredó el reloj de bolsillo de plata de su abuelo Elías, un hombre que había pasado su vida rodeado de mapas antiguos y brújulas oxidadas. La pieza era exquisita: una caja de plata grabada con motivos de enredaderas que parecían moverse bajo la luz de las velas, y un cristal ligeramente amarillento por el paso de las décadas. Sin embargo, había algo extraño en el mecanismo. El reloj no marcaba las horas, sino que las manecillas se movían de forma errática, a veces acelerando el ritmo, otras veces deteniéndose por completo, como si el tiempo mismo fuera una criatura caprichosa.\n\nDurante semanas, Julián intentó reparar el artefacto. Llevó la pieza a relojeros de la ciudad, pero todos volvían con la misma conclusión: «El mecanismo es perfecto, pero la lógica es imposible». No había piezas faltas, no había desgaste; simplemente, el reloj parecía tener su propia voluntad.\n\nUna noche de tormenta, mientras Julián limpiaba la plata con un paño de seda, notó algo que antes había pasado por alto. Al presionar un pequeño relieve en forma de hoja en el lateral de la caja, el segundero no avanzó, sino que el entorno pareció vibrar. El sonido de la lluvia contra el cristal de la ventana se desvaneció, reemplazado por un silencio absoluto y denso. Al levantar la vista, Julián se quedó sin aliento.\n\nLa habitación seguía siendo la misma, pero los colores eran diferentes. La luz de la lámpara era de un azul profundo y el polvo que flotaba en el aire parecía suspendido en una resina invisible. Al mirar por la ventana, no vio la calle de su ciudad, sino un paisaje de colinas doradas bajo un cielo de dos lunas. El reloj no medía el tiempo cronológico; era una llave hacia el «entretiempo», un espacio donde los segundos se estiraban como el chicle.\n\nAsustado, Julián intentó girar la corona para regresar, pero el mecanismo se resistió. Comprendió entonces el secreto que su abuelo había guardado con celo: el reloj no era un instrumento de medición, sino un ancla. Elías no era un coleccionista de antigüedades, era un guardián. El viejo había pasado su vida en ese espacio liminal, el breve instante de quietud que ocurre entre un segundo y el siguiente.\n\nCon el corazón acelerado, Julián comprendió que si el reloj se detenía por completo, él quedaría atrapado en esa pausa eterna, en ese segundo infinito donde el tiempo no existe. Con manos temblorosas, buscó el patrón de las enredaderas grabadas. Recordó las notas de su abuelo sobre la simetría y el flujo. Al alinear la pequeña hoja con el grabado de la raíz, un clic metálico resonó en la habitación.\n\nDe repente, el estruendo de la lluvia regresó con la fuerza de un trueno. La luz de la lámpara volvió a ser amarilla y el polvo volvió a caer de forma natural. Julián exhaló un suspiro de alivio, pero al mirar el reloj, su expresión cambió. Las manecillas volvían a moverse con su ritmo errático, pero ahora, el grabado de la plata parecía más brillante, como si la pieza estuviera alimentándose de su asombro.\n\nEl secreto del reloj no era viajar al pasado o al futuro, sino entender que el tiempo es una ilusión. Julián guardó la pieza en su bolsillo, sabiendo que, a partir de ese momento, cada segundo sería un tesoro y cada segundo, una aventura.",
+  "reasoning": "",
+  "load_s": 0.1
+}

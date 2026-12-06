@@ -1,12 +1,14 @@
 {
   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
-  "load_s": 27.6,
-  "ttft_s": 0.19,
-  "total_s": 11.6,
+  "lang": "de",
+  "seed": 42,
+  "max_tokens": 4000,
+  "ttft_s": 0.05,
+  "total_s": 6.8,
   "completion_tokens": 940,
-  "tok_per_s": 82.3,
+  "reasoning_tokens": 0,
+  "tok_per_s": 138.6,
   "words": 583,
-  "reasoning_chars": 0,
   "finish": "stop",
   "usage": {
     "prompt_tokens": 63,
@@ -15,18 +17,20 @@
     "input_tokens": 63,
     "output_tokens": 940,
     "prompt_tokens_details": {
-      "cached_tokens": 0
+      "cached_tokens": 56
     },
     "completion_tokens_details": {
       "reasoning_tokens": 0
     },
-    "time_to_first_token": 0.17,
-    "time_to_first_visible_token": 0.17,
-    "total_time": 11.59,
-    "prompt_eval_duration": 0.17,
-    "generation_duration": 11.43,
-    "prompt_tokens_per_second": 377.4,
-    "generation_tokens_per_second": 82.26
+    "time_to_first_token": 0.04,
+    "time_to_first_visible_token": 0.04,
+    "total_time": 6.82,
+    "prompt_eval_duration": 0.04,
+    "generation_duration": 6.78,
+    "prompt_tokens_per_second": 197.22,
+    "generation_tokens_per_second": 138.62
   },
-  "text": "**Das Geheimnis der silbernen Taschenuhr**\n\nIn der staubigen Ecke des Antiquariats „Zeitgeist“ lag ein Gegenstand, der so unauffällig war wie die Schatten in der späten Abendsonne. Es war eine silberne Taschenuhr, deren Gehäuse von feinen Kratzern übersät war und deren Glas eine leichte Trübung aufwies. Elias, ein junger Mann mit einer Vorliebe für vergessene Dinge, fand sie in einer verlassenen Vitrine. Er kaufte sie für ein paar Münzen, ohne zu wissen, dass er damit mehr als nur ein mechanisches Relikt erwarb.\n\nZuhause, unter dem warmen Licht seiner Schreibtlampe, begann Elias die Uhr zu untersuchen. Das Gehäuse war kühl, fast eisig, obwohl die Luft im Zimmer angenehm temperiert war. Als er den Verschluss mit dem Fingernagel aufsprang, geschah etwas Seltsames: Das Ticken der Uhr, das er zuvor für unhörbar gehalten hatte, füllte plötzlich den Raum. Es war kein rhythmisches, mechanisches Geräusch, sondern ein tiefer, pulsierender Schlag, der fast wie ein Herzschlag klang.\n\nElias betrachtete das Zifferblatt. Die Zeiger bewegten sich nicht vorwärts, sondern sie schienen zu tanzen. Sie kreuzten sich in unvorhersehbaren Mustern, als würden sie eine geheime Choreografie aufführen. In diesem Moment bemerkte er eine winzige Gravur auf der Innenseite des Deckels: *„Vergangenes ist nur eine Perspektive.“*\n\nNeugierig, die Uhr fest in der Hand haltend, schloss Elias die Augen. Plötzlich veränderte sich die Atmosphäre im Raum. Das Ticken wurde lauter, bis es zu einem donnernden Grollen anschwang. Ein kalter Windhauch wirbelte durch sein Zimmer, obwohl alle Fenster geschlossen waren. Als er die Augen wieder öffnete, war sein Zimmer nicht mehr dasselbe. Die Wände waren nicht mehr aus weißem Putz, sondern aus dunklem Eichenholz, und der Geruch von altem Papier und Kerzenwachs erfüllte die Luft.\n\nElias stand in einer Bibliothek, die er nicht kannte. Das Licht kam von flackernden Kerzen, die auf schweren Tischen brannten. Er sah sich um und bemerkte, dass er nicht mehr die moderne Kleidung trug, sondern einen schweren Gehrock. Er war nicht mehr in seiner Wohnung; er war in der Zeit.\n\nEr betrachtete die silberne Uhr in seiner Hand. Die Zeiger standen nun still. Er begriff, dass die Uhr kein bloßes Instrument zum Messen der Zeit war, sondern ein Anker, der die Gegenwart mit den Schichten der Geschichte verband. Er war in einem Moment gefangen, der eigentlich schon vor hundert Jahren hätte enden sollen.\n\nEin Schatten fiel auf das Buch vor ihm. „Sie haben sie gefunden“, sagte eine tiefe, sanfte Stimme. Elias fuhr herum. Ein älterer Herr mit silbernen Haaren und einem Blick, der alles zu wissen schien, sah ihn an. „Die Uhr wählt ihre Träger nicht nach ihrem Besitz, sondern nach ihrer Sehnsucht.“\n\n„Was ist das für ein Ort?“, stammelte Elias.\n\n„Ein Zwischenreich“, antwortete der Mann. „Ein Ort, an dem die Zeit nicht vergeht, sondern ruht. Die Uhr ist ein Schlüssel. Sie erlaubt es, die Schönheit der flüchtigen Momente zu sehen, bevor sie im Strom der Ewigkeit versinken.“\n\nElias verbrachte, was sich wie Stunden anfühlte, im Gespräch mit dem Unbekannten. Er lernte, dass Zeit nicht linear ist, sondern ein Gewebe aus unzähligen Augenblicken. Als er die Uhr schließlich wieder schloss, fühlte er einen Ruck, als würde er durch ein elastisches Band zurückgezogen.\n\nMit einem lauten Klicken öffnete er die Augen. Er saß wieder an seinem Schreibtisch. Das Zimmer war still, die moderne Welt war zurückgekehrt. Doch als er die Uhr betrachtete, war sie nicht mehr silberfarben. Sie leuchtete in einem sanften, warmen Goldton. Elias lächelte. Er wusste nun, dass die Zeit kein Feind war, der ihn zur Vergänglichkeit zwang, sondern ein Geschenk, das er nur richtig zu lesen wusste."
+  "text": "**Das Geheimnis der silbernen Taschenuhr**\n\nIn der staubigen Ecke des Antiquariats „Zeitgeist“ lag ein Gegenstand, der so unauffällig war wie die Schatten in der späten Abendsonne. Es war eine silberne Taschenuhr, deren Gehäuse von feinen Kratzern übersät war und deren Glas eine leichte Trübung aufwies. Elias, ein junger Mann mit einer Vorliebe für vergessene Dinge, fand sie in einer verlassenen Vitrine. Er kaufte sie für ein paar Münzen, ohne zu wissen, dass er damit mehr als nur ein mechanisches Relikt erwarb.\n\nZuhause, unter dem warmen Licht seiner Schreibtlampe, begann Elias die Uhr zu untersuchen. Das Gehäuse war kühl, fast eisig, obwohl die Luft im Zimmer angenehm temperiert war. Als er den Verschluss mit dem Fingernagel aufsprang, geschah etwas Seltsames: Das Ticken der Uhr, das er zuvor für unhörbar gehalten hatte, füllte plötzlich den Raum. Es war kein rhythmisches, mechanisches Geräusch, sondern ein tiefer, pulsierender Schlag, der fast wie ein Herzschlag klang.\n\nElias betrachtete das Zifferblatt. Die Zeiger bewegten sich nicht vorwärts, sondern sie schienen zu tanzen. Sie kreuzten sich in unvorhersehbaren Mustern, als würden sie eine geheime Choreografie aufführen. In diesem Moment bemerkte er eine winzige Gravur auf der Innenseite des Deckels: *„Vergangenes ist nur eine Perspektive.“*\n\nNeugierig, die Uhr fest in der Hand haltend, schloss Elias die Augen. Plötzlich veränderte sich die Atmosphäre im Raum. Das Ticken wurde lauter, bis es zu einem donnernden Grollen anschwang. Ein kalter Windhauch wirbelte durch sein Zimmer, obwohl alle Fenster geschlossen waren. Als er die Augen wieder öffnete, war sein Zimmer nicht mehr dasselbe. Die Wände waren nicht mehr aus weißem Putz, sondern aus dunklem Eichenholz, und der Geruch von altem Papier und Kerzenwachs erfüllte die Luft.\n\nElias stand in einer Bibliothek, die er nicht kannte. Das Licht kam von flackernden Kerzen, die auf schweren Tischen brannten. Er sah sich um und bemerkte, dass er nicht mehr die moderne Kleidung trug, sondern einen schweren Gehrock. Er war nicht mehr in seiner Wohnung; er war in der Zeit.\n\nEr betrachtete die silberne Uhr in seiner Hand. Die Zeiger standen nun still. Er begriff, dass die Uhr kein bloßes Instrument zum Messen der Zeit war, sondern ein Anker, der die Gegenwart mit den Schichten der Geschichte verband. Er war in einem Moment gefangen, der eigentlich schon vor hundert Jahren hätte enden sollen.\n\nEin Schatten fiel auf das Buch vor ihm. „Sie haben sie gefunden“, sagte eine tiefe, sanfte Stimme. Elias fuhr herum. Ein älterer Herr mit silbernen Haaren und einem Blick, der alles zu wissen schien, sah ihn an. „Die Uhr wählt ihre Träger nicht nach ihrem Besitz, sondern nach ihrer Sehnsucht.“\n\n„Was ist das für ein Ort?“, stammelte Elias.\n\n„Ein Zwischenreich“, antwortete der Mann. „Ein Ort, an dem die Zeit nicht vergeht, sondern ruht. Die Uhr ist ein Schlüssel. Sie erlaubt es, die Schönheit der flüchtigen Momente zu sehen, bevor sie im Strom der Ewigkeit versinken.“\n\nElias verbrachte, was sich wie Stunden anfühlte, im Gespräch mit dem Unbekannten. Er lernte, dass Zeit nicht linear ist, sondern ein Gewebe aus unzähligen Augenblicken. Als er die Uhr schließlich wieder schloss, fühlte er einen Ruck, als würde er durch ein elastisches Band zurückgezogen.\n\nMit einem lauten Klicken öffnete er die Augen. Er saß wieder an seinem Schreibtisch. Das Zimmer war still, die moderne Welt war zurückgekehrt. Doch als er die Uhr betrachtete, war sie nicht mehr silberfarben. Sie leuchtete in einem sanften, warmen Goldton. Elias lächelte. Er wusste nun, dass die Zeit kein Feind war, der ihn zur Vergänglichkeit zwang, sondern ein Geschenk, das er nur richtig zu lesen wusste.",
+  "reasoning": "",
+  "load_s": 0.1
 }

@@ -1,0 +1,15 @@
+Le vieux grenier de la demeure des Valmont sentait la poussière et les souvenirs oubliés. Julien, le dernier héritier d’une lignée dont la fortune s’était évaporée avec le temps, fouillait parmi les malles de cuir craquelé. C’est au fond d’un coffret en acajou qu’il la trouva : une montre à gousset en argent, finement ciselée de motifs floraux.
+
+L’objet était étrangement froid au toucher, malgré la chaleur étouffante de l’après-midi. Lorsqu’il pressa le bouton de verrouillage, le couvercle s’ouvrit avec un déclic sec, révélant un cadran d’un blanc immaculé. Mais ce qui frappa Julien, ce ne fut pas la beauté de l’objet, mais l’absence d’aiguilles. Le cadran était nu, vide de tout mécanisme apparent, hormis un petit cadran auxiliaire en bas, qui semblait marquer un décompte plutôt qu'une heure.
+
+Intrigué, Julien frotta le métal argenté. En faisant glisser son pouce sur les gravures de lierre, il entendit un murmure, un son presque imperceptible, comme un souffle dans l'oreille. Soudain, une aiguille d'ombre apparut sur le cadran, une silhouette noire et translucide qui semblait gravée dans le verre. Elle ne tournait pas dans le sens des aiguilles d'une montre, mais semblait reculer.
+
+Le lendemain, le phénomène se répéta. Julien ne pouvait plus se défaire de l'objet. Il devint obsédé par le mouvement de cette aiguille fantomatique. Plus il passait de temps avec la montre, plus il ressentait une étrange sensation de décalage. Les visages de ses amis semblaient plus flous, les sons plus lointains. Il avait l'impression de vivre dans un rêve, ou plutôt, que le monde réel s'effaçait.
+
+Un soir, alors qu'il étudiait les inscriptions latines gravées sur le dos du boîtier, il comprit la terrible vérité. La phrase disait : *« Le temps n'est pas un fleuve, mais un trésor que l'on dépense. »* La montre n'était pas un instrument de mesure, mais un absorbeur de réalité. Chaque seconde marquée par l'aiguille d'ombre n'était pas une seconde vécue, mais une seconde arrachée à l'existence même de son possesseur. La montre ne comptait pas le temps qui passe ; elle consommait le temps qu'il restait.
+
+Paniqué, Julien tenta de jeter la montre dans la rivière, mais ses doigts semblaient refuser de lâcher l'argent froid. Lorsqu'il la posa sur la table, il vit l'aiguille d'ombre s'accélérer. Le mouvement devint frénétique. Le monde autour de lui commença à se dissoudre : les murs de la vieille demeure devenaient translucides, le ciel devenait gris comme de la cendre.
+
+Il comprit alors que le secret de la montre était un pacte : l'élégance de l'éternité contre le prix de la présence. En possédant l'objet, il devenait le gardien d'un vide.
+
+Alors que l'aiguille d'ombre atteignait le centre du cadran, Julien sentit un calme glacial l'envahir. Il ne craignait plus la mort, car il n'était plus tout à fait vivant. Il s'assit dans son fauteuil, la montre serrée dans la paume, regardant le monde s'évanouir. Le silence devint total. La montre était vide, et Julien, désormais, n'était plus qu'un souvenir gravé dans l'argent.

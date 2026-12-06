@@ -1,6 +1,8 @@
 # Lokale Modelle im Sprachtest: „Das Geheimnis der silbernen Taschenuhr“
 
-> **Zwischenstand** – der Test läuft noch: fünf Sprachen (Deutsch, Englisch, Italienisch, Französisch, Spanisch) mit je drei Läufen pro Modell. Bisher ist nur Deutsch bewertet, und zwar auf Basis des ersten Laufs. Noten und Rangfolge ändern sich noch.
+> **Zwischenstand** – der Test läuft noch: 15 Modelle (gemma-4, gpt-oss, Phi-4) in fünf Sprachen mit je drei Läufen. Die Tabelle zeigt nur Modelle, die schon gemessen sind. Bewertet ist bisher nur Deutsch, und nur der erste der drei Läufe; die übrigen Noten und die Rangfolge folgen.
+
+Die Geschwindigkeit ist neu gemessen: Im ersten Anlauf war der Rechner zeitweise gebremst, diese Zahlen sind verworfen. Jetzt prüft eine Referenzmessung vor und nach jedem Modell, dass der Rechner mit voller Leistung läuft.
 
 ## Gesamtübersicht
 
@@ -8,15 +10,12 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 
 | Modell (Hugging Face) | Größe | Deutsch | Englisch | Italienisch | Französisch | Spanisch | Ø Note | Wörter/s | Token/s | Zeit je Geschichte |
 |---|---:|:---:|:---:|:---:|:---:|:---:|:---:|---:|---:|---:|
-| [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 15,00 GB | 3,3 | – | – | – | – | **–** | 49,5 | 79,9 | 11,6 s |
-| [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 15,00 GB | 3,0 | – | – | – | – | **–** | 49,5 | 79,7 | 11,4 s |
-| [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 15,26 GB | 2,0 | – | – | – | – | **–** | 48,9 | 80,7 | 11,2 s |
-| [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 15,26 GB | 2,0 | – | – | – | – | **–** | 48,2 | 79,2 | 11,4 s |
-| [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 14,23 GB | 3,3 | – | – | – | – | **–** | 39,9 | 64,3 | 13,9 s |
-| [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 27,34 GB | 3,0 | – | – | – | – | **–** | 39,2 | 64,4 | 14,4 s |
-| [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 15,44 GB | 2,3 | – | – | – | – | **–** | 12,8 | 73,0 | 41,8 s |
-| [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 33,02 GB | 1,7 | – | – | – | – | **–** | 6,6 | 10,5 | 83,6 s |
-| [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | 27,39 GB | 2,7 | – | – | – | – | **–** | 3,7 | 11,9 | 131,0 s |
+| [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 15,00 GB | 3,0 | – | – | – | – | **–** | 86,7 | 138,9 | 5,8 s |
+| [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 15,00 GB | 3,3 | – | – | – | – | **–** | 86,6 | 138,6 | 6,5 s |
+| [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 14,23 GB | 3,3 | – | – | – | – | **–** | 84,9 | 135,5 | 6,2 s |
+| [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 15,26 GB | 2,0 | – | – | – | – | **–** | 81,9 | 131,1 | 6,7 s |
+| [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 15,26 GB | 2,0 | – | – | – | – | **–** | 81,9 | 131,9 | 6,7 s |
+| [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 27,34 GB | 3,0 | – | – | – | – | **–** | 60,1 | 97,4 | 9,1 s |
 
 ## Nicht gewertet
 
@@ -38,5 +37,6 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 - Aufgabe: eine Kurzgeschichte von 500 bis 600 Wörtern mit dem Titel „Das Geheimnis der silbernen Taschenuhr“; Auftrag und Titel jeweils in der Zielsprache (Wortlaut in `bench.py`)
 - Fünf Sprachen, je drei Läufe pro Modell mit den Seeds 42, 43 und 44
 - Temperatur 0,7; kein System-Prompt; Streaming; höchstens 4000 Token je Antwort
-- Vor der Messung wird das Modell mit einer Mini-Anfrage geladen, die Ladezeit zählt nicht zur Zeit je Geschichte
+- Vor der Messung wird das Modell geladen, die Ladezeit zählt nicht zur Zeit je Geschichte
+- Bremsschutz: Vor und nach jedem Modell wird ein Referenzmodell gemessen (ungebremst rund 140 Token/s). Liegt es unter 120 Token/s, wird gewartet und wiederholt
 - Skripte: `bench.py` (Messung), `make_reports.py` (Berichte); Rohdaten unter `results/<sprache>/run<n>/`

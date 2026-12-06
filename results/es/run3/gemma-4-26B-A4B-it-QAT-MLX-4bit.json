@@ -1,0 +1,36 @@
+{
+  "model": "gemma-4-26B-A4B-it-QAT-MLX-4bit",
+  "lang": "es",
+  "seed": 44,
+  "max_tokens": 4000,
+  "ttft_s": 0.06,
+  "total_s": 5.9,
+  "completion_tokens": 770,
+  "reasoning_tokens": 0,
+  "tok_per_s": 131.2,
+  "words": 530,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 770,
+    "total_tokens": 827,
+    "input_tokens": 57,
+    "output_tokens": 770,
+    "prompt_tokens_details": {
+      "cached_tokens": 50
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "time_to_first_token": 0.04,
+    "time_to_first_visible_token": 0.04,
+    "total_time": 5.91,
+    "prompt_eval_duration": 0.04,
+    "generation_duration": 5.87,
+    "prompt_tokens_per_second": 189.7,
+    "generation_tokens_per_second": 131.2
+  },
+  "text": "**El secreto del reloj de bolsillo de plata**\n\nElías siempre había creído que los objetos guardan la esencia de quienes los poseyeron. Por eso, cuando heredó el escritorio de caoba de su abuelo Julián, no ignoró el pequeño bulto que descansaba en el cajón secreto. Al abrirlo, la luz de la tarde se reflejó en una superficie fría y brillante: un reloj de bolsillo de plata, grabado con intrincados patrones de hojas de acanto.\n\nNo era un reloj cualquiera. Aunque las agujas marcaban las horas con una precisión matemática, el segundero no avanzaba de forma lineal. A veces se detenía por un instante eterno, como si el tiempo mismo estuviera conteniendo el aliento, y otras veces aceleraba su marcha, devorando minutos como si tuviera prisa por llegar a algún lugar inexistente.\n\nEsa noche, bajo la luz mortecina de una lámpara de aceite, Elías decidió abrir la tapa trasera. El mecanismo era una maravilla de la relojería, pero al observar de cerca, notó algo extraño: entre los engranajes de oro, una pequeña inscripción en latín parecía vibrar con un brillo tenue. «Tempus est umbra memoriae», susurró Elías, traduciendo mentalmente las palabras: *El tiempo es la sombra de la memoria*.\n\nAl pronunciarlo, un escalofrío recorrió su espalda. El tic-tac del reloj dejó de ser un sonido mecánico para convertirse en un latido rítmico, profundo, casi orgánico. De repente, el aire de la habitación cambió. El olor a polvo y papel viejo fue reemplazado por el aroma de la lavanda y el tabaco de pipa, el perfume característico de su abuelo.\n\nElías cerró los ojos, asustado, pero no pudo evitarlo. Al abrirlos, la habitación ya no era la misma. El escritorio de caoba estaba impecable, la lámpara emitía una luz cálida y vibrante, y frente a él, sentado en el sillón de terciopelo, estaba Julián. El anciano lo miraba con una sonrisa serena, como si hubiera estado esperando aquel momento durante décadas.\n\n—Has tardado en encontrarlo, Elías —dijo el abuelo, su voz sonando clara y joven, despojada de la fragilidad de la vejez.\n\n—¿Qué está pasando? ¿Es esto un sueño? —preguntó Elías, con el corazón galopando en su pecho.\n\n—El reloj no mide el tiempo que pasa, hijo —explicó Julián, señalando el objeto de plata—. Mide el tiempo que se queda con nosotros. Este reloj es una llave. No nos lleva al futuro, nos permite habitar los fragmentos de felicidad que el tiempo suele devorar.\n\nElías comprendió entonces que el reloj no era una herramienta de cronometría, sino un ancla emocional. Cada vez que el segundero se detenía, era porque el reloj estaba extrayendo un recuerdo puro, un instante de luz de la vastedad del olvido. El secreto del reloj de plata era que no servía para contar los años, sino para recuperar los momentos que realmente importaban.\n\nCuando Elías volvió en sí, se encontró solo en su habitación oscura. El silencio era absoluto. El reloj de bolsillo yacía en su palma, frío y silencioso. Ya no se movía. Elías lo apretó contra su pecho, comprendiendo que el verdadero secreto no era el poder de viajar al pasado, sino la responsabilidad de vivir momentos que valieran la pena ser rescatados de la sombra.",
+  "reasoning": "",
+  "load_s": 0.1
+}

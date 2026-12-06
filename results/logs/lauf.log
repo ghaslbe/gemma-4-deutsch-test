@@ -1,0 +1,104 @@
+== gemma-4-26b-a4b-it-4bit: 15 Läufe offen (Versuch 1)
+   geladen in 0.1s (Referenz vorher: 139.8 tok/s)
+   de run1 | 134.9 tok/s | 7.1s | 955 tok (denk 0) | 600 Wörter | finish=stop
+   de run2 | 135.1 tok/s | 6.4s | 858 tok (denk 0) | 531 Wörter | finish=stop
+   de run3 | 135.0 tok/s | 6.5s | 871 tok (denk 0) | 546 Wörter | finish=stop
+   en run1 | 135.8 tok/s | 5.1s | 688 tok (denk 0) | 547 Wörter | finish=stop
+   en run2 | 135.9 tok/s | 5.3s | 709 tok (denk 0) | 560 Wörter | finish=stop
+   en run3 | 136.1 tok/s | 4.7s | 636 tok (denk 0) | 498 Wörter | finish=stop
+   it run1 | 124.9 tok/s | 6.6s | 812 tok (denk 0) | 501 Wörter | finish=stop
+   it run2 | 139.0 tok/s | 6.6s | 905 tok (denk 0) | 556 Wörter | finish=stop
+   it run3 | 139.3 tok/s | 6.3s | 867 tok (denk 0) | 508 Wörter | finish=stop
+   fr run1 | 139.3 tok/s | 6.0s | 830 tok (denk 0) | 498 Wörter | finish=stop
+   fr run2 | 139.6 tok/s | 5.7s | 787 tok (denk 0) | 494 Wörter | finish=stop
+   fr run3 | 138.9 tok/s | 5.8s | 804 tok (denk 0) | 513 Wörter | finish=stop
+   es run1 | 140.0 tok/s | 5.7s | 789 tok (denk 0) | 569 Wörter | finish=stop
+   es run2 | 139.6 tok/s | 5.7s | 793 tok (denk 0) | 573 Wörter | finish=stop
+   es run3 | 140.1 tok/s | 5.3s | 733 tok (denk 0) | 535 Wörter | finish=stop
+   Referenz nachher: 144.6 tok/s
+== gemma-4-26b-a4b-it-4bit: 0 Läufe offen (Versuch 2)
+== gemma-4-26B-A4B-it-QAT-MLX-4bit: 15 Läufe offen (Versuch 1)
+   geladen in 0.1s (Referenz vorher: 144.7 tok/s)
+   de run1 | 130.1 tok/s | 7.6s | 976 tok (denk 0) | 588 Wörter | finish=stop
+   de run2 | 131.5 tok/s | 6.2s | 809 tok (denk 0) | 508 Wörter | finish=stop
+   de run3 | 130.8 tok/s | 7.3s | 943 tok (denk 0) | 577 Wörter | finish=stop
+   en run1 | 132.1 tok/s | 5.8s | 755 tok (denk 0) | 586 Wörter | finish=stop
+   en run2 | 132.3 tok/s | 5.3s | 697 tok (denk 0) | 558 Wörter | finish=stop
+   en run3 | 131.8 tok/s | 5.4s | 703 tok (denk 0) | 562 Wörter | finish=stop
+   it run1 | 130.8 tok/s | 7.2s | 939 tok (denk 0) | 560 Wörter | finish=stop
+   it run2 | 129.8 tok/s | 7.6s | 977 tok (denk 0) | 598 Wörter | finish=stop
+   it run3 | 129.7 tok/s | 7.7s | 990 tok (denk 0) | 570 Wörter | finish=stop
+   fr run1 | 129.5 tok/s | 7.6s | 975 tok (denk 0) | 576 Wörter | finish=stop
+   fr run2 | 130.9 tok/s | 6.9s | 899 tok (denk 0) | 535 Wörter | finish=stop
+   fr run3 | 131.1 tok/s | 6.7s | 870 tok (denk 0) | 556 Wörter | finish=stop
+   es run1 | 131.3 tok/s | 6.3s | 822 tok (denk 0) | 582 Wörter | finish=stop
+   es run2 | 131.8 tok/s | 5.7s | 740 tok (denk 0) | 527 Wörter | finish=stop
+   es run3 | 131.2 tok/s | 5.9s | 770 tok (denk 0) | 530 Wörter | finish=stop
+   Referenz nachher: 144.9 tok/s
+== gemma-4-26B-A4B-it-QAT-MLX-4bit: 0 Läufe offen (Versuch 2)
+== gemma-4-26B-A4B-it-qat-4bit: 15 Läufe offen (Versuch 1)
+   geladen in 0.1s (Referenz vorher: 144.8 tok/s)
+   de run1 | 130.5 tok/s | 7.5s | 976 tok (denk 0) | 588 Wörter | finish=stop
+   de run2 | 132.2 tok/s | 6.2s | 809 tok (denk 0) | 508 Wörter | finish=stop
+   de run3 | 131.3 tok/s | 7.2s | 943 tok (denk 0) | 577 Wörter | finish=stop
+   en run1 | 132.6 tok/s | 5.7s | 755 tok (denk 0) | 586 Wörter | finish=stop
+   en run2 | 133.0 tok/s | 5.3s | 697 tok (denk 0) | 558 Wörter | finish=stop
+   en run3 | 132.8 tok/s | 5.3s | 703 tok (denk 0) | 562 Wörter | finish=stop
+   it run1 | 131.7 tok/s | 7.2s | 939 tok (denk 0) | 560 Wörter | finish=stop
+   it run2 | 130.7 tok/s | 7.5s | 977 tok (denk 0) | 598 Wörter | finish=stop
+   it run3 | 130.2 tok/s | 7.7s | 990 tok (denk 0) | 570 Wörter | finish=stop
+   fr run1 | 130.7 tok/s | 7.5s | 975 tok (denk 0) | 576 Wörter | finish=stop
+   fr run2 | 131.7 tok/s | 6.9s | 899 tok (denk 0) | 535 Wörter | finish=stop
+   fr run3 | 131.9 tok/s | 6.7s | 870 tok (denk 0) | 556 Wörter | finish=stop
+   es run1 | 132.2 tok/s | 6.3s | 822 tok (denk 0) | 582 Wörter | finish=stop
+   es run2 | 132.6 tok/s | 5.6s | 740 tok (denk 0) | 527 Wörter | finish=stop
+   es run3 | 132.3 tok/s | 5.9s | 770 tok (denk 0) | 530 Wörter | finish=stop
+   Referenz nachher: 145.1 tok/s
+== gemma-4-26B-A4B-it-qat-4bit: 0 Läufe offen (Versuch 2)
+== gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit: 15 Läufe offen (Versuch 1)
+   geladen in 0.1s (Referenz vorher: 144.8 tok/s)
+   de run1 | 138.6 tok/s | 6.8s | 940 tok (denk 0) | 583 Wörter | finish=stop
+   de run2 | 138.4 tok/s | 6.5s | 898 tok (denk 0) | 566 Wörter | finish=stop
+   de run3 | 138.6 tok/s | 6.8s | 929 tok (denk 0) | 589 Wörter | finish=stop
+   en run1 | 139.9 tok/s | 5.0s | 699 tok (denk 0) | 565 Wörter | finish=stop
+   en run2 | 139.6 tok/s | 5.4s | 741 tok (denk 0) | 593 Wörter | finish=stop
+   en run3 | 139.6 tok/s | 5.3s | 727 tok (denk 0) | 587 Wörter | finish=stop
+   it run1 | 138.5 tok/s | 6.7s | 926 tok (denk 0) | 559 Wörter | finish=stop
+   it run2 | 138.6 tok/s | 6.8s | 932 tok (denk 0) | 562 Wörter | finish=stop
+   it run3 | 138.8 tok/s | 6.5s | 898 tok (denk 0) | 532 Wörter | finish=stop
+   fr run1 | 138.9 tok/s | 6.0s | 819 tok (denk 0) | 511 Wörter | finish=stop
+   fr run2 | 137.4 tok/s | 7.1s | 974 tok (denk 0) | 610 Wörter | finish=stop
+   fr run3 | 138.3 tok/s | 6.8s | 927 tok (denk 0) | 567 Wörter | finish=stop
+   es run1 | 139.0 tok/s | 6.2s | 840 tok (denk 0) | 602 Wörter | finish=stop
+   es run2 | 138.5 tok/s | 5.9s | 812 tok (denk 0) | 566 Wörter | finish=stop
+   es run3 | 138.4 tok/s | 6.5s | 896 tok (denk 0) | 616 Wörter | finish=stop
+   Referenz nachher: 144.7 tok/s
+== gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit: 0 Läufe offen (Versuch 2)
+== gemma-4-26b-a4b-it-mxfp4: 15 Läufe offen (Versuch 1)
+   geladen in 24.6s (Referenz vorher: 144.9 tok/s)
+   de run1 | 135.5 tok/s | 6.8s | 906 tok (denk 0) | 562 Wörter | finish=stop
+   de run2 | 134.8 tok/s | 6.5s | 866 tok (denk 0) | 550 Wörter | finish=stop
+   de run3 | 135.7 tok/s | 6.1s | 825 tok (denk 0) | 518 Wörter | finish=stop
+   en run1 | 136.0 tok/s | 5.6s | 743 tok (denk 0) | 575 Wörter | finish=stop
+   en run2 | 136.4 tok/s | 5.3s | 716 tok (denk 0) | 563 Wörter | finish=stop
+   en run3 | 136.0 tok/s | 5.5s | 737 tok (denk 0) | 597 Wörter | finish=stop
+   it run1 | 135.1 tok/s | 7.2s | 956 tok (denk 0) | 553 Wörter | finish=stop
+   it run2 | 135.1 tok/s | 7.0s | 936 tok (denk 0) | 533 Wörter | finish=stop
+   it run3 | 135.1 tok/s | 7.0s | 937 tok (denk 0) | 541 Wörter | finish=stop
+   fr run1 | 135.7 tok/s | 6.2s | 823 tok (denk 0) | 512 Wörter | finish=stop
+   fr run2 | 135.3 tok/s | 6.0s | 810 tok (denk 0) | 496 Wörter | finish=stop
+   fr run3 | 135.1 tok/s | 6.8s | 917 tok (denk 0) | 580 Wörter | finish=stop
+   es run1 | 136.1 tok/s | 5.7s | 759 tok (denk 0) | 534 Wörter | finish=stop
+   es run2 | 135.6 tok/s | 6.1s | 820 tok (denk 0) | 582 Wörter | finish=stop
+   es run3 | 135.4 tok/s | 6.3s | 846 tok (denk 0) | 599 Wörter | finish=stop
+   Referenz nachher: 144.4 tok/s
+== gemma-4-26b-a4b-it-mxfp4: 0 Läufe offen (Versuch 2)
+== gemma-4-26B-A4B-it-MLX-8bit: 15 Läufe offen (Versuch 1)
+   geladen in 42.0s (Referenz vorher: 144.9 tok/s)
+   de run1 | 97.4 tok/s | 9.1s | 877 tok (denk 0) | 532 Wörter | finish=stop
+   de run2 | 97.2 tok/s | 9.9s | 954 tok (denk 0) | 595 Wörter | finish=stop
+   de run3 | 96.5 tok/s | 10.7s | 1030 tok (denk 0) | 636 Wörter | finish=stop
+   en run1 | 97.7 tok/s | 7.9s | 755 tok (denk 0) | 596 Wörter | finish=stop
+   en run2 | 97.8 tok/s | 6.7s | 650 tok (denk 0) | 510 Wörter | finish=stop
+   en run3 | 97.6 tok/s | 8.0s | 775 tok (denk 0) | 592 Wörter | finish=stop
+   it run1 | 97.1 tok/s | 9.3s | 892 tok (denk 0) | 502 Wörter | finish=stop

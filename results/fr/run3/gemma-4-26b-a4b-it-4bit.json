@@ -1,0 +1,36 @@
+{
+  "model": "gemma-4-26b-a4b-it-4bit",
+  "lang": "fr",
+  "seed": 44,
+  "max_tokens": 4000,
+  "ttft_s": 0.05,
+  "total_s": 5.8,
+  "completion_tokens": 804,
+  "reasoning_tokens": 0,
+  "tok_per_s": 138.9,
+  "words": 513,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 804,
+    "total_tokens": 866,
+    "input_tokens": 62,
+    "output_tokens": 804,
+    "prompt_tokens_details": {
+      "cached_tokens": 55
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "time_to_first_token": 0.04,
+    "time_to_first_visible_token": 0.04,
+    "total_time": 5.82,
+    "prompt_eval_duration": 0.04,
+    "generation_duration": 5.79,
+    "prompt_tokens_per_second": 190.55,
+    "generation_tokens_per_second": 138.93
+  },
+  "text": "Le vieux grenier de la demeure des Valmont sentait la poussière, le bois séculaire et les souvenirs oubliés. Julien, le dernier héritier d’une lignée dont la fortune s’était évaporée avec le temps, passait la matinée à trier les débris de son passé. C’est au fond d’un coffret en acajou, dissimulé sous des piles de lettres jaunies, qu’il la trouva.\n\nElle était magnifique. Une montre à gousset en argent massif, dont le boîtier était gravé de motifs baroques complexes, des ronces et des fleurs qui semblaient s'entrelacer sous la lumière tamisée de la lucarne. En la saisissant, Julien ressentit une étrange chaleur, comme si l’objet possédait un pouls.\n\nLorsqu’il pressa le poussoir pour ouvrir le clapet, il ne trouva pas seulement le cadran blanc et les aiguilles en acier bleu. Il y avait, à l'intérieur du couvercle, une inscription presque effacée : *« Le temps ne s'enfuit pas, il attend son maître. »*\n\nL’horloger de la ville, un homme aux mains tremblantes mais à l'œil vif, avait refusé de la réparer. « Elle ne fonctionne pas parce qu'elle n'appartient pas à notre monde, Monsieur », avait-il murmuré avant de fermer boutique. Pourtant, en manipulant le remontoir, Julien entendit un clic métallique, sec et net. La montre se mit à battre. Un tic-tac régulier, profond, qui semblait résonner jusque dans sa poitrine.\n\nAu fil des jours, la montre devint l'obsession de Julien. Il remarqua que le temps semblait se comporter étrangement en sa présence. Lorsqu'il la consultait, les secondes paraissaient s'étirer, lui offrant des instants de calme absolu. Mais plus troublant encore, il commença à voir des choses. Des silhouettes fugaces dans les reflets de l'argent, des visages de l'époque de ses ancêtres qui semblaient le surveiller avec une bienveillance sévère.\n\nUn soir d'orage, alors que la foudre éclairait le grenier, Julien remarqua que l'aiguille des secondes ne tournait plus de manière circulaire, mais semblait s'enfoncer dans la profondeur du cadran. Il s'approcha de la vitre de cristal et, avec effroi, il comprit que le cadran n'était pas une surface plane, mais une fenêtre.\n\nÀ travers le verre, il ne voyait pas l'heure, mais une scène : une pièce identique à son grenier, mais avec des meubles de l'époque victorienne. Il vit un homme, de dos, qui semblait chercher quelque chose de précis. L'homme se retourna. C'était lui. Le même visage, mais avec les traits marqués par un siècle de différence. L'autre Julien semblait regarder le même objet, à travers le même verre.\n\nLe secret de la montre n'était pas une question de richesse ou de mécanisme complexe. Elle était un pont. Un ancrage entre deux époques, un lien qui permettait aux âmes de la même lignée de se croiser dans le labyrinthe des âges.\n\nEn comprenant ce mystère, Julien sentit une paix immense l'envahir. Il ne possédait pas la montre ; il en était le gardien. Il referma le clapet avec une délicatestes infinie. Le tic-tac s'arrêta, mais le lien, lui, restait vibrant. Il savait désormais que le temps n'était pas une ligne droite, mais un cercle de l'ordre duquel il faisait, enfin, partie.",
+  "reasoning": "",
+  "load_s": 0.1
+}
