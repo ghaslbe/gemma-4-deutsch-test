@@ -10,6 +10,7 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 4 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 77,8 | [Texte](geschichten/it/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
 | 5 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 77,8 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-4bit.md) |
 | 6 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 2,0 | Je Geschichte im Schnitt 1,3 harte und 1,7 weiche Fehler | 80,6 | [Texte](geschichten/it/gemma-4-26b-a4b-it-4bit.md) |
+| 7 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | – |  | 8,0 | [Texte](geschichten/it/Phi-4-reasoning-plus-MLX-4bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 

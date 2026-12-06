@@ -18,7 +18,7 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 15,00 GB | 1,8 | 1,7 | 2,0 | 1,3 | 1,7 | **1,7** | 86,7 | 138,9 | 5,8 s |
 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 15,00 GB | 2,8 | 1,2 | 1,7 | 1,8 | 1,3 | **1,76** | 86,6 | 138,6 | 6,5 s |
 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 14,23 GB | 2,3 | 2,0 | 1,8 | 2,3 | 2,3 | **2,14** | 84,9 | 135,5 | 6,2 s |
-| [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 8,06 GB | – | – | – | – | – | **–** | 9,1 | 58,3 | 65,6 s |
+| [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 8,06 GB | – | – | – | – | – | **–** | 7,8 | 58,2 | 69,1 s |
 
 ## Nicht gewertet
 

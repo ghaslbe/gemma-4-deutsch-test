@@ -1,0 +1,9 @@
+In un piccolo borgo toscano, immerso nella storia e nelle leggende di un tempo lontano, viveva Luca, un giovane appassionato di antichità e misteri sepolti. Ogni giorno, per le vie acciottolate, si lasciava cullare dai racconti di eroi e innamorati che avevano abitato il posto, e la sua anima curiosa non smetteva mai di cercare indizi del passato.
+
+Una mattina d’autunno, mentre passeggiava in un mercatino dell’usato, la luce del sole filtrava tra le tende di un vecchio banchetto, illuminando un orologio da taschino d’argento. L’oggetto era apparentemente vissuto, con segni del tempo incastonati nella sua patina, ma la lavorazione era così perfetta che Luca lo scorse subito come un’opera d’arte. Senza pensarci troppo, lo acquistò, conscio che quel pezzo contenesse qualcosa di più di ciò che appariva.
+
+Tornato a casa, lo esaminò con attenzione. Oltre al classico quadrante e alle lancette, notò sulla parte posteriore un’intaglio raffinato: una sottile linea curva che si intrecciava con una sequenza di numeri e lettere in codice. Intrigato, provò a ruotare la corona in modo insolito e, come per incanto, una fessura si aprì di lato, rivelando un piccolo rotolo di carta ingiallita.
+
+Con cautela, Luca estrasse il rotolo e lo srotolò lentamente. Le righe, scritte in una calligrafia antica, erano ricoperte da cifre e simboli apparentemente privi di senso. Ma Luca era certo che sotto quella scrittura si nascondesse un messaggio cifrato. Decise di immergersi nei libri della biblioteca locale e negli archivi storici, passando notti intere a decifrare quel codice. Le ipotesi si susseguirono fino a quando, in una mattina limpida, un lampo di intuizione lo guidò: le cifre costituivano in realtà un indizio per localizzare una mappa segreta.
+
+L’indizio parlava chiaro: la mappa indicava la posizione di una cripta nascosta, all’interno di una chiesa abbandonata nei dintorni del paese. Deciso a scoprire tutto ciò che l’orolog

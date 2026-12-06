@@ -120,3 +120,9 @@
    en run1 | 59.0 tok/s | 44.1s | 2577 tok (denk 1908) | 541 Wörter | finish=stop
    en run2 | 58.4 tok/s | 62.1s | 3612 tok (denk 2828) | 629 Wörter | finish=stop
    en run3 | 58.2 tok/s | 69.1s | 4000 tok (denk 3480) | 413 Wörter | finish=length
+   it run1 | 58.1 tok/s | 69.2s | 4000 tok (denk 3408) | 306 Wörter | finish=length
+   it run2 | 58.7 tok/s | 45.2s | 2629 tok (denk 1448) | 605 Wörter | finish=stop
+   it run3 | 57.6 tok/s | 67.6s | 3875 tok (denk 2793) | 543 Wörter | finish=stop
+   fr run1 | 57.5 tok/s | 70.0s | 4000 tok (denk 3118) | 470 Wörter | finish=length
+   fr run2 | 57.5 tok/s | 69.9s | 4000 tok (denk 3999) | 0 Wörter | finish=length
+   fr run3 | 57.5 tok/s | 69.9s | 4000 tok (denk 3999) | 0 Wörter | finish=length
