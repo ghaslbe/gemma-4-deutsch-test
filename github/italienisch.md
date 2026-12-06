@@ -16,6 +16,7 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 10 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 2,8 | Je Geschichte im Schnitt 2,3 harte und 5,3 weiche Fehler | 60,5 | [Texte](geschichten/it/unsloth--gpt-oss-20b.md) |
 | 11 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,7 weiche Fehler | 27,0 | [Texte](geschichten/it/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
 | 12 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 4,3 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 5,5 harte und 4,5 weiche Fehler | 50,7 | [Texte](geschichten/it/lmstudio-community--gpt-oss-20b.md) |
+| 13 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | – | [Texte](geschichten/it/lmstudio-community--gemma-4-26b-a4b-it.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 

@@ -1,0 +1,22 @@
+{
+ "model": "flung-8b-MLX-8bit",
+ "server_id": "flung-8b-MLX-8bit",
+ "runtime": "MLX-Skript",
+ "lang": "de",
+ "seed": 42,
+ "max_tokens": 4000,
+ "ttft_s": 85.67,
+ "total_s": 85.7,
+ "completion_tokens": 309,
+ "reasoning_tokens": 0,
+ "tok_per_s": 3.6,
+ "words": 173,
+ "finish": "stop",
+ "usage": {
+  "completion_tokens": 309
+ },
+ "nfe_per_block": 54.7,
+ "text": "Das Geheimnis der silbernen Taschenuhr\n\nIn einem malerigen Ortsgebiet zwischen den alten Walden existiert es ein einzigartiges Ort, der dem Namen der Silbernen Taschenuhr benannt wird. Der Ort verfügt über eine langelzige Geschichte und trägt ein tiefes Geheimnis, das sich nur von denjenigen, die es kennen erkennen. Die Menschen, die in diesem Ort hier leben, glauben, dass der Taschenuhr tief Worte enthält, die sich mit dem Herzen verbinden und die Wahrheit entdecken können.\n\nSie berichten, dass der Taschenuhr aufgebaut wurde, als ein früheriger Monater versucht hatte, die Vergangenheit zum Erinnerern zu bewahren. Der Tür wurde aus einzigartigen Stüden gebaut, und es prägt eine tiefende silberne Farbe. Die Menschen glauben, dass der Tür ein Ort von Erinnerungen und Nachrichten ist, die aus der Vergangenheit verstanden sind.\n\nDiejenigen, die versucht haben, den Taschenuhr zu finden, hören, dass es oft schwig ist und dass sie sich lange auf den Weg gehen müssen. Aber diejenigen, die es erfolgreich finden, merken es, dass sie zu einem Geheimnis gelunden haben und dass neue Wahrheiten in ihre Leben berührt haben.",
+ "reasoning": "",
+ "load_s": 3.0
+}

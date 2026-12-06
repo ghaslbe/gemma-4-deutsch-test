@@ -13,9 +13,11 @@ Sortiert nach **Wörtern pro Sekunde**: sichtbarer Text geteilt durch die gesamt
 | 7 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | oMLX | 27,34 GB | 60,3 | 97,2 | 8,8 s | 0,07 s | 0 | 42,0 s | 15 |
 | 8 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | LM Studio | 11,28 GB | 57,2 | 112,0 | 10,9 s | 0,09 s | 231 | 6,2 s | 15 |
 | 9 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | LM Studio | 14,82 GB | 37,4 | 103,5 | 15,2 s | 0,11 s | 709 | – | 15 |
-| 10 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | oMLX | 15,44 GB | 25,0 | 121,9 | 21,2 s | 0,18 s | 1780 | 24,2 s | 15 |
-| 11 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | oMLX | 33,02 GB | 9,4 | 14,9 | 53,8 s | 0,29 s | 0 | 49,8 s | 15 |
-| 12 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | oMLX | 8,06 GB | 7,6 | 58,0 | 69,1 s | 0,33 s | 2967 | 11,9 s | 15 |
+| 10 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | LM Studio | 16,76 GB | 36,6 | 116,8 | 14,8 s | 0,22 s | 822 | 17,6 s | 1 |
+| 11 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | oMLX | 15,44 GB | 25,0 | 121,9 | 21,2 s | 0,18 s | 1780 | 24,2 s | 15 |
+| 12 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | oMLX | 33,02 GB | 9,4 | 14,9 | 53,8 s | 0,29 s | 0 | 49,8 s | 15 |
+| 13 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | oMLX | 8,06 GB | 7,6 | 58,0 | 69,1 s | 0,33 s | 2967 | 11,9 s | 15 |
+| 14 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | MLX-Skript (M1 Max) | 9,61 GB | 3,2 | 5,5 | 79,3 s | 79,33 s | 0 | 3,0 s | 3 |
 
 Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in der Zeit je Geschichte enthalten. Ein Strich bedeutet: Das Modell lag bei der Messung schon im Speicher.
 
@@ -32,9 +34,11 @@ Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in d
 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 97,2 | 97,7 | 96,9 | 97,2 | 97,2 | 94,1 – 97,8 |
 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 109,6 | 114,9 | 106,2 | 109,0 | 112,0 | 105,0 – 140,1 |
 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 104,3 | 104,2 | 102,1 | 101,3 | 104,8 | 97,7 – 122,8 |
+| [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | 116,8 | – | – | – | – | 116,8 – 116,8 |
 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 121,4 | 121,1 | 121,8 | 122,1 | 122,0 | 118,8 – 122,6 |
 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 14,9 | 14,9 | 14,9 | 14,9 | 14,9 | 14,8 – 15,0 |
 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 58,2 | 58,4 | 58,1 | 57,5 | 57,5 | 57,5 – 59,0 |
+| [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,5 | – | – | – | – | 3,6 – 6,0 |
 
 ## Wörter pro Sekunde je Sprache
 
@@ -49,9 +53,11 @@ Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in d
 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 59,4 | 75,4 | 55,1 | 60,3 | 67,8 |
 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 56,2 | 76,0 | 50,7 | 58,5 | 53,5 |
 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 37,4 | 38,2 | 27,0 | 31,3 | 53,5 |
+| [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | 36,6 | – | – | – | – |
 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 22,6 | 22,6 | 24,3 | 25,0 | 28,2 |
 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 9,4 | 11,9 | 8,6 | 9,1 | 10,5 |
 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 8,1 | 10,1 | 8,0 | 0,0 | 4,0 |
+| [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 3,2 | – | – | – | – |
 
 ## Anmerkungen
 

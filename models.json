@@ -100,5 +100,25 @@
     "hf_repo": "lmstudio-community/phi-4-GGUF",
     "estimated_size_formatted": "8.43 GB",
     "server": "LM Studio"
+  },
+  "flung-8b-MLX-8bit": {
+    "display_name": "Xylolabs/flung-8b-MLX-8bit",
+    "hf_repo": "Xylolabs/flung-8b-MLX-8bit",
+    "estimated_size_formatted": "9.61 GB",
+    "engine_type": "mlx",
+    "server": "MLX-Skript (M1 Max)"
+  },
+  "lmstudio-community--gemma-4-26b-a4b-it": {
+    "display_name": "lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)",
+    "hf_repo": "lmstudio-community/gemma-4-26B-A4B-it-GGUF",
+    "estimated_size_formatted": "16.76 GB",
+    "engine_type": "gguf",
+    "server": "LM Studio"
+  },
+  "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine": {
+    "display_name": "zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine",
+    "estimated_size_formatted": "27.39 GB",
+    "engine_type": "vlm",
+    "server": "LM Studio"
   }
 }

@@ -1,5 +1,7 @@
 {
   "fazit": [
+    "> **Nachtrag läuft:** Drei weitere Modelle werden gerade gemessen und stehen schon ohne Noten und mit unvollständigen Läufen in den Tabellen: FLUNG 8B (Textmodell von Black Forest Labs, lokal auf einem M1 Max), das gemma-4 31B „heretic“ und das gemma-4 26B als GGUF (beide über LM Studio).",
+    "",
     "Zwölf lokale Modelle (acht gemma-4-Varianten, Phi-4 und drei gpt-oss-20b-Varianten) haben dieselbe Kurzgeschichte in fünf Sprachen geschrieben, je dreimal. Gemessen wurde die Geschwindigkeit, benotet wurde die Sprache.",
     "",
     "## Ergebnis",
@@ -37,8 +39,8 @@
   },
   "nicht_startbar": "liegt als GGUF-Datei vor; oMLX führt nur MLX-Modelle aus und hat das Laden abgelehnt. Nicht getestet.",
   "ohne_daten": {
-    "gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine": "auf Wunsch ausgelassen. Es ist das langsamste Modell im Feld (in einem verworfenen Vorlauf über zwei Minuten je Geschichte); im endgültigen Durchgang wurde es nicht mehr gemessen.",
     "openai--gpt-oss-120b": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Über LM Studio scheiterte das Laden auch nach mehreren Versuchen („Engine protocol startup was aborted“). Nicht getestet.",
-    "phi-4": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Über LM Studio brach jede Antwort nach wenigen Sekunden ab (die Engine wurde mitten in der Antwort beendet). Nicht getestet."
+    "phi-4": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Über LM Studio brach jede Antwort nach wenigen Sekunden ab (die Engine wurde mitten in der Antwort beendet). Nicht getestet.",
+    "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine": "Die Messung über LM Studio läuft gerade."
   }
 }

@@ -1,0 +1,22 @@
+{
+ "model": "flung-8b-MLX-8bit",
+ "server_id": "flung-8b-MLX-8bit",
+ "runtime": "MLX-Skript",
+ "lang": "de",
+ "seed": 43,
+ "max_tokens": 4000,
+ "ttft_s": 52.16,
+ "total_s": 52.2,
+ "completion_tokens": 313,
+ "reasoning_tokens": 0,
+ "tok_per_s": 6.0,
+ "words": 167,
+ "finish": "stop",
+ "usage": {
+  "completion_tokens": 313
+ },
+ "nfe_per_block": 47.7,
+ "text": "Das Geheimnis der silbernen Taschenuhr\n\nIn einer tiefen Walden, die zwischen den alten Bälder fliegen, stand es sich ein einzigartiges Ort beannt: das Silbernen Taschenuhr. Der Ort war nicht nur für seine wunderbare Natur bekannt, sondern für einen tiefen Geheimnis, das nur diejenigen Besucher verstente.\n\nDer Silbernen Taschenuhr war ein Ort der mystischen Herren, die bereits in den vergangenen Jahren berührt waren. Es war bekannt, dass die Menschen hier einigen Fähigkeiten erhielten, die sie in den anderen Orten nicht finden konnten. Viele glaubten, dass man dort eine Wahrheit entdeckte, die es ermöglicht, die Tiefen des Inneres zu erkennen.\n\nDie Geheimnisse des Silbernen Taschenuhr waren abschließend und undrichtbar. Jiele Besucher dieses Ort wurden störte mit Gedanken und Geschichten, die sich aus der Vergangenheit zurückgührten. Die Wörter, die man hier hören konnten, waren oft zu laut, als sie nicht verständbar waren.\n\nDas Silbernen Taschenuhr war ein Ort, das nur diejenigen Besucher verstente. Und die, die es besuchten, konnten oft mit Erinnerungen vertragen, die sie sich nie mehr finden könnten.",
+ "reasoning": "",
+ "load_s": 3.0
+}

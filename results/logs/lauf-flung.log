@@ -1,0 +1,3 @@
+== flung-8b-MLX-8bit: geladen in 3.0s
+   de run1 | 3.6 tok/s | 85.7s | 309 tok | 173 Wörter | finish=stop
+   de run2 | 6.0 tok/s | 52.2s | 313 tok | 167 Wörter | finish=stop
