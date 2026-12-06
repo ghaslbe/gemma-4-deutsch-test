@@ -2,7 +2,8 @@
   "OpenAI-20B-MAO-uncensored-NEO-Q5_1": {
     "display_name": "DavidAU/OpenAI-20B-MAO-uncensored-NEO-Q5_1",
     "estimated_size_formatted": "14.82 GB",
-    "engine_type": "batched"
+    "engine_type": "batched",
+    "hf_repo": ""
   },
   "Phi-4-reasoning-plus-MLX-4bit": {
     "display_name": "lmstudio-community/Phi-4-reasoning-plus-MLX-4bit",

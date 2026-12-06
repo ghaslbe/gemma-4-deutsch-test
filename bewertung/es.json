@@ -144,6 +144,57 @@
       "weich": 3
     }
   },
+  "Phi-4-reasoning-plus-MLX-4bit": {
+    "note": 2.8,
+    "noten_laeufe": [
+      1.5,
+      1.0,
+      6.0
+    ],
+    "kurz": "1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,5 harte und 1,0 weiche Fehler; 1 von 3 Texten abgeschnitten",
+    "fehler": [
+      "„Diego desdoblo la carta“ – Fehlender Akzent in der Verbform des indefinido: «Diego desdobló la carta»."
+    ],
+    "weiche_fehler": [
+      "„una pequeña abertura en el costado del reloj se abrió lentamente“ – Redundanz mit demselben Wortstamm («abertura … se abrió»); besser «una pequeña tapa en el costado del reloj se abrió» oder «apareció una pequeña abertura».",
+      "„escrita en letra de su abuelo“ – Unidiomatische Präpositionalfügung; üblich ist «escrita con la letra de su abuelo» oder «de puño y letra de su abuelo»."
+    ],
+    "kommentare": [
+      "Korrektes, eher schlichtes Spanisch mit einem Akzentfehler und einer redundanten Formulierung.",
+      "Der vorhandene Teil ist korrektes, etwas konventionelles Spanisch mit nur einer unidiomatischen Fügung; der Text bricht mitten im Wort («detr») ab.",
+      "Kein sichtbarer Text: alle Token wurden fürs Nachdenken verbraucht."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 1,
+      "weich": 2
+    }
+  },
+  "gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned": {
+    "note": 1.2,
+    "noten_laeufe": [
+      1.5,
+      1.0,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 1,0 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„Lo más extraño era su peso; era inusualmente pesado“ – Störende Wiederholung desselben Wortstamms im selben Satz («peso … pesado»); besser «Lo más extraño era su peso, inusualmente grande» oder «pesaba mucho más de lo normal».",
+      "„es solo una cáscara; la verdadera magia residía“ – Tempusbruch innerhalb eines Satzes (Präsens «es» neben Imperfekt «residía»); einheitlich «es … reside» oder «era … residía».",
+      "„El mecanismo no era de los engranajes convencionales de latón o acero“ – Schiefe Konstruktion («no era de los engranajes»); idiomatisch «El mecanismo no tenía los engranajes convencionales de latón o acero» bzw. «no estaba hecho de los engranajes convencionales»."
+    ],
+    "kommentare": [
+      "Sehr sauberes, idiomatisches Spanisch ohne Normverstöße; nur eine Stammwiederholung und ein kleiner Tempusbruch.",
+      "Stilistisch gelungenes, natürliches Spanisch ohne Normverstöße; lediglich eine etwas schiefe Satzkonstruktion.",
+      "Fehlerfreies, flüssiges und stilistisch sicheres Spanisch auf muttersprachlichem Niveau."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 3
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.3,
     "noten_laeufe": [

@@ -5,13 +5,14 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
 | 1 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,3 | Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler | 86,7 | [Texte](geschichten/fr/gemma-4-26b-a4b-it-4bit.md) |
-| 2 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,7 | Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler | 77,5 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
-| 3 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,7 | Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler | 77,5 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-4bit.md) |
-| 4 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 1,7 | Je Geschichte im Schnitt 0,3 harte und 2,7 weiche Fehler | 60,3 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-MLX-8bit.md) |
-| 5 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 1,8 | Je Geschichte im Schnitt 0,7 harte und 2,7 weiche Fehler | 85,2 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
-| 6 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 2,7 harte und 1,7 weiche Fehler | 82,7 | [Texte](geschichten/fr/gemma-4-26b-a4b-it-mxfp4.md) |
-| 7 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | – |  | 25,0 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
-| 8 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | – |  | 0,0 | [Texte](geschichten/fr/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 2 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 1,5 | Je Geschichte im Schnitt 0,3 harte und 1,7 weiche Fehler | 25,0 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
+| 3 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,7 | Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler | 77,5 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
+| 4 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,7 | Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler | 77,5 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-4bit.md) |
+| 5 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 1,7 | Je Geschichte im Schnitt 0,3 harte und 2,7 weiche Fehler | 60,3 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-MLX-8bit.md) |
+| 6 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 1,8 | Je Geschichte im Schnitt 0,7 harte und 2,7 weiche Fehler | 85,2 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
+| 7 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 2,7 harte und 1,7 weiche Fehler | 82,7 | [Texte](geschichten/fr/gemma-4-26b-a4b-it-mxfp4.md) |
+| 8 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 4,8 | 2 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 1,0 harte und 5,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 0,0 | [Texte](geschichten/fr/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 9 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | – |  | 9,1 | [Texte](geschichten/fr/gemma-4-31B-it-MLX-8bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -33,6 +34,26 @@ Einzelnoten der Läufe: 1,0 / 1,5 / 1,5
 - „vivant par procuration les splendeurs“ – Störende Wiederholung im selben Satz («cette splendeur spectrale … les splendeurs d’un monde disparu»); eines ersetzen, z. B. «les fastes d’un monde disparu».
 - „La montre était redevenue un simple objet de métal froid“ – Wiederholung von «redevenir» in direkt benachbarten Sätzen («Le décor redevint … La montre était redevenue»); besser: «La montre n’était plus qu’un simple objet».
 - „ordre duquel il faisait, enfin, partie“ – Verunglückte Relativkonstruktion («un cercle de l’ordre duquel …» = «ein Kreis, zu dessen Ordnung er gehörte»); gemeint ist schlicht «un cercle dont il faisait, enfin, partie».
+
+## mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned – Note 1,5
+
+[mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) · [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md)
+
+Je Geschichte im Schnitt 0,3 harte und 1,7 weiche Fehler
+
+Einzelnoten der Läufe: 2,0 / 1,5 / 1,0
+
+**Harte Fehler (Auswahl)**
+
+- „la simple respiration d'un second“ – Falsches Genus/falsches Wort: «second» (maskulin) ist nicht die Zeiteinheit. Korrektur: «d’une seconde».
+
+**Weiche Fehler (Auswahl)**
+
+- „étuve de la pièce“ – Schiefe Fügung: «la chaleur de l’étuve de la pièce» liest sich, als gäbe es im Raum einen Dampfofen. Idiomatisch: «malgré la chaleur d’étuve de la pièce» / «malgré la chaleur d’étuve qui régnait dans la pièce».
+- „figée dans une immobilité sacrée“ – Störende Häufung in direkt benachbarten Sätzen («se figea … perle de cristal immobile … figée dans une immobilité»); eines ersetzen, z. B. «suspendue dans un calme sacré».
+- „lui tapait au nez“ – Unidiomatische Wendung; ein Geruch «monte au nez» / «prend à la gorge» / «piquait les narines», aber «taper au nez» gibt es so nicht.
+- „angle des yeux“ – Unidiomatisch: «sous l’angle des yeux» sagt man nicht; gemeint: «selon l’angle du regard» / «selon l’angle sous lequel on le regardait».
+- „le rire de gens“ – Schiefe Formulierung (Singular + artikelloses «gens»); idiomatisch: «des rires» oder «les rires des convives».
 
 ## lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit – Note 1,7
 
@@ -139,4 +160,24 @@ Einzelnoten der Läufe: 3,0 / 2,5 / 1,5
 - „révélant un petit carnet de cuir“ – Störende Wiederholung von «petit» im selben Satz («Un petit tiroir … un petit carnet»).
 - „En l'ouvrant, les mots de son grand-père apparurent“ – Falsch bezogenes Gérondif: Subjekt des Hauptsatzes («les mots») ist nicht das von «ouvrant». Besser: «Lorsqu’il l’ouvrit, les mots … apparurent».
 - „un battement de cœur sourd et menaçant“ – Störende Wiederholung im selben Satz («Les ombres s’étiraient, menaçantes … sourd et menaçant»); eines der beiden ersetzen, z. B. «sourd et oppressant».
+
+## lmstudio-community/Phi-4-reasoning-plus-MLX-4bit – Note 4,8
+
+[lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) · [Texte](geschichten/fr/Phi-4-reasoning-plus-MLX-4bit.md)
+
+2 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 1,0 harte und 5,0 weiche Fehler; 1 von 3 Texten abgeschnitten
+
+Einzelnoten der Läufe: 2,5 / 6,0 / 6,0
+
+**Harte Fehler (Auswahl)**
+
+- „Lu dans le journal“ – Fehlende Kongruenz: Das Partizip bezieht sich auf «l’histoire» (feminin). Korrektur: «Lue dans le journal, l’histoire …».
+
+**Weiche Fehler (Auswahl)**
+
+- „au lieu de la seule aiguille“ – Sinnfehler/schiefe Formulierung: Eine Uhr hat nicht «die eine Nadel»; gemeint: «au lieu des seules aiguilles et du mécanisme classique».
+- „En le faisant pivoter avec précaution, un compartiment secret“ – Falsch bezogenes Gérondif (nicht das Fach dreht den Riegel). Besser: «Lorsqu’il le fit pivoter avec précaution, un compartiment secret s’ouvrit».
+- „gravés à la main“ – Falsche Wortwahl: Striche auf einer Karte werden nicht «graviert». Korrektur: «tracés à la main».
+- „demeure, ses murs lézardés et ses vitres éteintes ne faisaient“ – Falsch bezogenes Partizip («Arrivé» meint Lucas, Subjekt sind aber die Mauern). Besser: «Lorsqu’il arriva devant l’imposante demeure, ses murs lézardés …».
+- „en révélant un passage secret“ – Störende Wiederholung von «révéler» in direkt benachbarten Sätzen («révélant une poignée … en révélant un passage», gleich darauf «révélait d’anciens objets»); besser: «dévoilant un passage secret».
 

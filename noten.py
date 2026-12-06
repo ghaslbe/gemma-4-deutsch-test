@@ -56,6 +56,10 @@ def main():
             else:
                 kurz = f"Je Geschichte im Schnitt {de(len(hart) / n)} harte und {de(len(weich) / n)} weiche Fehler"
                 cut = sum(1 for e in es if e.get("abgeschnitten"))
+                leer = sum(1 for e in es if e.get("leer"))
+                if leer:
+                    kurz = (f"{leer} von {n} Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt "
+                            f"{de(len(hart) / (n - leer))} harte und {de(len(weich) / (n - leer))} weiche Fehler")
                 if cut:
                     kurz += f"; {cut} von {n} Texten abgeschnitten"
             out[m] = {

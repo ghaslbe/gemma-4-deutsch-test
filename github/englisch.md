@@ -6,13 +6,13 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 |---|---|:---:|---|---:|---|
 | 1 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 1,2 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 110,8 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
 | 2 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 1,2 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 75,4 | [Texte](geschichten/en/gemma-4-26B-A4B-it-MLX-8bit.md) |
-| 3 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 104,1 | [Texte](geschichten/en/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
-| 4 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 105,3 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-4bit.md) |
-| 5 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,7 | Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler | 106,0 | [Texte](geschichten/en/gemma-4-26b-a4b-it-4bit.md) |
-| 6 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,0 | Je Geschichte im Schnitt 0,3 harte und 3,3 weiche Fehler | 106,2 | [Texte](geschichten/en/gemma-4-26b-a4b-it-mxfp4.md) |
-| 7 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | – |  | 22,6 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
-| 8 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | – |  | 11,9 | [Texte](geschichten/en/gemma-4-31B-it-MLX-8bit.md) |
-| 9 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | – |  | 10,1 | [Texte](geschichten/en/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 3 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 1,2 | Je Geschichte im Schnitt 0,0 harte und 0,7 weiche Fehler; 1 von 3 Texten abgeschnitten | 10,1 | [Texte](geschichten/en/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 4 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 104,1 | [Texte](geschichten/en/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
+| 5 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 105,3 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-4bit.md) |
+| 6 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,7 | Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler | 106,0 | [Texte](geschichten/en/gemma-4-26b-a4b-it-4bit.md) |
+| 7 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,0 | Je Geschichte im Schnitt 0,3 harte und 3,3 weiche Fehler | 106,2 | [Texte](geschichten/en/gemma-4-26b-a4b-it-mxfp4.md) |
+| 8 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 2,8 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,0 harte und 1,0 weiche Fehler | 22,6 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
+| 9 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | – |  | 11,9 | [Texte](geschichten/en/gemma-4-31B-it-MLX-8bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -45,6 +45,19 @@ Einzelnoten der Läufe: 1,0 / 1,5 / 1,0
 - „The sound of the rain on the roof stretched, slowing until each drop sounded like a heavy drumbeat.“ – Wortwiederholung ‚sound … sounded‘ im selben Satz; z. B. ‚until each drop fell like a heavy drumbeat‘.
 - „the fleeting instances that life usually steals away“ – Falsche Wortwahl: ‚instances‘ (Fälle, Beispiele) statt ‚instants‘ bzw. ‚moments‘ (Augenblicke).
 - „marveling at the statuesque humans“ – Falsche Wortwahl: ‚statuesque‘ bedeutet ‚groß und würdevoll-schön‘, nicht ‚zu Statuen erstarrt‘; gemeint ‚statue-like‘ / ‚frozen‘ (und eher ‚people‘ als ‚humans‘).
+
+## lmstudio-community/Phi-4-reasoning-plus-MLX-4bit – Note 1,2
+
+[lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) · [Texte](geschichten/en/Phi-4-reasoning-plus-MLX-4bit.md)
+
+Je Geschichte im Schnitt 0,0 harte und 0,7 weiche Fehler; 1 von 3 Texten abgeschnitten
+
+Einzelnoten der Läufe: 1,0 / 1,5 / 1,0
+
+**Weiche Fehler (Auswahl)**
+
+- „Noticeably, the watch’s hands could be set to specific positions.“ – Falsche Wortwahl beim Satzadverb: ‚Noticeably‘ (merklich) passt hier nicht; gemeint ‚Notably‘ bzw. ‚He noticed that the watch’s hands could be set …‘.
+- „the legacy of adventure was reborn—a secret legacy destined“ – Störende Wortwiederholung ‚legacy … legacy‘ im selben Satz; z. B. ‚—a secret inheritance destined …‘.
 
 ## lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit – Note 1,3
 
@@ -120,4 +133,17 @@ Einzelnoten der Läufe: 2,0 / 2,0 / 2,0
 - „The old man reached out“ – Sinnfehler: Der Großvater wird in dieser Szene ausdrücklich als ‚young and vigorous‘ bzw. ‚the young version‘ beschrieben; ‚The old man‘ widerspricht dem. Besser ‚The young man‘ / ‚He‘.
 - „the grandfather whispered“ – Unidiomatischer Artikel bei der Verwandtschaftsbezeichnung aus Sicht der Figur; richtig ‚his grandfather whispered‘.
 - „The light in the reflection flickered and died, leaving Elias staring at his own wide-eyed reflection“ – Störende Wortwiederholung ‚reflection … reflection‘ im selben Satz; z. B. ‚The light in the mirror image flickered and died …‘.
+
+## mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned – Note 2,8
+
+[mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) · [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md)
+
+1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,0 harte und 1,0 weiche Fehler
+
+Einzelnoten der Läufe: 1,0 / 1,5 / 6,0
+
+**Weiche Fehler (Auswahl)**
+
+- „He was a ghost moving through a world of statues.“ – Wortwiederholung: ‚moved through‘ steht bereits im direkt vorangehenden Satz (‚He moved through the frozen room‘); z. B. ‚He was a ghost in a world of statues.‘
+- „inside a heavy iron safe, turned the dial, and listened to the heavy bolt slide home“ – Störende Wortwiederholung ‚heavy … heavy‘ im selben Satz; eines streichen oder ersetzen (z. B. ‚the thick bolt‘).
 

@@ -5,15 +5,15 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
 | 1 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,8 | Je Geschichte im Schnitt 1,3 harte und 2,0 weiche Fehler | 84,0 | [Texte](geschichten/de/gemma-4-26b-a4b-it-4bit.md) |
-| 2 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 2,0 harte und 2,0 weiche Fehler | 84,6 | [Texte](geschichten/de/gemma-4-26b-a4b-it-mxfp4.md) |
-| 3 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 2,3 | Je Geschichte im Schnitt 2,0 harte und 1,7 weiche Fehler | 79,0 | [Texte](geschichten/de/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
-| 4 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 2,3 | Je Geschichte im Schnitt 2,0 harte und 1,7 weiche Fehler | 80,1 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-4bit.md) |
-| 5 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 2,5 | Je Geschichte im Schnitt 2,7 harte und 2,7 weiche Fehler | 59,4 | [Texte](geschichten/de/gemma-4-26B-A4B-it-MLX-8bit.md) |
-| 6 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 2,8 | Je Geschichte im Schnitt 2,0 harte und 5,0 weiche Fehler | 86,6 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
-| 7 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat | 25,8 | [Texte](geschichten/de/gemma-4-26b-a4b-mxfp4.md) |
-| 8 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | – |  | 22,6 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
-| 9 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | – |  | 9,4 | [Texte](geschichten/de/gemma-4-31B-it-MLX-8bit.md) |
-| 10 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | – |  | 8,1 | [Texte](geschichten/de/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 2 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 2,0 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 22,6 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
+| 3 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 2,0 harte und 2,0 weiche Fehler | 84,6 | [Texte](geschichten/de/gemma-4-26b-a4b-it-mxfp4.md) |
+| 4 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 2,3 | Je Geschichte im Schnitt 2,0 harte und 1,7 weiche Fehler | 79,0 | [Texte](geschichten/de/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
+| 5 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 2,3 | Je Geschichte im Schnitt 2,0 harte und 1,7 weiche Fehler | 80,1 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-4bit.md) |
+| 6 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 2,3 | Je Geschichte im Schnitt 1,7 harte und 3,0 weiche Fehler; 2 von 3 Texten abgeschnitten | 8,1 | [Texte](geschichten/de/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 7 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 2,5 | Je Geschichte im Schnitt 2,7 harte und 2,7 weiche Fehler | 59,4 | [Texte](geschichten/de/gemma-4-26B-A4B-it-MLX-8bit.md) |
+| 8 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 2,8 | Je Geschichte im Schnitt 2,0 harte und 5,0 weiche Fehler | 86,6 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
+| 9 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat | 25,8 | [Texte](geschichten/de/gemma-4-26b-a4b-mxfp4.md) |
+| 10 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | – |  | 9,4 | [Texte](geschichten/de/gemma-4-31B-it-MLX-8bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -40,6 +40,29 @@ Einzelnoten der Läufe: 2,5 / 1,5 / 1,5
 - „mit ungebrochener Geschwindigkeit“ – Falsche Kollokation; gemeint „mit ungebremster Geschwindigkeit“.
 - „Es war kein Verstehen, eher ein Gefühl von Erinnerung“ – Schiefer Bezug: Ein Flüstern ist kein „Verstehen“; gemeint etwa „Er verstand keine Worte, es war eher ein Gefühl von Erinnerung“.
 - „Ihr Gehäuse war so fein graviert, dass die feinen Linien“ – Störende Wiederholung „fein … feinen“ im selben Satz.
+
+## mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned – Note 2,0
+
+[mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) · [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md)
+
+Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler
+
+Einzelnoten der Läufe: 2,0 / 2,0 / 2,0
+
+**Harte Fehler (Auswahl)**
+
+- „die ihn den Atem raubte“ – Falscher Kasus: „die ihm den Atem raubte“.
+- „Jahrzehnte lang“ – Rechtschreibung: ohne Attribut zusammen, „jahrzehntelang“.
+- „schien das Licht der Lampe merkwürdig an ihrem Gehäuse zu brechen“ – Fehlendes Reflexivpronomen: Licht „bricht sich“ an etwas, also „sich … zu brechen“.
+
+**Weiche Fehler (Auswahl)**
+
+- „Neugierig, fast unwissend, drückte er“ – Falsche Wortwahl: gemeint ist wohl „fast unbewusst“ bzw. „fast ahnungslos“.
+- „Dann tat der junge Mann etwas, das Elias nicht wusste“ – Schiefe Konstruktion: Man „weiß“ keine Handlung; gemeint „etwas, wovon Elias nichts gewusst hatte“ bzw. „was Elias nicht kannte“.
+- „Dachfenster des Dachbodens“ – Störende Doppelung „Dach…/Dach…“; „das Dachfenster“ genügt.
+- „Elias fuhr mit dem Daumen über das kühle Metall“ – Widerspruch: Unmittelbar zuvor fühlte sich das Metall „ungewöhnlich warm“ an.
+- „Das Zifferblatt war kein gewöhnliches Weiß“ – Schiefe Formulierung; gemeint „Das Zifferblatt war nicht einfach weiß“ bzw. „hatte kein gewöhnliches Weiß“.
+- „die silberne Uhr fest in seiner Hand gepresst“ – Schiefe Konstruktion: „fest in die Hand gepresst“ oder „fest in seiner Hand“ / „fest umklammert“.
 
 ## mlx-community/gemma-4-26b-a4b-it-mxfp4 – Note 2,3
 
@@ -118,6 +141,31 @@ Einzelnoten der Läufe: 1,5 / 3,0 / 2,5
 - „verholzten Möbelstücken“ – Falsche Wortwahl: „verholzt“ ist ein botanischer Begriff; gemeint etwa „wurmstichigen/morschen Möbelstücken“.
 - „Der Staub in der Luft erstarrte plötzlich und blieb wie Diamanten in der Luft stehen“ – Störende Wiederholung von „in der Luft“ im selben Satz.
 - „Julian nahm einen mutigen Schritt nach vorne“ – Anglizismus („took a step“); deutsch „machte/tat einen mutigen Schritt“.
+
+## lmstudio-community/Phi-4-reasoning-plus-MLX-4bit – Note 2,3
+
+[lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) · [Texte](geschichten/de/Phi-4-reasoning-plus-MLX-4bit.md)
+
+Je Geschichte im Schnitt 1,7 harte und 3,0 weiche Fehler; 2 von 3 Texten abgeschnitten
+
+Einzelnoten der Läufe: 2,0 / 3,0 / 2,0
+
+**Harte Fehler (Auswahl)**
+
+- „des bayrischen Waldes“ – Eigenname falsch geschrieben: „des Bayerischen Waldes“.
+- „gelang es ihm schließlich: ein kleiner Schlitz öffnete sich“ – Rechtschreibung: Nach Doppelpunkt wird ein vollständiger Satz großgeschrieben, also „Ein kleiner Schlitz …“.
+- „schlagen ließ: einen funkelnden Edelstein“ – Falscher Kasus: Die Apposition bezieht sich auf „Inhalt“ (Nominativ), also „ein funkelnder Edelstein“.
+- „den Legenden zufolge der“ – Fehlendes bzw. falsches Relativpronomen: „der Legenden zufolge der … war“ bzw. „der den Legenden zufolge der … war“.
+- „doch alle wussten: in dieser Uhr verbarg sich ein Geheimnis“ – Rechtschreibung: Nach Doppelpunkt wird ein vollständiger Satz großgeschrieben, also „In dieser Uhr …“ (derselbe Fehler noch bei „ein sanftes Leuchten umgab“ und „ein verrückter Uhrmacher hatte“).
+
+**Weiche Fehler (Auswahl)**
+
+- „Mann namens Herr Kranz“ – Schief: Nach „namens“ steht der bloße Name, also „ein Mann namens Kranz“ oder „der Inhaber, Herr Kranz“.
+- „doch ein inneres Gefühl zog ihn unwiderstehlich an“ – Schiefe Wendung: Nicht das Gefühl zieht ihn an, sondern die Uhr; gemeint etwa „doch etwas zog ihn unwiderstehlich zu der Uhr hin“.
+- „Er ging in den Dachboden“ – Falsche Präposition: „auf den Dachboden“.
+- „zu einem verborgenen Versteck“ – Pleonasmus: Ein Versteck ist per se verborgen; besser „zu einem Versteck“ oder „zu einem geheimen Raum“.
+- „sollte dieser Brief deine Augen erblicken“ – Sinnfehler: Subjekt und Objekt vertauscht; gemeint „sollten deine Augen diesen Brief erblicken“.
+- „kehrte Maximilian zurück ins Leben, bereit, das Erbe seines Urgroßvaters anzunehmen und das Herrenhaus wieder zum Leben zu erwecken“ – Störende Wiederholung von „Leben“ im selben Satz; „zurück ins Leben kehren“ ist zudem schief, da er nicht tot war.
 
 ## lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit – Note 2,5
 

@@ -152,6 +152,64 @@
       "weich": 4
     }
   },
+  "Phi-4-reasoning-plus-MLX-4bit": {
+    "note": 4.8,
+    "noten_laeufe": [
+      2.5,
+      6.0,
+      6.0
+    ],
+    "kurz": "2 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 1,0 harte und 5,0 weiche Fehler; 1 von 3 Texten abgeschnitten",
+    "fehler": [
+      "„Lu dans le journal“ – Fehlende Kongruenz: Das Partizip bezieht sich auf «l’histoire» (feminin). Korrektur: «Lue dans le journal, l’histoire …»."
+    ],
+    "weiche_fehler": [
+      "„au lieu de la seule aiguille“ – Sinnfehler/schiefe Formulierung: Eine Uhr hat nicht «die eine Nadel»; gemeint: «au lieu des seules aiguilles et du mécanisme classique».",
+      "„En le faisant pivoter avec précaution, un compartiment secret“ – Falsch bezogenes Gérondif (nicht das Fach dreht den Riegel). Besser: «Lorsqu’il le fit pivoter avec précaution, un compartiment secret s’ouvrit».",
+      "„gravés à la main“ – Falsche Wortwahl: Striche auf einer Karte werden nicht «graviert». Korrektur: «tracés à la main».",
+      "„demeure, ses murs lézardés et ses vitres éteintes ne faisaient“ – Falsch bezogenes Partizip («Arrivé» meint Lucas, Subjekt sind aber die Mauern). Besser: «Lorsqu’il arriva devant l’imposante demeure, ses murs lézardés …».",
+      "„en révélant un passage secret“ – Störende Wiederholung von «révéler» in direkt benachbarten Sätzen («révélant une poignée … en révélant un passage», gleich darauf «révélait d’anciens objets»); besser: «dévoilant un passage secret»."
+    ],
+    "kommentare": [
+      "Verständliches, weitgehend korrektes Französisch, aber syntaktisch hölzern (falsch bezogene Partizipialkonstruktionen, Wiederholungen); der Text bricht mitten im Satz ab.",
+      "Kein sichtbarer Text: alle Token wurden fürs Nachdenken verbraucht.",
+      "Kein sichtbarer Text: alle Token wurden fürs Nachdenken verbraucht."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 1,
+      "weich": 5
+    }
+  },
+  "gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned": {
+    "note": 1.5,
+    "noten_laeufe": [
+      2.0,
+      1.5,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,3 harte und 1,7 weiche Fehler",
+    "fehler": [
+      "„la simple respiration d'un second“ – Falsches Genus/falsches Wort: «second» (maskulin) ist nicht die Zeiteinheit. Korrektur: «d’une seconde»."
+    ],
+    "weiche_fehler": [
+      "„étuve de la pièce“ – Schiefe Fügung: «la chaleur de l’étuve de la pièce» liest sich, als gäbe es im Raum einen Dampfofen. Idiomatisch: «malgré la chaleur d’étuve de la pièce» / «malgré la chaleur d’étuve qui régnait dans la pièce».",
+      "„figée dans une immobilité sacrée“ – Störende Häufung in direkt benachbarten Sätzen («se figea … perle de cristal immobile … figée dans une immobilité»); eines ersetzen, z. B. «suspendue dans un calme sacré».",
+      "„lui tapait au nez“ – Unidiomatische Wendung; ein Geruch «monte au nez» / «prend à la gorge» / «piquait les narines», aber «taper au nez» gibt es so nicht.",
+      "„angle des yeux“ – Unidiomatisch: «sous l’angle des yeux» sagt man nicht; gemeint: «selon l’angle du regard» / «selon l’angle sous lequel on le regardait».",
+      "„le rire de gens“ – Schiefe Formulierung (Singular + artikelloses «gens»); idiomatisch: «des rires» oder «les rires des convives»."
+    ],
+    "kommentare": [
+      "Sehr flüssiges, gepflegtes Französisch mit einem klaren Genus-/Wortfehler und kleinen stilistisch-idiomatischen Unsauberkeiten.",
+      "Grammatisch fehlerfreies, flüssiges Französisch mit drei unidiomatischen Wendungen.",
+      "Durchgehend korrektes, idiomatisches und stilsicheres Französisch ohne sicher anzustreichende Stelle."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 1,
+      "weich": 5
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.7,
     "noten_laeufe": [

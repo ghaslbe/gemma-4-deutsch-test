@@ -152,6 +152,64 @@
       "weich": 6
     }
   },
+  "Phi-4-reasoning-plus-MLX-4bit": {
+    "note": 1.7,
+    "noten_laeufe": [
+      1.5,
+      2.0,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler; 1 von 3 Texten abgeschnitten",
+    "fehler": [
+      "„un’intaglio raffinato“ – Falscher Apostroph vor maskulinem Substantiv; korrekt «un intaglio raffinato».",
+      "„Ricerca portò alla scoperta“ – Fehlender Artikel am Satzanfang; korrekt «La ricerca portò alla scoperta» (bzw. «La sua ricerca»)."
+    ],
+    "weiche_fehler": [
+      "„lo scorse subito come“ – Falsche Wortwahl: «scorgere» (erblicken) passt nicht zu «come un'opera d'arte»; gemeint «lo riconobbe subito come un'opera d'arte».",
+      "„mentre rivedeva gli scaffali polverosi“ – Falsche Wortwahl: «rivedere» (wiedersehen/überarbeiten) statt «passava in rassegna / riordinava / frugava tra gli scaffali».",
+      "„la sua mano inciampò su una piccola manopola“ – Schiefe Kollokation: Eine Hand «stolpert» nicht; idiomatisch «la sua mano urtò / sfiorò» bzw. «si imbatté in»; zudem Wiederholung «piccolo … piccola» im selben Satz.",
+      "„decise di investigare ulteriormente“ – Calque von «investigate further» mit schiefem Bezug (Relativsatz «un bordo che … decise di investigare»); idiomatisch «che decise di esaminare più a fondo».",
+      "„indirizzo era rivolto a chiunque“ – Falsche Wortwahl: Eine Adresse ist nicht «gerichtet»; gemeint «La lettera era indirizzata a chiunque …».",
+      "„Intrappolato tra curiosità e rispetto“ – Schiefe Kollokation (Calque von «caught/torn between»); idiomatisch «Combattuto tra curiosità e rispetto»."
+    ],
+    "kommentare": [
+      "Der vorhandene Teil ist ordentliches Italienisch mit einem Apostrophfehler und einer schiefen Verbwahl; der Text bricht mitten im Wort ab.",
+      "Korrektes, etwas hölzernes Italienisch mit einem fehlenden Artikel und einigen unpräzisen Verben.",
+      "Grammatisch fehlerfrei, aber stellenweise übersetzt klingend mit mehreren unidiomatischen Wendungen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 2,
+      "weich": 6
+    }
+  },
+  "gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned": {
+    "note": 1.3,
+    "noten_laeufe": [
+      1.0,
+      1.5,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,7 harte und 0,7 weiche Fehler",
+    "fehler": [
+      "„consegnatagliela“ – Überzähliges Objektpronomen am Partizip, das sich bereits auf «scatolina» bezieht; korrekt «consegnatagli con un sussurro».",
+      "„le lancelle immobili“ – Tippfehler/nicht existierendes Wort; korrekt «le lancette immobili»."
+    ],
+    "weiche_fehler": [
+      "„attico della villa dei Valeri“ – Falscher Freund von engl. «attic»: «attico» ist eine Penthouse-Wohnung; gemeint «soffitta» (ebenso am Schluss «uscì dall'attico»).",
+      "„Il soffitto polveroso della soffitta“ – Störender Gleichklang/Wortwiederholung «soffitto … soffitta» unmittelbar nebeneinander; besser «Il tetto polveroso sopra di lui» o. Ä."
+    ],
+    "kommentare": [
+      "Sehr gutes, stilsicheres Italienisch; einzig «attico» für Dachboden ist ein klarer Anglizismus.",
+      "Sehr flüssiges, idiomatisches Italienisch mit einem einzigen grammatischen Ausrutscher.",
+      "Sauberes, natürlich klingendes Italienisch mit einem Tippfehler und einer unschönen Wiederholung."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 2,
+      "weich": 2
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.8,
     "noten_laeufe": [

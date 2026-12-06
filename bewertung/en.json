@@ -138,6 +138,54 @@
       "weich": 4
     }
   },
+  "gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned": {
+    "note": 2.8,
+    "noten_laeufe": [
+      1.0,
+      1.5,
+      6.0
+    ],
+    "kurz": "1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,0 harte und 1,0 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„He was a ghost moving through a world of statues.“ – Wortwiederholung: ‚moved through‘ steht bereits im direkt vorangehenden Satz (‚He moved through the frozen room‘); z. B. ‚He was a ghost in a world of statues.‘",
+      "„inside a heavy iron safe, turned the dial, and listened to the heavy bolt slide home“ – Störende Wortwiederholung ‚heavy … heavy‘ im selben Satz; eines streichen oder ersetzen (z. B. ‚the thick bolt‘)."
+    ],
+    "kommentare": [
+      "Sehr sicheres, stilistisch sauberes Englisch ohne eindeutige Fehler.",
+      "Grammatisch fehlerfreies, idiomatisches Englisch mit zwei kleinen Wortdopplungen.",
+      "Kein sichtbarer Text: alle Token wurden fürs Nachdenken verbraucht."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 2
+    }
+  },
+  "Phi-4-reasoning-plus-MLX-4bit": {
+    "note": 1.2,
+    "noten_laeufe": [
+      1.0,
+      1.5,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 0,7 weiche Fehler; 1 von 3 Texten abgeschnitten",
+    "fehler": [],
+    "weiche_fehler": [
+      "„Noticeably, the watch’s hands could be set to specific positions.“ – Falsche Wortwahl beim Satzadverb: ‚Noticeably‘ (merklich) passt hier nicht; gemeint ‚Notably‘ bzw. ‚He noticed that the watch’s hands could be set …‘.",
+      "„the legacy of adventure was reborn—a secret legacy destined“ – Störende Wortwiederholung ‚legacy … legacy‘ im selben Satz; z. B. ‚—a secret inheritance destined …‘."
+    ],
+    "kommentare": [
+      "Sprachlich einwandfreies, glattes Englisch ohne sicher anzustreichende Stellen.",
+      "Korrektes, flüssiges Englisch mit einem unpassenden Satzadverb und einer Wortdopplung.",
+      "Der vorhandene Text ist sprachlich fehlerfrei und idiomatisch, bricht aber nach ‚Intriguing‘ mitten im Satz ab."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 2
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.3,
     "noten_laeufe": [

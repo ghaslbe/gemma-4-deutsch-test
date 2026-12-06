@@ -1,0 +1,48 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "escrita en letra de su abuelo", "problem": "Unidiomatische Präpositionalfügung; üblich ist «escrita con la letra de su abuelo» oder «de puño y letra de su abuelo»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": true,
+    "kommentar": "Der vorhandene Teil ist korrektes, etwas konventionelles Spanisch mit nur einer unidiomatischen Fügung; der Text bricht mitten im Wort («detr») ab."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Lo más extraño era su peso; era inusualmente pesado", "problem": "Störende Wiederholung desselben Wortstamms im selben Satz («peso … pesado»); besser «Lo más extraño era su peso, inusualmente grande» oder «pesaba mucho más de lo normal»."},
+      {"zitat": "es solo una cáscara; la verdadera magia residía", "problem": "Tempusbruch innerhalb eines Satzes (Präsens «es» neben Imperfekt «residía»); einheitlich «es … reside» oder «era … residía»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches Spanisch ohne Normverstöße; nur eine Stammwiederholung und ein kleiner Tempusbruch."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, flüssiges und stilistisch sicheres Spanisch auf muttersprachlichem Niveau."
+  },
+  "T04": {
+    "hart": [
+      {"zitat": "Diego desdoblo la carta", "problem": "Fehlender Akzent in der Verbform des indefinido: «Diego desdobló la carta»."}
+    ],
+    "weich": [
+      {"zitat": "una pequeña abertura en el costado del reloj se abrió lentamente", "problem": "Redundanz mit demselben Wortstamm («abertura … se abrió»); besser «una pequeña tapa en el costado del reloj se abrió» oder «apareció una pequeña abertura»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Korrektes, eher schlichtes Spanisch mit einem Akzentfehler und einer redundanten Formulierung."
+  },
+  "T05": {
+    "hart": [],
+    "weich": [
+      {"zitat": "El mecanismo no era de los engranajes convencionales de latón o acero", "problem": "Schiefe Konstruktion («no era de los engranajes»); idiomatisch «El mecanismo no tenía los engranajes convencionales de latón o acero» bzw. «no estaba hecho de los engranajes convencionales»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilistisch gelungenes, natürliches Spanisch ohne Normverstöße; lediglich eine etwas schiefe Satzkonstruktion."
+  }
+}

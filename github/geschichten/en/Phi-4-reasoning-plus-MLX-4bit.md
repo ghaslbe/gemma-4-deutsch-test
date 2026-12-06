@@ -2,7 +2,7 @@
 
 Hugging Face: [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) · Größe: 8,06 GB · Name auf dem Server: `Phi-4-reasoning-plus-MLX-4bit`
 
-Note Englisch: **–**
+Note Englisch: **1,2**
 
 ## Lauf 1
 

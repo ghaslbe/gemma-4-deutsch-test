@@ -173,6 +173,72 @@
       "weich": 6
     }
   },
+  "Phi-4-reasoning-plus-MLX-4bit": {
+    "note": 2.3,
+    "noten_laeufe": [
+      2.0,
+      3.0,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,7 harte und 3,0 weiche Fehler; 2 von 3 Texten abgeschnitten",
+    "fehler": [
+      "„des bayrischen Waldes“ – Eigenname falsch geschrieben: „des Bayerischen Waldes“.",
+      "„gelang es ihm schließlich: ein kleiner Schlitz öffnete sich“ – Rechtschreibung: Nach Doppelpunkt wird ein vollständiger Satz großgeschrieben, also „Ein kleiner Schlitz …“.",
+      "„schlagen ließ: einen funkelnden Edelstein“ – Falscher Kasus: Die Apposition bezieht sich auf „Inhalt“ (Nominativ), also „ein funkelnder Edelstein“.",
+      "„den Legenden zufolge der“ – Fehlendes bzw. falsches Relativpronomen: „der Legenden zufolge der … war“ bzw. „der den Legenden zufolge der … war“.",
+      "„doch alle wussten: in dieser Uhr verbarg sich ein Geheimnis“ – Rechtschreibung: Nach Doppelpunkt wird ein vollständiger Satz großgeschrieben, also „In dieser Uhr …“ (derselbe Fehler noch bei „ein sanftes Leuchten umgab“ und „ein verrückter Uhrmacher hatte“)."
+    ],
+    "weiche_fehler": [
+      "„Mann namens Herr Kranz“ – Schief: Nach „namens“ steht der bloße Name, also „ein Mann namens Kranz“ oder „der Inhaber, Herr Kranz“.",
+      "„doch ein inneres Gefühl zog ihn unwiderstehlich an“ – Schiefe Wendung: Nicht das Gefühl zieht ihn an, sondern die Uhr; gemeint etwa „doch etwas zog ihn unwiderstehlich zu der Uhr hin“.",
+      "„Er ging in den Dachboden“ – Falsche Präposition: „auf den Dachboden“.",
+      "„zu einem verborgenen Versteck“ – Pleonasmus: Ein Versteck ist per se verborgen; besser „zu einem Versteck“ oder „zu einem geheimen Raum“.",
+      "„sollte dieser Brief deine Augen erblicken“ – Sinnfehler: Subjekt und Objekt vertauscht; gemeint „sollten deine Augen diesen Brief erblicken“.",
+      "„kehrte Maximilian zurück ins Leben, bereit, das Erbe seines Urgroßvaters anzunehmen und das Herrenhaus wieder zum Leben zu erwecken“ – Störende Wiederholung von „Leben“ im selben Satz; „zurück ins Leben kehren“ ist zudem schief, da er nicht tot war."
+    ],
+    "kommentare": [
+      "Grammatisch fehlerfreies, schlichtes Deutsch mit einigen kleineren unidiomatischen Stellen; der Text endet mitten im Satz.",
+      "Flüssig lesbar, aber mit einem deutlich verunglückten Satz (Kasus und Relativpronomen) sowie einigen Rechtschreib- und Wortwahlfehlern.",
+      "Grammatisch weitgehend korrektes, etwas steifes Deutsch mit wiederholter Kleinschreibung nach Doppelpunkt; der Text bricht mitten im Wort ab."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 5,
+      "weich": 9
+    }
+  },
+  "gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned": {
+    "note": 2.0,
+    "noten_laeufe": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler",
+    "fehler": [
+      "„die ihn den Atem raubte“ – Falscher Kasus: „die ihm den Atem raubte“.",
+      "„Jahrzehnte lang“ – Rechtschreibung: ohne Attribut zusammen, „jahrzehntelang“.",
+      "„schien das Licht der Lampe merkwürdig an ihrem Gehäuse zu brechen“ – Fehlendes Reflexivpronomen: Licht „bricht sich“ an etwas, also „sich … zu brechen“."
+    ],
+    "weiche_fehler": [
+      "„Neugierig, fast unwissend, drückte er“ – Falsche Wortwahl: gemeint ist wohl „fast unbewusst“ bzw. „fast ahnungslos“.",
+      "„Dann tat der junge Mann etwas, das Elias nicht wusste“ – Schiefe Konstruktion: Man „weiß“ keine Handlung; gemeint „etwas, wovon Elias nichts gewusst hatte“ bzw. „was Elias nicht kannte“.",
+      "„Dachfenster des Dachbodens“ – Störende Doppelung „Dach…/Dach…“; „das Dachfenster“ genügt.",
+      "„Elias fuhr mit dem Daumen über das kühle Metall“ – Widerspruch: Unmittelbar zuvor fühlte sich das Metall „ungewöhnlich warm“ an.",
+      "„Das Zifferblatt war kein gewöhnliches Weiß“ – Schiefe Formulierung; gemeint „Das Zifferblatt war nicht einfach weiß“ bzw. „hatte kein gewöhnliches Weiß“.",
+      "„die silberne Uhr fest in seiner Hand gepresst“ – Schiefe Konstruktion: „fest in die Hand gepresst“ oder „fest in seiner Hand“ / „fest umklammert“."
+    ],
+    "kommentare": [
+      "Flüssiges, überwiegend idiomatisches Deutsch mit einem klaren Kasusfehler und zwei schiefen Formulierungen.",
+      "Sehr sauberes, idiomatisches Deutsch mit nur zwei kleinen formalen Ausrutschern.",
+      "Grammatisch sauberes, gut lesbares Deutsch, jedoch mit mehreren inhaltlich-sprachlichen Unstimmigkeiten und Redundanzen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 3,
+      "weich": 7
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 2.3,
     "noten_laeufe": [

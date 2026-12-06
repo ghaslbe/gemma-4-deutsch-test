@@ -1,0 +1,43 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich einwandfreies, glattes Englisch ohne sicher anzustreichende Stellen."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": true,
+    "kommentar": "Der vorhandene Text ist sprachlich fehlerfrei und idiomatisch, bricht aber nach ‚Intriguing‘ mitten im Satz ab."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sicheres, stilistisch sauberes Englisch ohne eindeutige Fehler."
+  },
+  "T04": {
+    "hart": [],
+    "weich": [
+      {"zitat": "He was a ghost moving through a world of statues.", "problem": "Wortwiederholung: ‚moved through‘ steht bereits im direkt vorangehenden Satz (‚He moved through the frozen room‘); z. B. ‚He was a ghost in a world of statues.‘"},
+      {"zitat": "inside a heavy iron safe, turned the dial, and listened to the heavy bolt slide home", "problem": "Störende Wortwiederholung ‚heavy … heavy‘ im selben Satz; eines streichen oder ersetzen (z. B. ‚the thick bolt‘)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfreies, idiomatisches Englisch mit zwei kleinen Wortdopplungen."
+  },
+  "T05": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Noticeably, the watch’s hands could be set to specific positions.", "problem": "Falsche Wortwahl beim Satzadverb: ‚Noticeably‘ (merklich) passt hier nicht; gemeint ‚Notably‘ bzw. ‚He noticed that the watch’s hands could be set …‘."},
+      {"zitat": "the legacy of adventure was reborn—a secret legacy destined", "problem": "Störende Wortwiederholung ‚legacy … legacy‘ im selben Satz; z. B. ‚—a secret inheritance destined …‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Korrektes, flüssiges Englisch mit einem unpassenden Satzadverb und einer Wortdopplung."
+  }
+}

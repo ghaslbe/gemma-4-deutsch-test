@@ -1,0 +1,77 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "doch alle wussten: in dieser Uhr verbarg sich ein Geheimnis", "problem": "Rechtschreibung: Nach Doppelpunkt wird ein vollständiger Satz großgeschrieben, also „In dieser Uhr …“ (derselbe Fehler noch bei „ein sanftes Leuchten umgab“ und „ein verrückter Uhrmacher hatte“)."}
+    ],
+    "weich": [
+      {"zitat": "Die mysteriösen Symbole im inneren Papier", "problem": "Schiefe Formulierung; gemeint „auf dem Papier im Inneren (der Uhr)“."},
+      {"zitat": "Auf halb zwölf etwa erfolgte eine auffällige Reaktion", "problem": "Falsche Präposition und steifer Ausdruck; idiomatisch „Bei halb zwölf etwa zeigte sich eine auffällige Reaktion“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": true,
+    "kommentar": "Grammatisch weitgehend korrektes, etwas steifes Deutsch mit wiederholter Kleinschreibung nach Doppelpunkt; der Text bricht mitten im Wort ab."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Mann namens Herr Kranz", "problem": "Schief: Nach „namens“ steht der bloße Name, also „ein Mann namens Kranz“ oder „der Inhaber, Herr Kranz“."},
+      {"zitat": "doch ein inneres Gefühl zog ihn unwiderstehlich an", "problem": "Schiefe Wendung: Nicht das Gefühl zieht ihn an, sondern die Uhr; gemeint etwa „doch etwas zog ihn unwiderstehlich zu der Uhr hin“."},
+      {"zitat": "Er ging in den Dachboden", "problem": "Falsche Präposition: „auf den Dachboden“."},
+      {"zitat": "zu einem verborgenen Versteck", "problem": "Pleonasmus: Ein Versteck ist per se verborgen; besser „zu einem Versteck“ oder „zu einem geheimen Raum“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": true,
+    "kommentar": "Grammatisch fehlerfreies, schlichtes Deutsch mit einigen kleineren unidiomatischen Stellen; der Text endet mitten im Satz."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "des bayrischen Waldes", "problem": "Eigenname falsch geschrieben: „des Bayerischen Waldes“."},
+      {"zitat": "gelang es ihm schließlich: ein kleiner Schlitz öffnete sich", "problem": "Rechtschreibung: Nach Doppelpunkt wird ein vollständiger Satz großgeschrieben, also „Ein kleiner Schlitz …“."},
+      {"zitat": "schlagen ließ: einen funkelnden Edelstein", "problem": "Falscher Kasus: Die Apposition bezieht sich auf „Inhalt“ (Nominativ), also „ein funkelnder Edelstein“."},
+      {"zitat": "den Legenden zufolge der", "problem": "Fehlendes bzw. falsches Relativpronomen: „der Legenden zufolge der … war“ bzw. „der den Legenden zufolge der … war“."}
+    ],
+    "weich": [
+      {"zitat": "sollte dieser Brief deine Augen erblicken", "problem": "Sinnfehler: Subjekt und Objekt vertauscht; gemeint „sollten deine Augen diesen Brief erblicken“."},
+      {"zitat": "kehrte Maximilian zurück ins Leben, bereit, das Erbe seines Urgroßvaters anzunehmen und das Herrenhaus wieder zum Leben zu erwecken", "problem": "Störende Wiederholung von „Leben“ im selben Satz; „zurück ins Leben kehren“ ist zudem schief, da er nicht tot war."},
+      {"zitat": "nicht nur ein veraltetes Rätsel", "problem": "Falsche Wortwahl: „veraltet“ heißt überholt; gemeint „ein altes Rätsel“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssig lesbar, aber mit einem deutlich verunglückten Satz (Kasus und Relativpronomen) sowie einigen Rechtschreib- und Wortwahlfehlern."
+  },
+  "T04": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Dachfenster des Dachbodens", "problem": "Störende Doppelung „Dach…/Dach…“; „das Dachfenster“ genügt."},
+      {"zitat": "Elias fuhr mit dem Daumen über das kühle Metall", "problem": "Widerspruch: Unmittelbar zuvor fühlte sich das Metall „ungewöhnlich warm“ an."},
+      {"zitat": "Das Zifferblatt war kein gewöhnliches Weiß", "problem": "Schiefe Formulierung; gemeint „Das Zifferblatt war nicht einfach weiß“ bzw. „hatte kein gewöhnliches Weiß“."},
+      {"zitat": "die silberne Uhr fest in seiner Hand gepresst", "problem": "Schiefe Konstruktion: „fest in die Hand gepresst“ oder „fest in seiner Hand“ / „fest umklammert“."},
+      {"zitat": "keine gewöhnliche Armbanduhr", "problem": "Sinnfehler: Es handelt sich um eine Taschenuhr, nicht um eine Armbanduhr."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch sauberes, gut lesbares Deutsch, jedoch mit mehreren inhaltlich-sprachlichen Unstimmigkeiten und Redundanzen."
+  },
+  "T05": {
+    "hart": [
+      {"zitat": "Jahrzehnte lang", "problem": "Rechtschreibung: ohne Attribut zusammen, „jahrzehntelang“."},
+      {"zitat": "schien das Licht der Lampe merkwürdig an ihrem Gehäuse zu brechen", "problem": "Fehlendes Reflexivpronomen: Licht „bricht sich“ an etwas, also „sich … zu brechen“."}
+    ],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches Deutsch mit nur zwei kleinen formalen Ausrutschern."
+  },
+  "T06": {
+    "hart": [
+      {"zitat": "die ihn den Atem raubte", "problem": "Falscher Kasus: „die ihm den Atem raubte“."}
+    ],
+    "weich": [
+      {"zitat": "Neugierig, fast unwissend, drückte er", "problem": "Falsche Wortwahl: gemeint ist wohl „fast unbewusst“ bzw. „fast ahnungslos“."},
+      {"zitat": "Dann tat der junge Mann etwas, das Elias nicht wusste", "problem": "Schiefe Konstruktion: Man „weiß“ keine Handlung; gemeint „etwas, wovon Elias nichts gewusst hatte“ bzw. „was Elias nicht kannte“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssiges, überwiegend idiomatisches Deutsch mit einem klaren Kasusfehler und zwei schiefen Formulierungen."
+  }
+}

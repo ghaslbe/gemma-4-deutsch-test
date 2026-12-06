@@ -5,14 +5,14 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
 | 1 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,7 weiche Fehler | 55,1 | [Texte](geschichten/it/gemma-4-26B-A4B-it-MLX-8bit.md) |
-| 2 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 1,7 | Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler | 82,6 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
-| 3 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 1,7 weiche Fehler | 76,8 | [Texte](geschichten/it/gemma-4-26b-a4b-it-mxfp4.md) |
-| 4 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 77,8 | [Texte](geschichten/it/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
-| 5 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 77,8 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-4bit.md) |
-| 6 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 2,0 | Je Geschichte im Schnitt 1,3 harte und 1,7 weiche Fehler | 80,6 | [Texte](geschichten/it/gemma-4-26b-a4b-it-4bit.md) |
-| 7 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | – |  | 24,3 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
-| 8 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | – |  | 8,5 | [Texte](geschichten/it/gemma-4-31B-it-MLX-8bit.md) |
-| 9 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | – |  | 8,0 | [Texte](geschichten/it/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 2 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 1,3 | Je Geschichte im Schnitt 0,7 harte und 0,7 weiche Fehler | 24,3 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
+| 3 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 1,7 | Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler | 82,6 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
+| 4 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 1,7 | Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 8,0 | [Texte](geschichten/it/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 5 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 1,7 weiche Fehler | 76,8 | [Texte](geschichten/it/gemma-4-26b-a4b-it-mxfp4.md) |
+| 6 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 77,8 | [Texte](geschichten/it/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
+| 7 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 77,8 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-4bit.md) |
+| 8 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 2,0 | Je Geschichte im Schnitt 1,3 harte und 1,7 weiche Fehler | 80,6 | [Texte](geschichten/it/gemma-4-26b-a4b-it-4bit.md) |
+| 9 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | – |  | 8,6 | [Texte](geschichten/it/gemma-4-31B-it-MLX-8bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -31,6 +31,24 @@ Einzelnoten der Läufe: 2,0 / 1,0 / 1,0
 - „Cercò il piccolo pulsante laterale, ma non accadde nulla“ – Sinnfehler: «Cercò» (suchte) passt nicht zu «non accadde nulla»; gemeint «Premette il piccolo pulsante».
 - „secco come lo schiocco di un ramo secco“ – Störende Wortwiederholung «secco … secco» im selben Satz.
 - „Sullo schermo di vetro“ – Falsche Wortwahl: «schermo» (Bildschirm) für das Uhrglas; korrekt «Sul vetro del quadrante».
+
+## mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned – Note 1,3
+
+[mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) · [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md)
+
+Je Geschichte im Schnitt 0,7 harte und 0,7 weiche Fehler
+
+Einzelnoten der Läufe: 1,0 / 1,5 / 1,5
+
+**Harte Fehler (Auswahl)**
+
+- „consegnatagliela“ – Überzähliges Objektpronomen am Partizip, das sich bereits auf «scatolina» bezieht; korrekt «consegnatagli con un sussurro».
+- „le lancelle immobili“ – Tippfehler/nicht existierendes Wort; korrekt «le lancette immobili».
+
+**Weiche Fehler (Auswahl)**
+
+- „attico della villa dei Valeri“ – Falscher Freund von engl. «attic»: «attico» ist eine Penthouse-Wohnung; gemeint «soffitta» (ebenso am Schluss «uscì dall'attico»).
+- „Il soffitto polveroso della soffitta“ – Störender Gleichklang/Wortwiederholung «soffitto … soffitta» unmittelbar nebeneinander; besser «Il tetto polveroso sopra di lui» o. Ä.
 
 ## ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit – Note 1,7
 
@@ -53,6 +71,28 @@ Einzelnoten der Läufe: 1,0 / 2,0 / 2,0
 - „utente veniva trasportato“ – Unpassende Wortwahl: «utente» (Nutzer, technisch) für den Besitzer einer Uhr; besser «chi lo possedeva».
 - „da lasciargli il fiato sospeso“ – Schiefe Redewendung: «col fiato sospeso» bezeichnet Spannung; gemeint «da lasciarlo senza fiato» / «da togliergli il fiato».
 - „fino a rendere i rami degli alberi fuori dalla finestra dei frenetici movimenti di danza“ – Schiefe Konstruktion («rendere i rami … dei movimenti»); besser «fino a trasformare il movimento dei rami … in una danza frenetica».
+
+## lmstudio-community/Phi-4-reasoning-plus-MLX-4bit – Note 1,7
+
+[lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) · [Texte](geschichten/it/Phi-4-reasoning-plus-MLX-4bit.md)
+
+Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler; 1 von 3 Texten abgeschnitten
+
+Einzelnoten der Läufe: 1,5 / 2,0 / 1,5
+
+**Harte Fehler (Auswahl)**
+
+- „un’intaglio raffinato“ – Falscher Apostroph vor maskulinem Substantiv; korrekt «un intaglio raffinato».
+- „Ricerca portò alla scoperta“ – Fehlender Artikel am Satzanfang; korrekt «La ricerca portò alla scoperta» (bzw. «La sua ricerca»).
+
+**Weiche Fehler (Auswahl)**
+
+- „lo scorse subito come“ – Falsche Wortwahl: «scorgere» (erblicken) passt nicht zu «come un'opera d'arte»; gemeint «lo riconobbe subito come un'opera d'arte».
+- „mentre rivedeva gli scaffali polverosi“ – Falsche Wortwahl: «rivedere» (wiedersehen/überarbeiten) statt «passava in rassegna / riordinava / frugava tra gli scaffali».
+- „la sua mano inciampò su una piccola manopola“ – Schiefe Kollokation: Eine Hand «stolpert» nicht; idiomatisch «la sua mano urtò / sfiorò» bzw. «si imbatté in»; zudem Wiederholung «piccolo … piccola» im selben Satz.
+- „decise di investigare ulteriormente“ – Calque von «investigate further» mit schiefem Bezug (Relativsatz «un bordo che … decise di investigare»); idiomatisch «che decise di esaminare più a fondo».
+- „indirizzo era rivolto a chiunque“ – Falsche Wortwahl: Eine Adresse ist nicht «gerichtet»; gemeint «La lettera era indirizzata a chiunque …».
+- „Intrappolato tra curiosità e rispetto“ – Schiefe Kollokation (Calque von «caught/torn between»); idiomatisch «Combattuto tra curiosità e rispetto».
 
 ## mlx-community/gemma-4-26b-a4b-it-mxfp4 – Note 1,8
 

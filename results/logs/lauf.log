@@ -170,3 +170,8 @@
    en run3 | 15.0 tok/s | 44.8s | 668 tok (denk 0) | 535 Wörter | finish=stop
    it run1 | 15.0 tok/s | 56.6s | 842 tok (denk 0) | 485 Wörter | finish=stop
    it run2 | 14.9 tok/s | 59.0s | 877 tok (denk 0) | 495 Wörter | finish=stop
+   it run3 | 14.9 tok/s | 56.1s | 833 tok (denk 0) | 480 Wörter | finish=stop
+   fr run1 | 14.8 tok/s | 52.4s | 771 tok (denk 0) | 478 Wörter | finish=stop
+   fr run2 | 14.9 tok/s | 53.8s | 798 tok (denk 0) | 492 Wörter | finish=stop
+   fr run3 | 14.9 tok/s | 58.5s | 868 tok (denk 0) | 532 Wörter | finish=stop
+   es run1 | 14.9 tok/s | 49.5s | 734 tok (denk 0) | 522 Wörter | finish=stop

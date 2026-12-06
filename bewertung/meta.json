@@ -19,5 +19,6 @@
   "speed_hinweise": [],
   "ausgeschlossen": {
     "gemma-4-26b-a4b-mxfp4": "Basismodell ohne Instruktions-Training („-it“ fehlt im Namen). Es lieferte in beiden deutschen Läufen nur Wortsalat und wurde in den übrigen Sprachen nicht weiter getestet."
-  }
+  },
+  "nicht_startbar": "liegt als GGUF-Datei vor; oMLX führt nur MLX-Modelle aus und hat das Laden abgelehnt. Nicht getestet."
 }

@@ -1,0 +1,65 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "Ricerca portò alla scoperta", "problem": "Fehlender Artikel am Satzanfang; korrekt «La ricerca portò alla scoperta» (bzw. «La sua ricerca»)."}
+    ],
+    "weich": [
+      {"zitat": "mentre rivedeva gli scaffali polverosi", "problem": "Falsche Wortwahl: «rivedere» (wiedersehen/überarbeiten) statt «passava in rassegna / riordinava / frugava tra gli scaffali»."},
+      {"zitat": "la sua mano inciampò su una piccola manopola", "problem": "Schiefe Kollokation: Eine Hand «stolpert» nicht; idiomatisch «la sua mano urtò / sfiorò» bzw. «si imbatté in»; zudem Wiederholung «piccolo … piccola» im selben Satz."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Korrektes, etwas hölzernes Italienisch mit einem fehlenden Artikel und einigen unpräzisen Verben."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "consegnatagliela", "problem": "Überzähliges Objektpronomen am Partizip, das sich bereits auf «scatolina» bezieht; korrekt «consegnatagli con un sussurro»."}
+    ],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr flüssiges, idiomatisches Italienisch mit einem einzigen grammatischen Ausrutscher."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "le lancelle immobili", "problem": "Tippfehler/nicht existierendes Wort; korrekt «le lancette immobili»."}
+    ],
+    "weich": [
+      {"zitat": "Il soffitto polveroso della soffitta", "problem": "Störender Gleichklang/Wortwiederholung «soffitto … soffitta» unmittelbar nebeneinander; besser «Il tetto polveroso sopra di lui» o. Ä."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sauberes, natürlich klingendes Italienisch mit einem Tippfehler und einer unschönen Wiederholung."
+  },
+  "T04": {
+    "hart": [],
+    "weich": [
+      {"zitat": "decise di investigare ulteriormente", "problem": "Calque von «investigate further» mit schiefem Bezug (Relativsatz «un bordo che … decise di investigare»); idiomatisch «che decise di esaminare più a fondo»."},
+      {"zitat": "indirizzo era rivolto a chiunque", "problem": "Falsche Wortwahl: Eine Adresse ist nicht «gerichtet»; gemeint «La lettera era indirizzata a chiunque …»."},
+      {"zitat": "Intrappolato tra curiosità e rispetto", "problem": "Schiefe Kollokation (Calque von «caught/torn between»); idiomatisch «Combattuto tra curiosità e rispetto»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfrei, aber stellenweise übersetzt klingend mit mehreren unidiomatischen Wendungen."
+  },
+  "T05": {
+    "hart": [],
+    "weich": [
+      {"zitat": "attico della villa dei Valeri", "problem": "Falscher Freund von engl. «attic»: «attico» ist eine Penthouse-Wohnung; gemeint «soffitta» (ebenso am Schluss «uscì dall'attico»)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr gutes, stilsicheres Italienisch; einzig «attico» für Dachboden ist ein klarer Anglizismus."
+  },
+  "T06": {
+    "hart": [
+      {"zitat": "un’intaglio raffinato", "problem": "Falscher Apostroph vor maskulinem Substantiv; korrekt «un intaglio raffinato»."}
+    ],
+    "weich": [
+      {"zitat": "lo scorse subito come", "problem": "Falsche Wortwahl: «scorgere» (erblicken) passt nicht zu «come un'opera d'arte»; gemeint «lo riconobbe subito come un'opera d'arte»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": true,
+    "kommentar": "Der vorhandene Teil ist ordentliches Italienisch mit einem Apostrophfehler und einer schiefen Verbwahl; der Text bricht mitten im Wort ab."
+  }
+}

@@ -31,6 +31,11 @@ def fmt(v, suffix=""):
     return "–" if v is None else f"{v}".replace(".", ",") + suffix
 
 
+def f2(v):
+    """Zahl mit zwei Nachkommastellen."""
+    return "–" if v is None else f"{v:.2f}".replace(".", ",")
+
+
 def think_tokens(r):
     v = r.get("reasoning_tokens")
     if v is None:
@@ -68,12 +73,12 @@ def main():
     def full(m):
         return (info.get(m) or {}).get("display_name") or m
 
-    def hf(m):
-        return (info.get(m) or {}).get("hf_repo") or full(m)
-
     def link(m):
-        """Voller Name als Link zur Hugging-Face-Seite."""
-        return f"[{full(m)}](https://huggingface.co/{hf(m)})"
+        """Voller Name als Link zur Hugging-Face-Seite (ohne Link, wenn keine Seite bekannt ist)."""
+        repo = (info.get(m) or {}).get("hf_repo")
+        if repo == "":
+            return full(m)
+        return f"[{full(m)}](https://huggingface.co/{repo or full(m)})"
 
     def size(m):
         return ((info.get(m) or {}).get("estimated_size_formatted") or "–").replace(".", ",")
@@ -122,12 +127,13 @@ def main():
           "|---|---:|" + ":---:|" * len(LANGS) + ":---:|---:|---:|---:|"]
     for r in by_avg:
         L.append(f"| {link(r['model'])} | {size(r['model'])} | " + " | ".join(fmt(r["notes"][l]) for l in LANGS) +
-                 f" | **{fmt(r['avg'])}** | {fmt(r['wps'])} | {fmt(r['tok_s'])} | {fmt(r['total'], ' s')} |")
+                 f" | **{f2(r['avg'])}** | {fmt(r['wps'])} | {fmt(r['tok_s'])} | {fmt(r['total'], ' s')} |")
     excl = [r for r in rows if r["excluded"]]
     if excl or failed:
         L += ["", "## Nicht gewertet", ""]
         L += [f"- {link(r['model'])} ({size(r['model'])}): {r['excluded']}" for r in excl]
-        L += [f"- {link(f['model'])}: ließ sich auf dem Server nicht starten (`{f['error'][:160]}`)" for f in failed]
+        why = meta.get("nicht_startbar") or "ließ sich auf dem Server nicht starten"
+        L += [f"- {link(f['model'])} ({size(f['model'])}): {why}" for f in failed]
     L += ["", "## Berichte", ""]
     L += [f"- [{LANGS[l]}]({FILES[l]}.md): Noten und gefundene Fehler je Modell" for l in LANGS]
     L += ["- [Geschwindigkeit](geschwindigkeit.md): Token/s, Wörter/s, Zeit je Geschichte, Denk-Token",
