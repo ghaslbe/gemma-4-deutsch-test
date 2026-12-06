@@ -1,0 +1,32 @@
+{
+  "model": "gemma-4-31B-it-MLX-8bit",
+  "load_s": 52.7,
+  "ttft_s": 0.41,
+  "total_s": 68.9,
+  "completion_tokens": 841,
+  "tok_per_s": 12.3,
+  "words": 533,
+  "reasoning_chars": 0,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 841,
+    "total_tokens": 904,
+    "input_tokens": 63,
+    "output_tokens": 841,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "time_to_first_token": 0.39,
+    "time_to_first_visible_token": 0.39,
+    "total_time": 68.88,
+    "prompt_eval_duration": 0.39,
+    "generation_duration": 68.5,
+    "prompt_tokens_per_second": 163.62,
+    "generation_tokens_per_second": 12.28
+  },
+  "text": "**Das Geheimnis der silbernen Taschenuhr**\n\nElias war ein Sammler von Dingen, die die Welt vergessen hatte. In seinem kleinen Antiquariat in einer schmalen Gasse von Prag stapelten sich vergilbte Briefe, staubige Globen und mechanische Spielereien. Doch das wertvollste Stück seiner Sammlung war eine silberne Taschenuhr, die er vor Jahren auf einem Flohmarkt in den Alpen erworben hatte. Die Uhr war wunderschön, mit filigranen Gravuren von Sternbildern verziert, doch sie hatte einen entscheidenden Makel: Sie tickte nicht. Die Zeiger standen starr auf fünf vor zwölf.\n\nJeder Uhrmacher, den Elias aufsuchte, schüttelte den Kopf. Das Uhrwerk sei perfekt, es gäbe keinen mechanischen Defekt, und doch bewegte sich nichts. Elias jedoch spürte, dass die Uhr nicht kaputt war, sondern auf etwas wartete.\n\nEines regnerischen Novemberabends, als das Licht in seinem Laden flackerte, entdeckte Elias eine winzige, fast unsichtbare Naht am Gehäuse der Uhr. Mit einer präzisen Pinzette drückte er auf einen kleinen Punkt im Zentrum des Sternbilds Orion. Mit einem leisen Klicken sprang eine Geheimkammer auf. Darin lag kein Zahnrad, sondern ein winziger, handgeschriebener Zettel aus Pergament.\n\n*„Die Zeit heilt nicht alle Wunden, aber sie bewahrt die Momente. Drehe den Kronrad gegen den Uhrzeigersinn, wenn du die Wahrheit suchst.“*\n\nElias zögerte. Er hatte die Uhr tausendmal aufgezogen, immer im Uhrzeigersinn, wie es sich gehörte. Mit klopfendem Herzen griff er nach der Krone und drehte sie langsam nach links. Zuerst passierte nichts. Dann begann die Uhr zu vibrieren. Ein tiefes, rhythmisches Summen füllte den Raum, und plötzlich begannen die Zeiger wild zu rotieren – nicht vorwärts, sondern rückwärts.\n\nPlötzlich veränderte sich die Welt um ihn herum. Die Wände seines Ladens schienen zu verschwimmen, die Farben wurden intensiver, und das Geräusch des Regens draußen verwandelte sich in das Lachen von Kindern und das ferne Klingen von Pferdehufen auf Kopfsteinpflaster. Elias stand nicht mehr in seinem Geschäft, sondern auf einem sonnigen Platz, den er nur aus alten Fotografien kannte. Es war das Prag seiner Kindheit, vor fünfzig Jahren.\n\nVor ihm stand ein junger Mann mit einem vertrauten Lächeln und einer identischen silbernen Uhr in der Hand. Es war sein Vater, der verschwunden war, als Elias erst zehn Jahre alt gewesen war. Der Vater sah ihn an, als ob er ihn erkannt hätte, obwohl Elias nun ein alter Mann war.\n\n„Du hast sie gefunden“, sagte der Vater sanft. „Die Uhr bewahrt nicht die Zeit, Elias, sondern die Liebe, die wir in einem Moment gespürt haben. Sie bringt uns zurück zu dem, was wirklich zählt, wenn wir bereit sind, die Gegenwart für einen Augenblick zu verlassen.“\n\nSie sprachen nur wenige Minuten, doch es waren die wichtigsten Worte seines Lebens. Sein Vater erklärte ihm, dass er in einer anderen Zeit gefangen gewesen war, doch dass seine Liebe die Brücke in Form der Uhr geschlagen hatte.\n\nAls die Uhr plötzlich stehen blieb und Elias mit einem Ruck in sein staubiges Antiquariat zurückgeholt wurde, war er nicht traurig. Er sah auf die silberne Uhr in seiner Hand. Die Zeiger bewegten sich nun langsam und stetig vorwärts. Das Geheimnis war gelüftet: Die Uhr hatte nicht die Zeit gemessen, sondern die Sehnsucht. Und zum ersten Mal seit Jahrzehnten fühlte sich Elias nicht mehr wie ein Sammler von verlorenen Dingen, sondern wie jemand, der endlich angekommen war."
+}

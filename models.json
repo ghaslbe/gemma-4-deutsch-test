@@ -1,0 +1,90 @@
+{
+  "gemma-4-26B-A4B-it-MLX-8bit": {
+    "display_name": "lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit",
+    "estimated_size_formatted": "27.34 GB",
+    "thinking_default": false,
+    "config_model_type": "gemma4",
+    "engine_type": "vlm",
+    "source_repo_id": null
+  },
+  "gemma-4-26B-A4B-it-Q4_K_M": {
+    "display_name": "lmstudio-community/gemma-4-26B-A4B-it-Q4_K_M",
+    "estimated_size_formatted": "16.76 GB",
+    "thinking_default": false,
+    "config_model_type": "gemma4",
+    "engine_type": "vlm",
+    "source_repo_id": null
+  },
+  "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
+    "display_name": "lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit",
+    "estimated_size_formatted": "15.26 GB",
+    "thinking_default": false,
+    "config_model_type": "gemma4",
+    "engine_type": "vlm",
+    "source_repo_id": null
+  },
+  "gemma-4-26B-A4B-it-qat-4bit": {
+    "display_name": "mlx-community/gemma-4-26B-A4B-it-qat-4bit",
+    "estimated_size_formatted": "15.26 GB",
+    "thinking_default": false,
+    "config_model_type": "gemma4",
+    "engine_type": "vlm",
+    "source_repo_id": null
+  },
+  "gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned": {
+    "display_name": "mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned",
+    "estimated_size_formatted": "15.44 GB",
+    "thinking_default": false,
+    "config_model_type": "gemma4",
+    "engine_type": "batched",
+    "source_repo_id": null
+  },
+  "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit": {
+    "display_name": "ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+    "estimated_size_formatted": "15.00 GB",
+    "thinking_default": false,
+    "config_model_type": "gemma4",
+    "engine_type": "vlm",
+    "source_repo_id": null
+  },
+  "gemma-4-26b-a4b-it-4bit": {
+    "display_name": "mlx-community/gemma-4-26b-a4b-it-4bit",
+    "estimated_size_formatted": "15.00 GB",
+    "thinking_default": false,
+    "config_model_type": "gemma4",
+    "engine_type": "vlm",
+    "source_repo_id": null
+  },
+  "gemma-4-26b-a4b-it-mxfp4": {
+    "display_name": "mlx-community/gemma-4-26b-a4b-it-mxfp4",
+    "estimated_size_formatted": "14.23 GB",
+    "thinking_default": false,
+    "config_model_type": "gemma4",
+    "engine_type": "vlm",
+    "source_repo_id": null
+  },
+  "gemma-4-26b-a4b-mxfp4": {
+    "display_name": "mlx-community/gemma-4-26b-a4b-mxfp4",
+    "estimated_size_formatted": "14.51 GB",
+    "thinking_default": null,
+    "config_model_type": "gemma4",
+    "engine_type": "vlm",
+    "source_repo_id": null
+  },
+  "gemma-4-31B-it-MLX-8bit": {
+    "display_name": "lmstudio-community/gemma-4-31B-it-MLX-8bit",
+    "estimated_size_formatted": "33.02 GB",
+    "thinking_default": false,
+    "config_model_type": "gemma4",
+    "engine_type": "vlm",
+    "source_repo_id": null
+  },
+  "gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine": {
+    "display_name": "zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine",
+    "estimated_size_formatted": "27.39 GB",
+    "thinking_default": null,
+    "config_model_type": "gemma4",
+    "engine_type": "vlm",
+    "source_repo_id": null
+  }
+}

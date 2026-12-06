@@ -1,0 +1,36 @@
+{
+  "model": "gemma-4-26B-A4B-it-MLX-8bit",
+  "load_s": 42.1,
+  "ttft_s": 0.08,
+  "total_s": 15.4,
+  "completion_tokens": 954,
+  "tok_per_s": 62.4,
+  "words": 595,
+  "reasoning_chars": 0,
+  "reasoning_tokens": 0,
+  "max_tokens": 4000,
+  "seed": 43,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 954,
+    "total_tokens": 1017,
+    "input_tokens": 63,
+    "output_tokens": 954,
+    "prompt_tokens_details": {
+      "cached_tokens": 56
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "time_to_first_token": 0.06,
+    "time_to_first_visible_token": 0.06,
+    "total_time": 15.35,
+    "prompt_eval_duration": 0.06,
+    "generation_duration": 15.29,
+    "prompt_tokens_per_second": 111.86,
+    "generation_tokens_per_second": 62.4
+  },
+  "text": "**Das Geheimnis der silbernen Taschenuhr**\n\nDer Dachboden von Großvater Elias war ein Ort, an dem die Zeit stillzustehen schien. Zwischen staubigen Buchrücken, verblichenen Landkarten und verrosteten Werkzeugen herrschte eine Atmosphäre der Melancholie. Als der junge Julian nach dem Tod seines Großvaters das alte Haus aufräumte, suchte er nicht nach Schätzen, sondern nach Erinnerungen. In einer kleinen, mit Samt ausgeschlagenen Schatulle in der hintersten Ecke des Dachbodens fand er sie schließlich: eine silberne Taschenuhr.\n\nDas Gehäuse war fein ziseliert, mit Mustern aus Weinreben und kleinen, unauffälligen Sternen verziert. Doch als Julian die Uhr in die Hand nahm, spürte er ein seltsames Prickeln in seinen Fingerspitzen. Die Uhr war nicht wie die anderen mechanischen Zeitmesser; sie war schwerer, als sie hätte sein dürfen, und das Silber fühlte sich ungewöhnlich warm an, als würde ein Herz darin schlagen.\n\nMit zitternden Fingern drückte Julian den kleinen Knopf an der Krone. Das Klicken war leise, fast wie ein Flüstern. Anstatt der üblichen Zahlen auf dem Zifferblatt sah er ein komplexes Geflecht aus feinen Linien, die sich wie ein Spinnennetz über das weiße Emaille legten. Und dann geschah das Unfassbare: Die Zeiger begannen sich nicht nur zu drehen, sie begannen zu leuchten.\n\nEin sanftes, blaues Licht drang aus dem Gehäuse und breitete sich im Raum aus. Plötzlich veränderte sich die Umgebung. Der Staub in der Luft schien einzufrieren, und das Ticken der Uhr wurde zu einem tiefen, rhythmischen Dröhnen, das den Boden unter Julians Füßen erschütterte. Er schloss die Augen, als ein heftiger Windstoß durch den Dachboden fegte, und als er sie wieder öffnete, war die Welt nicht mehr dieselbe.\n\nEr stand immer noch auf dem Dachboden, doch die Möbel waren neu, der Geruch von frischem Holz und Lavendel ersetzte den modrigen Staub. Durch das Fenster sah er den Garten, doch er war nicht verwildert, wie er ihn verlassen hatte. Die Rosen blühten in einem übernatürlichen Rot, und im Sonnenlicht tanzten Schmetterlinge, die er noch nie zuvor gesehen hatte.\n\n„Du hast sie gefunden“, sagte eine vertraute Stimme hinter ihm.\n\nJulian wirbelte herum. Dort stand sein Großvater, doch er war nicht der kranke, gebrechliche Mann gewesen, den Julian zuletzt gesehen hatte. Er war jung, die Augen klar und voller Lebensfreude.\n\n„Großvater?“, stammelte Julian. „Ist das… ist das die Vergangenheit?“\n\nElias lächelte wehmütig und trat einen Schritt näher. „Es ist nicht die Vergangenheit, Julian. Es ist die Zeit zwischen den Augenblicken. Diese Uhr ist kein bloßes Instrument, um die Stunden zu zählen. Sie ist ein Schlüssel zu den Momenten, die wir verloren glaubten.“\n\nEr erklärte Julian, dass die silberne Uhr die Fähigkeit besaß, den Träger in die „goldenen Momente“ zu führen – jene Augenblicke reiner Glückseligkeit, die so intensiv sind, dass sie die Zeit dehnen können. Doch es gab eine Regel: Man konnte in diesen Momenten verweilen, aber man durfte sie nicht besitzen. Wer versuchte, in der Vergangenheit festzuhalten, würde sich selbst darin verlieren.\n\nAls Julian die Uhr erneut berührte, spürte er die Wärme der Erinnerung. Er verstand nun, warum sein Großvater so oft allein und doch so zufrieden gewirkt hatte. Er war kein einsamer Mann gewesen; er war ein Reisender zwischen den Zeiten gewesen.\n\nMit einem tiefen Atemzug drückte Julian die Krone erneut. Das blaue Licht flackerte, das Ticken wurde wieder leise, und mit einem sanften Ruck kehrte die Stille des staubigen Dachbodens zurück. Julian saß allein in der Dämmerung, die silberne Uhr fest in seiner Hand. Er wusste nun, dass die Zeit mehr war als nur das Vergehen von Sekunden. Sie war ein kostbares Geflecht aus Licht und Schatten, und er hielt den Schlüssel zu ihrem tiefsten Geheimnis in seinen Händen.",
+  "reasoning": ""
+}

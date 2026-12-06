@@ -1,0 +1,5 @@
+== gemma-4-26B-A4B-it-MLX-8bit
+   load 42.1s | ttft 0.08s | 62.4 tok/s | 954 tok | 595 Wörter | finish=stop
+== gemma-4-26B-A4B-it-QAT-MLX-4bit
+   load 27.5s | ttft 0.08s | 78.7 tok/s | 809 tok | 508 Wörter | finish=stop
+== gemma-4-26B-A4B-it-qat-4bit

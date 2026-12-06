@@ -1,0 +1,20 @@
+== gemma-4-26B-A4B-it-MLX-8bit
+   load 41.7s | ttft 0.23s | 66.4 tok/s | 877 tok | 532 Wörter | finish=stop
+== gemma-4-26B-A4B-it-QAT-MLX-4bit
+   load 26.9s | ttft 0.17s | 82.7 tok/s | 976 tok | 588 Wörter | finish=stop
+== gemma-4-26B-A4B-it-qat-4bit
+   load 28.0s | ttft 0.17s | 83.0 tok/s | 976 tok | 588 Wörter | finish=stop
+== gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned
+   load 26.4s | ttft 0.24s | 78.1 tok/s | 1500 tok | 0 Wörter | finish=length
+== gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit
+   load 27.6s | ttft 0.19s | 82.3 tok/s | 940 tok | 583 Wörter | finish=stop
+== gemma-4-26b-a4b-it-4bit
+   load 26.4s | ttft 0.07s | 86.3 tok/s | 955 tok | 600 Wörter | finish=stop
+== gemma-4-26b-a4b-it-mxfp4
+   load 25.3s | ttft 0.19s | 67.8 tok/s | 906 tok | 562 Wörter | finish=stop
+== gemma-4-26b-a4b-mxfp4
+   load 26.6s | ttft 0.16s | 88.5 tok/s | 1500 tok | 51 Wörter | finish=length
+== gemma-4-31B-it-MLX-8bit
+   load 52.7s | ttft 0.41s | 12.3 tok/s | 841 tok | 533 Wörter | finish=stop
+== gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine
+   load 55.4s | ttft 0.48s | 14.3 tok/s | 1500 tok | 453 Wörter | finish=length
