@@ -1,6 +1,6 @@
 # Spanisch
 
-Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0; unbrauchbarer Text 6,0). Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar.
+Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0). Ein Lauf ohne sichtbaren Text zählt als 6,0; ein abgeschnittener Text wird nur nach der vorhandenen Sprache benotet. Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar.
 
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
@@ -9,10 +9,10 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 3 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,3 | Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler | 92,4 | [Texte](geschichten/es/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
 | 4 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,3 | Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler | 92,4 | [Texte](geschichten/es/gemma-4-26B-A4B-it-qat-4bit.md) |
 | 5 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 67,8 | [Texte](geschichten/es/gemma-4-26B-A4B-it-MLX-8bit.md) |
-| 6 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,7 | Je Geschichte im Schnitt 1,0 harte und 1,3 weiche Fehler | 100,5 | [Texte](geschichten/es/gemma-4-26b-a4b-it-4bit.md) |
-| 7 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 1,7 harte und 3,3 weiche Fehler | 95,1 | [Texte](geschichten/es/gemma-4-26b-a4b-it-mxfp4.md) |
-| 8 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 2,8 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,5 harte und 1,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 4,0 | [Texte](geschichten/es/Phi-4-reasoning-plus-MLX-4bit.md) |
-| 9 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | – |  | 10,5 | [Texte](geschichten/es/gemma-4-31B-it-MLX-8bit.md) |
+| 6 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 1,5 | Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler | 10,5 | [Texte](geschichten/es/gemma-4-31B-it-MLX-8bit.md) |
+| 7 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,7 | Je Geschichte im Schnitt 1,0 harte und 1,3 weiche Fehler | 100,5 | [Texte](geschichten/es/gemma-4-26b-a4b-it-4bit.md) |
+| 8 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 1,7 harte und 3,3 weiche Fehler | 95,1 | [Texte](geschichten/es/gemma-4-26b-a4b-it-mxfp4.md) |
+| 9 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 2,8 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,5 harte und 1,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 4,0 | [Texte](geschichten/es/Phi-4-reasoning-plus-MLX-4bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -102,6 +102,25 @@ Einzelnoten der Läufe: 2,0 / 1,0 / 1,0
 - „el sonido de la lluvia se detuvo, quedando suspendido en el aire como gotas de cristal estáticas“ – Sinnfehler: grammatisch bleibt «el sonido» wie Tropfen in der Luft hängen; gemeint ist der Regen: «la lluvia se detuvo, suspendida en el aire como gotas de cristal».
 - „Con un esfuerzo sobrehumano, Elías no intentó detener el reloj“ – Schiefe Logik: eine «übermenschliche Anstrengung» wird mit einer Verneinung verbunden; besser «Elías dejó de intentar detener el reloj y, con un esfuerzo sobrehumano, lo aceptó».
 - „su rítmico y mundano sonido“ – Falscher Freund aus dem Englischen («mundane»): «mundano» bedeutet weltlich/mondän; gemeint ist «corriente», «cotidiano» oder «vulgar».
+
+## lmstudio-community/gemma-4-31B-it-MLX-8bit – Note 1,5
+
+[lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) · [Texte](geschichten/es/gemma-4-31B-it-MLX-8bit.md)
+
+Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler
+
+Einzelnoten der Läufe: 1,5 / 2,0 / 1,0
+
+**Harte Fehler (Auswahl)**
+
+- „prefería la incertidumbre de la vejez que la soledad de un instante infinito“ – Falsche Rektion: «preferir» verlangt bei Substantiven «a», nicht «que»: «prefería la incertidumbre de la vejez a la soledad de un instante infinito».
+
+**Weiche Fehler (Auswahl)**
+
+- „grabado con runas que no pertenecían a ningún alfabeto conocido y una esfera sin manecillas“ – Schiefe Koordination: grammatisch wäre die Uhr auch «mit einem Zifferblatt graviert»; korrekt «… y con una esfera sin manecillas».
+- „unas arrugas profundas que surcaban sus ojos“ – Schiefe Kollokation: Falten durchfurchen die Stirn oder das Gesicht, nicht die Augen; besser «que rodeaban sus ojos» oder «que surcaban su frente».
+- „cerró la cerradura“ – Redundanz mit demselben Wortstamm; besser «echó la llave» oder «cerró la caja con llave».
+- „el silencio se volvió absoluto“ – Störende Wiederholung im selben Satz («se volvió sólido como el diamante … se volvió absoluto»); einmal variieren, z. B. «el silencio se hizo absoluto».
 
 ## mlx-community/gemma-4-26b-a4b-it-4bit – Note 1,7
 

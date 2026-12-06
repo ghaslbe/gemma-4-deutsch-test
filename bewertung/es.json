@@ -195,6 +195,34 @@
       "weich": 3
     }
   },
+  "gemma-4-31B-it-MLX-8bit": {
+    "note": 1.5,
+    "noten_laeufe": [
+      1.5,
+      2.0,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler",
+    "fehler": [
+      "„prefería la incertidumbre de la vejez que la soledad de un instante infinito“ – Falsche Rektion: «preferir» verlangt bei Substantiven «a», nicht «que»: «prefería la incertidumbre de la vejez a la soledad de un instante infinito»."
+    ],
+    "weiche_fehler": [
+      "„grabado con runas que no pertenecían a ningún alfabeto conocido y una esfera sin manecillas“ – Schiefe Koordination: grammatisch wäre die Uhr auch «mit einem Zifferblatt graviert»; korrekt «… y con una esfera sin manecillas».",
+      "„unas arrugas profundas que surcaban sus ojos“ – Schiefe Kollokation: Falten durchfurchen die Stirn oder das Gesicht, nicht die Augen; besser «que rodeaban sus ojos» oder «que surcaban su frente».",
+      "„cerró la cerradura“ – Redundanz mit demselben Wortstamm; besser «echó la llave» oder «cerró la caja con llave».",
+      "„el silencio se volvió absoluto“ – Störende Wiederholung im selben Satz («se volvió sólido como el diamante … se volvió absoluto»); einmal variieren, z. B. «el silencio se hizo absoluto»."
+    ],
+    "kommentare": [
+      "Sehr sauberes, flüssiges Spanisch ohne Normverstöße; nur zwei leicht schiefe Formulierungen.",
+      "Flüssiges, idiomatisches Spanisch mit einem klaren Rektionsfehler bei «preferir» und zwei kleineren Wiederholungen.",
+      "Fehlerfreies, natürlich klingendes Spanisch auf muttersprachlichem Niveau."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 1,
+      "weich": 4
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.3,
     "noten_laeufe": [

@@ -1,0 +1,31 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "prefería la incertidumbre de la vejez que la soledad de un instante infinito", "problem": "Falsche Rektion: «preferir» verlangt bei Substantiven «a», nicht «que»: «prefería la incertidumbre de la vejez a la soledad de un instante infinito»."}
+    ],
+    "weich": [
+      {"zitat": "cerró la cerradura", "problem": "Redundanz mit demselben Wortstamm; besser «echó la llave» oder «cerró la caja con llave»."},
+      {"zitat": "el silencio se volvió absoluto", "problem": "Störende Wiederholung im selben Satz («se volvió sólido como el diamante … se volvió absoluto»); einmal variieren, z. B. «el silencio se hizo absoluto»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssiges, idiomatisches Spanisch mit einem klaren Rektionsfehler bei «preferir» und zwei kleineren Wiederholungen."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, natürlich klingendes Spanisch auf muttersprachlichem Niveau."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [
+      {"zitat": "grabado con runas que no pertenecían a ningún alfabeto conocido y una esfera sin manecillas", "problem": "Schiefe Koordination: grammatisch wäre die Uhr auch «mit einem Zifferblatt graviert»; korrekt «… y con una esfera sin manecillas»."},
+      {"zitat": "unas arrugas profundas que surcaban sus ojos", "problem": "Schiefe Kollokation: Falten durchfurchen die Stirn oder das Gesicht, nicht die Augen; besser «que rodeaban sus ojos» oder «que surcaban su frente»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, flüssiges Spanisch ohne Normverstöße; nur zwei leicht schiefe Formulierungen."
+  }
+}

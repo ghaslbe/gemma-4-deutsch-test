@@ -83,6 +83,18 @@
   "teil2/T06": {
    "model": "gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned",
    "lauf": 1
+  },
+  "teil3/T01": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 1
+  },
+  "teil3/T02": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 3
+  },
+  "teil3/T03": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 2
   }
  },
  "en": {
@@ -169,6 +181,18 @@
   "teil2/T05": {
    "model": "Phi-4-reasoning-plus-MLX-4bit",
    "lauf": 2
+  },
+  "teil3/T01": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 2
+  },
+  "teil3/T02": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 1
+  },
+  "teil3/T03": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 3
   }
  },
  "it": {
@@ -255,6 +279,18 @@
   "teil2/T06": {
    "model": "Phi-4-reasoning-plus-MLX-4bit",
    "lauf": 1
+  },
+  "teil3/T01": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 2
+  },
+  "teil3/T02": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 1
+  },
+  "teil3/T03": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 3
   }
  },
  "fr": {
@@ -341,6 +377,18 @@
   "teil2/T04": {
    "model": "gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned",
    "lauf": 2
+  },
+  "teil3/T01": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 2
+  },
+  "teil3/T02": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 1
+  },
+  "teil3/T03": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 3
   }
  },
  "es": {
@@ -427,6 +475,18 @@
   "teil2/T05": {
    "model": "gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned",
    "lauf": 2
+  },
+  "teil3/T01": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 2
+  },
+  "teil3/T02": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 3
+  },
+  "teil3/T03": {
+   "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 1
   }
  }
 }

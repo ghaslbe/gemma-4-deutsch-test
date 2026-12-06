@@ -1,0 +1,32 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Enea rimase in silenzio, osservando l'uomo che era stato il suo eroe silenzioso", "problem": "Störende Wortwiederholung «silenzio … silenzioso» im selben Satz; besser z. B. «il suo eroe taciturno»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, sehr idiomatisches Italienisch auf muttersprachlichem Niveau; nur eine kleine Wiederholung."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "il rumore della pioggia tornò a battere contro i vetri", "problem": "Schiefe Subjekt-Verb-Verbindung: Nicht das Geräusch, sondern der Regen schlägt gegen die Scheiben; besser «la pioggia tornò a battere contro i vetri»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, flüssiges Italienisch ohne Normverstöße; lediglich eine leicht verunglückte Formulierung."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [
+      {"zitat": "con l’angolo dell’occhio", "problem": "Calque von engl. «out of the corner of the eye»; idiomatisch «con la coda dell'occhio»."},
+      {"zitat": "era stato ereditato da suo nonno", "problem": "Sinnfehler: Im Passiv ist der Großvater der Erbende; gemeint «Elias lo aveva ereditato da suo nonno»."},
+      {"zitat": "rimediare a piccoli incidenti prima che accadessero", "problem": "Logisch schiefe Wortwahl: Man kann nichts «beheben», bevor es geschieht; gemeint «prevenire / evitare piccoli incidenti»."},
+      {"zitat": "il rumore della pioggia riprendere a cadere", "problem": "Schiefe Verbindung: Das Geräusch «fällt» nicht; besser «sentì la pioggia riprendere a cadere»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch korrekt und gut lesbar, aber mit einem Anglizismus und mehreren semantisch ungenauen Formulierungen."
+  }
+}

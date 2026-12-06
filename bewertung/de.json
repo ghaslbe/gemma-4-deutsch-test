@@ -239,6 +239,37 @@
       "weich": 7
     }
   },
+  "gemma-4-31B-it-MLX-8bit": {
+    "note": 1.8,
+    "noten_laeufe": [
+      1.5,
+      2.0,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,7 harte und 3,0 weiche Fehler",
+    "fehler": [
+      "„Drehe den Kronrad gegen den Uhrzeigersinn“ – Falsches Genus: „das Kronrad“, also „Drehe das Kronrad“ (oder schlicht „die Krone“).",
+      "„Er starrte fasziniert zu, wie“ – „zustarren“ gibt es nicht (Vermischung von „starren“ und „zusehen“); richtig „Er sah fasziniert zu, wie“ oder „Er starrte fasziniert darauf, wie“."
+    ],
+    "weiche_fehler": [
+      "„das ferne Klingen von Pferdehufen“ – Falsche Kollokation: Hufe „klappern“ auf Kopfsteinpflaster, also „das ferne Klappern von Pferdehufen“.",
+      "„in einem anonymen Lederetui“ – Falsche Wortwahl: „anonym“ passt nicht zu einem Gegenstand; gemeint „unscheinbaren“ bzw. „schlichten Lederetui“.",
+      "„Während er das Gehäuse mit einem weichen Tuch reinigte, bemerkte er eine winzige, fast unsichtbare Kerbe am Rand des Gehäuses“ – Störende Wiederholung von „Gehäuse“ im selben Satz; besser „an dessen Rand“.",
+      "„Du bist spät, Elias“ – Anglizismus („You're late“); deutsch „Du bist spät dran“ bzw. „Du kommst spät“.",
+      "„in einer anonymen Schachtel“ – Falsche Wortwahl: „anonym“ passt nicht zu einem Gegenstand; gemeint „unbeschrifteten“ bzw. „unscheinbaren Schachtel“.",
+      "„die Stillstellung der Zeit“ – Falsche Wortwahl: gemeint ist „den Stillstand der Zeit“."
+    ],
+    "kommentare": [
+      "Sehr sauberes, flüssiges Deutsch mit nur einem Genusfehler und einer schiefen Kollokation.",
+      "Sauberes, natürliches Deutsch mit einer verunglückten Verbkonstruktion und wenigen kleineren Schiefheiten.",
+      "Grammatisch fehlerfrei und gut lesbar, aber mit mehreren unidiomatischen Wortbildungen und Wortwahlfehlern."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 2,
+      "weich": 9
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 2.3,
     "noten_laeufe": [

@@ -106,7 +106,8 @@ def main():
             "total": med([r.get("total_s") for r in runs]),
             "ttft": med([r.get("ttft_s") for r in runs], 2),
             "think": med([think_tokens(r) for r in runs], 0),
-            "load": med([r.get("load_s") for r in runs]),
+            # Ladezeiten unter 2 s heißen nur: Das Modell lag schon im Speicher
+            "load": med([r.get("load_s") for r in runs if (r.get("load_s") or 0) >= 2]),
             "notes": notes,
             "avg": mean(have, 2) if len(have) == len(LANGS) else None,
             "excluded": (meta.get("ausgeschlossen") or {}).get(m),
@@ -134,6 +135,11 @@ def main():
         L += [f"- {link(r['model'])} ({size(r['model'])}): {r['excluded']}" for r in excl]
         why = meta.get("nicht_startbar") or "ließ sich auf dem Server nicht starten"
         L += [f"- {link(f['model'])} ({size(f['model'])}): {why}" for f in failed]
+    ohne = {m: t for m, t in (meta.get("ohne_daten") or {}).items() if m not in data}
+    if ohne:
+        if not (excl or failed):
+            L += ["", "## Nicht gewertet", ""]
+        L += [f"- {link(m)} ({size(m)}): {t}" for m, t in ohne.items()]
     L += ["", "## Berichte", ""]
     L += [f"- [{LANGS[l]}]({FILES[l]}.md): Noten und gefundene Fehler je Modell" for l in LANGS]
     L += ["- [Geschwindigkeit](geschwindigkeit.md): Token/s, Wörter/s, Zeit je Geschichte, Denk-Token",
@@ -151,7 +157,8 @@ def main():
     for i, r in enumerate(by_speed, 1):
         L.append(f"| {i} | {link(r['model'])} | {size(r['model'])} | {fmt(r['wps'])} | {fmt(r['tok_s'])} | {fmt(r['total'], ' s')} | "
                  f"{fmt(r['ttft'], ' s')} | {fmt(int(r['think']) if r['think'] is not None else None)} | {fmt(r['load'], ' s')} | {r['n']} |")
-    L += ["", "Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in der Zeit je Geschichte enthalten.", "",
+    L += ["", "Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in der Zeit je Geschichte enthalten. "
+          "Ein Strich bedeutet: Das Modell lag bei der Messung schon im Speicher.", "",
           "## Token pro Sekunde je Sprache", "",
           "| Modell | " + " | ".join(LANGS.values()) + " | Spanne aller Läufe |", "|---|" + "---:|" * (len(LANGS) + 1)]
     for r in by_speed:

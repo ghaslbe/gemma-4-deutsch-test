@@ -1,0 +1,27 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "He missed the chaos of the marketplace, the laughter of the children, and the comforting, chaotic noise of life.", "problem": "Störende Wiederholung desselben Wortstamms ‚chaos … chaotic‘ im selben Satz; z. B. ‚the bustle of the marketplace‘ oder ‚the comforting, messy noise of life‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfreies, flüssiges Englisch mit nur einer Wortdopplung."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich einwandfreies, idiomatisches Englisch ohne sicher anzustreichende Stellen."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [
+      {"zitat": "He returned to his dusty shop", "problem": "Wortwiederholung: ‚return‘ steht bereits im direkt vorangehenden Satz (‚signaling a return‘); z. B. ‚He found himself back in his dusty shop‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sauberes, stilsicheres Englisch ohne Grammatikfehler; lediglich eine kleine Wortdopplung."
+  }
+}

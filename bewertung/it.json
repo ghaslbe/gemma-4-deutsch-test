@@ -210,6 +210,34 @@
       "weich": 2
     }
   },
+  "gemma-4-31B-it-MLX-8bit": {
+    "note": 1.3,
+    "noten_laeufe": [
+      1.0,
+      1.0,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 2,0 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„il rumore della pioggia tornò a battere contro i vetri“ – Schiefe Subjekt-Verb-Verbindung: Nicht das Geräusch, sondern der Regen schlägt gegen die Scheiben; besser «la pioggia tornò a battere contro i vetri».",
+      "„Enea rimase in silenzio, osservando l'uomo che era stato il suo eroe silenzioso“ – Störende Wortwiederholung «silenzio … silenzioso» im selben Satz; besser z. B. «il suo eroe taciturno».",
+      "„con l’angolo dell’occhio“ – Calque von engl. «out of the corner of the eye»; idiomatisch «con la coda dell'occhio».",
+      "„era stato ereditato da suo nonno“ – Sinnfehler: Im Passiv ist der Großvater der Erbende; gemeint «Elias lo aveva ereditato da suo nonno».",
+      "„rimediare a piccoli incidenti prima che accadessero“ – Logisch schiefe Wortwahl: Man kann nichts «beheben», bevor es geschieht; gemeint «prevenire / evitare piccoli incidenti».",
+      "„il rumore della pioggia riprendere a cadere“ – Schiefe Verbindung: Das Geräusch «fällt» nicht; besser «sentì la pioggia riprendere a cadere»."
+    ],
+    "kommentare": [
+      "Sehr sauberes, flüssiges Italienisch ohne Normverstöße; lediglich eine leicht verunglückte Formulierung.",
+      "Fehlerfreies, sehr idiomatisches Italienisch auf muttersprachlichem Niveau; nur eine kleine Wiederholung.",
+      "Grammatisch korrekt und gut lesbar, aber mit einem Anglizismus und mehreren semantisch ungenauen Formulierungen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 6
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.8,
     "noten_laeufe": [

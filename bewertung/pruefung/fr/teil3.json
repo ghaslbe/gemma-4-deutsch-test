@@ -1,0 +1,30 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "il savait désormais que certains objets", "problem": "Wiederholung von «désormais» in direkt benachbarten Sätzen («La montre était désormais immobile … il savait désormais»); eines streichen oder ersetzen, z. B. «il savait à présent»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches und stilsicheres Französisch ohne Normverstöße; nur eine kleine Wortwiederholung."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "Elias remarut que", "problem": "Nicht existierende Verbform; Korrektur: «Elias remarqua que»."},
+      {"zitat": "accepta simplement qu'il s'était enfin écoulé", "problem": "Falscher Modus: «accepter que» verlangt den subjonctif. Korrektur: «il accepta simplement qu’il se soit (se fût) enfin écoulé»."}
+    ],
+    "weich": [
+      {"zitat": "enterra précieusement le coffret", "problem": "Schiefe Kollokation: «précieusement» verbindet sich mit «garder/conserver», nicht mit «enterrer». Besser: «enterra soigneusement le coffret»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssiges, natürlich klingendes Französisch mit einer verstümmelten Verbform und einem Modusfehler im Schlusssatz."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Durchgehend korrektes, idiomatisches und sicher formuliertes Französisch ohne sicher anzustreichende Stelle."
+  }
+}

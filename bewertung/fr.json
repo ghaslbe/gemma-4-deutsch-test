@@ -210,6 +210,33 @@
       "weich": 5
     }
   },
+  "gemma-4-31B-it-MLX-8bit": {
+    "note": 1.3,
+    "noten_laeufe": [
+      2.0,
+      1.0,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,7 harte und 0,7 weiche Fehler",
+    "fehler": [
+      "„Elias remarut que“ – Nicht existierende Verbform; Korrektur: «Elias remarqua que».",
+      "„accepta simplement qu'il s'était enfin écoulé“ – Falscher Modus: «accepter que» verlangt den subjonctif. Korrektur: «il accepta simplement qu’il se soit (se fût) enfin écoulé»."
+    ],
+    "weiche_fehler": [
+      "„enterra précieusement le coffret“ – Schiefe Kollokation: «précieusement» verbindet sich mit «garder/conserver», nicht mit «enterrer». Besser: «enterra soigneusement le coffret».",
+      "„il savait désormais que certains objets“ – Wiederholung von «désormais» in direkt benachbarten Sätzen («La montre était désormais immobile … il savait désormais»); eines streichen oder ersetzen, z. B. «il savait à présent»."
+    ],
+    "kommentare": [
+      "Flüssiges, natürlich klingendes Französisch mit einer verstümmelten Verbform und einem Modusfehler im Schlusssatz.",
+      "Sehr sauberes, idiomatisches und stilsicheres Französisch ohne Normverstöße; nur eine kleine Wortwiederholung.",
+      "Durchgehend korrektes, idiomatisches und sicher formuliertes Französisch ohne sicher anzustreichende Stelle."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 2,
+      "weich": 2
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.7,
     "noten_laeufe": [

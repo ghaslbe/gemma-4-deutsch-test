@@ -186,6 +186,30 @@
       "weich": 2
     }
   },
+  "gemma-4-31B-it-MLX-8bit": {
+    "note": 1.0,
+    "noten_laeufe": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 0,7 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„He missed the chaos of the marketplace, the laughter of the children, and the comforting, chaotic noise of life.“ – Störende Wiederholung desselben Wortstamms ‚chaos … chaotic‘ im selben Satz; z. B. ‚the bustle of the marketplace‘ oder ‚the comforting, messy noise of life‘.",
+      "„He returned to his dusty shop“ – Wortwiederholung: ‚return‘ steht bereits im direkt vorangehenden Satz (‚signaling a return‘); z. B. ‚He found himself back in his dusty shop‘."
+    ],
+    "kommentare": [
+      "Sprachlich einwandfreies, idiomatisches Englisch ohne sicher anzustreichende Stellen.",
+      "Grammatisch fehlerfreies, flüssiges Englisch mit nur einer Wortdopplung.",
+      "Sauberes, stilsicheres Englisch ohne Grammatikfehler; lediglich eine kleine Wortdopplung."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 2
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.3,
     "noten_laeufe": [

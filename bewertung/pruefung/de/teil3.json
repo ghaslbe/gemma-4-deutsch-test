@@ -1,0 +1,39 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "Drehe den Kronrad gegen den Uhrzeigersinn", "problem": "Falsches Genus: „das Kronrad“, also „Drehe das Kronrad“ (oder schlicht „die Krone“)."}
+    ],
+    "weich": [
+      {"zitat": "das ferne Klingen von Pferdehufen", "problem": "Falsche Kollokation: Hufe „klappern“ auf Kopfsteinpflaster, also „das ferne Klappern von Pferdehufen“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, flüssiges Deutsch mit nur einem Genusfehler und einer schiefen Kollokation."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "in einer anonymen Schachtel", "problem": "Falsche Wortwahl: „anonym“ passt nicht zu einem Gegenstand; gemeint „unbeschrifteten“ bzw. „unscheinbaren Schachtel“."},
+      {"zitat": "die Stillstellung der Zeit", "problem": "Falsche Wortwahl: gemeint ist „den Stillstand der Zeit“."},
+      {"zitat": "drückte er gegen den Metallsplitter", "problem": "Sinnfehler: Zuvor war von einer „Kerbe“ die Rede, ein Metallsplitter wurde nie erwähnt; gemeint „drückte er in die Kerbe“."},
+      {"zitat": "ein doppeltes Bodenfach sprang auf", "problem": "Schiefe Wortbildung; idiomatisch „ein Fach im doppelten Boden“ bzw. „ein Geheimfach im Boden“."},
+      {"zitat": "Drehe den Kronrad-Knopf", "problem": "Ungebräuchliche Wortbildung; gemeint „die Krone“ (im Folgesatz dann auch nur „dem Kronrad“)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfrei und gut lesbar, aber mit mehreren unidiomatischen Wortbildungen und Wortwahlfehlern."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "Er starrte fasziniert zu, wie", "problem": "„zustarren“ gibt es nicht (Vermischung von „starren“ und „zusehen“); richtig „Er sah fasziniert zu, wie“ oder „Er starrte fasziniert darauf, wie“."}
+    ],
+    "weich": [
+      {"zitat": "in einem anonymen Lederetui", "problem": "Falsche Wortwahl: „anonym“ passt nicht zu einem Gegenstand; gemeint „unscheinbaren“ bzw. „schlichten Lederetui“."},
+      {"zitat": "Während er das Gehäuse mit einem weichen Tuch reinigte, bemerkte er eine winzige, fast unsichtbare Kerbe am Rand des Gehäuses", "problem": "Störende Wiederholung von „Gehäuse“ im selben Satz; besser „an dessen Rand“."},
+      {"zitat": "Du bist spät, Elias", "problem": "Anglizismus („You're late“); deutsch „Du bist spät dran“ bzw. „Du kommst spät“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sauberes, natürliches Deutsch mit einer verunglückten Verbkonstruktion und wenigen kleineren Schiefheiten."
+  }
+}
