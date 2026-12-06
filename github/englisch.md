@@ -16,7 +16,6 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 10 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | – |  | 87,2 | [Texte](geschichten/en/unsloth--gpt-oss-20b.md) |
 | 11 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | – |  | 76,0 | [Texte](geschichten/en/lmstudio-community--gpt-oss-20b.md) |
 | 12 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | – |  | 38,2 | [Texte](geschichten/en/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
-| 13 | [lmstudio-community/phi-4-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/phi-4-GGUF) | – |  | – | [Texte](geschichten/en/phi-4.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 

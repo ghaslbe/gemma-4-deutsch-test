@@ -39,7 +39,7 @@
     "gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine": "auf Wunsch ausgelassen. Es ist das langsamste Modell im Feld (in einem verworfenen Vorlauf über zwei Minuten je Geschichte); im endgültigen Durchgang wurde es nicht mehr gemessen.",
     "lmstudio-community--gpt-oss-20b": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus.",
     "unsloth--gpt-oss-20b": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus.",
-    "openai--gpt-oss-120b": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Über LM Studio scheiterte bisher schon das Laden. Noch nicht getestet.",
+    "openai--gpt-oss-120b": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Über LM Studio scheiterte das Laden auch nach mehreren Versuchen („Engine protocol startup was aborted“). Nicht getestet.",
     "openai-gpt-oss-20b-light-uncensored-neo-imatrix": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus.",
     "phi-4": "liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Über LM Studio brach jede Antwort nach wenigen Sekunden ab (die Engine wurde mitten in der Antwort beendet). Nicht getestet."
   }
