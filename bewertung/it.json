@@ -385,6 +385,32 @@
       "weich": 16
     }
   },
+  "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine": {
+    "note": 1.2,
+    "noten_laeufe": [
+      1.0,
+      1.0,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„quelli che portavamo nel cuore“ – Perspektivbruch: plötzliche 1. Person Plural in einer Erzählung in der 3. Person; besser «quelli che si portano nel cuore» / «che portava nel cuore».",
+      "„tra le assi del legno“ – Schiefe Artikelsetzung; idiomatisch «tra le assi di legno» bzw. «tra le assi del pavimento».",
+      "„attico di suo nonno“ – Falscher Freund von engl. «attic»: «attico» ist eine Penthouse-Wohnung; gemeint «soffitta» (Staub, Dachziegel, Truhen).",
+      "„assoluta immobilità“ – Störende Wiederholung im selben Satz nach «un passero immobile nel volo» (zudem kurz zuvor «lancette … immobili»)."
+    ],
+    "kommentare": [
+      "Stilsicheres, idiomatisches Italienisch praktisch ohne Beanstandungen.",
+      "Fehlerfreies, flüssiges und idiomatisches Italienisch auf muttersprachlichem Niveau; nur eine winzige Unschärfe.",
+      "Sehr sauberes, natürlich klingendes Italienisch ohne Normverstöße; einzig «attico» für Dachboden ist ein klarer Anglizismus."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 4
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.8,
     "noten_laeufe": [

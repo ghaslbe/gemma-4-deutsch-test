@@ -1,0 +1,33 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "En pressant le remontoir, un déclic sec retentit", "problem": "Falsch bezogenes Gérondif (nicht das Klicken drückt die Krone); besser: «Lorsqu’il pressa le remontoir, un déclic sec retentit»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches und stilsicheres Französisch ohne Normverstöße; nur eine schief bezogene Gérondif-Konstruktion."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "remarut une inscription minuscule", "problem": "Nicht existierende Verbform; richtig: «remarqua une inscription minuscule»."}
+    ],
+    "weich": [
+      {"zitat": "seule une unique aiguille", "problem": "Pleonastische Dopplung («seule» + «unique»); eines genügt: «où une unique aiguille d’ébène oscillait» / «où seule une aiguille d’ébène oscillait»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssiges, gepflegtes und idiomatisches Französisch mit einer verstümmelten Verbform und einer kleinen Dopplung."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "il remarut l’objet", "problem": "Nicht existierende Verbform (zweimal, auch «Elias remarut que les aiguilles»); gemeint hier «il regarda/fixa l’objet», an der zweiten Stelle «remarqua»."}
+    ],
+    "weich": [
+      {"zitat": "sous le fermoir, un déclic sec retentit", "problem": "Falsch bezogenes Gérondif («En pressant … un minuscule bouton …, un déclic sec retentit»); besser: «Lorsqu’il pressa instinctivement un minuscule bouton …, un déclic sec retentit»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr gutes, natürlich klingendes Französisch, getrübt durch eine zweimal auftretende erfundene Verbform und eine schief bezogene Gérondif-Konstruktion."
+  }
+}

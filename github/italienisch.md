@@ -4,23 +4,37 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
-| 1 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,7 weiche Fehler | 55,1 | [Texte](geschichten/it/gemma-4-26B-A4B-it-MLX-8bit.md) |
-| 2 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 1,3 | Je Geschichte im Schnitt 0,7 harte und 0,7 weiche Fehler | 24,3 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
-| 3 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 2,0 weiche Fehler | 8,6 | [Texte](geschichten/it/gemma-4-31B-it-MLX-8bit.md) |
-| 4 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 1,7 | Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler | 82,6 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
-| 5 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 1,7 | Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 8,0 | [Texte](geschichten/it/Phi-4-reasoning-plus-MLX-4bit.md) |
-| 6 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 1,7 weiche Fehler | 76,8 | [Texte](geschichten/it/gemma-4-26b-a4b-it-mxfp4.md) |
-| 7 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 77,8 | [Texte](geschichten/it/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
-| 8 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 77,8 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-4bit.md) |
-| 9 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 2,0 | Je Geschichte im Schnitt 1,3 harte und 1,7 weiche Fehler | 80,6 | [Texte](geschichten/it/gemma-4-26b-a4b-it-4bit.md) |
-| 10 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 2,8 | Je Geschichte im Schnitt 2,3 harte und 5,3 weiche Fehler | 60,5 | [Texte](geschichten/it/unsloth--gpt-oss-20b.md) |
-| 11 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,7 weiche Fehler | 27,0 | [Texte](geschichten/it/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
-| 12 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 4,3 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 5,5 harte und 4,5 weiche Fehler | 50,7 | [Texte](geschichten/it/lmstudio-community--gpt-oss-20b.md) |
-| 13 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,1 | [Texte](geschichten/it/flung-8b-MLX-8bit.md) |
-| 14 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | – | [Texte](geschichten/it/lmstudio-community--gemma-4-26b-a4b-it.md) |
-| 15 | [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | – |  | 4,6 | [Texte](geschichten/it/gemma-4-31b-it-uncensored-heretic-ara-mlx-affine.md) |
+| 1 | [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | 1,2 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 4,6 | [Texte](geschichten/it/gemma-4-31b-it-uncensored-heretic-ara-mlx-affine.md) |
+| 2 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,7 weiche Fehler | 55,1 | [Texte](geschichten/it/gemma-4-26B-A4B-it-MLX-8bit.md) |
+| 3 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 1,3 | Je Geschichte im Schnitt 0,7 harte und 0,7 weiche Fehler | 24,3 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
+| 4 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 2,0 weiche Fehler | 8,6 | [Texte](geschichten/it/gemma-4-31B-it-MLX-8bit.md) |
+| 5 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 1,7 | Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler | 82,6 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
+| 6 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 1,7 | Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 8,0 | [Texte](geschichten/it/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 7 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 1,7 weiche Fehler | 76,8 | [Texte](geschichten/it/gemma-4-26b-a4b-it-mxfp4.md) |
+| 8 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 77,8 | [Texte](geschichten/it/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
+| 9 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,8 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 77,8 | [Texte](geschichten/it/gemma-4-26B-A4B-it-qat-4bit.md) |
+| 10 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 2,0 | Je Geschichte im Schnitt 1,3 harte und 1,7 weiche Fehler | 80,6 | [Texte](geschichten/it/gemma-4-26b-a4b-it-4bit.md) |
+| 11 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 2,8 | Je Geschichte im Schnitt 2,3 harte und 5,3 weiche Fehler | 60,5 | [Texte](geschichten/it/unsloth--gpt-oss-20b.md) |
+| 12 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,7 weiche Fehler | 27,0 | [Texte](geschichten/it/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 13 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 4,3 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 5,5 harte und 4,5 weiche Fehler | 50,7 | [Texte](geschichten/it/lmstudio-community--gpt-oss-20b.md) |
+| 14 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,1 | [Texte](geschichten/it/flung-8b-MLX-8bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
+
+## zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine – Note 1,2
+
+[zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) · [Texte](geschichten/it/gemma-4-31b-it-uncensored-heretic-ara-mlx-affine.md)
+
+Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler
+
+Einzelnoten der Läufe: 1,0 / 1,0 / 1,5
+
+**Weiche Fehler (Auswahl)**
+
+- „quelli che portavamo nel cuore“ – Perspektivbruch: plötzliche 1. Person Plural in einer Erzählung in der 3. Person; besser «quelli che si portano nel cuore» / «che portava nel cuore».
+- „tra le assi del legno“ – Schiefe Artikelsetzung; idiomatisch «tra le assi di legno» bzw. «tra le assi del pavimento».
+- „attico di suo nonno“ – Falscher Freund von engl. «attic»: «attico» ist eine Penthouse-Wohnung; gemeint «soffitta» (Staub, Dachziegel, Truhen).
+- „assoluta immobilità“ – Störende Wiederholung im selben Satz nach «un passero immobile nel volo» (zudem kurz zuvor «lancette … immobili»).
 
 ## lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit – Note 1,3
 

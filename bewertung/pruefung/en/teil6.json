@@ -1,0 +1,23 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich einwandfreies, idiomatisches und stilsicheres Englisch ohne sicher anzustreichende Stellen."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sauberes, flüssiges Englisch ohne Grammatik- oder Idiomatikfehler; allenfalls Geschmacksfragen."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, gut lesbares Englisch; kleinere Wiederholungen (‚world‘) bleiben unterhalb der Anstreichschwelle."
+  }
+}

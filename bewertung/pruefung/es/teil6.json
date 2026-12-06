@@ -1,0 +1,25 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, flüssiges und stilistisch sicheres Spanisch auf muttersprachlichem Niveau."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Se encontraba en el mismo jardín", "problem": "Bezugsfehler: zuvor war von keinem Garten die Rede (Julián saß im «salón»), «el mismo» läuft ins Leere; gemeint etwa «Se encontraba en el jardín de la casa»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches Spanisch ohne Normverstöße; nur ein ins Leere laufender Rückbezug."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, natürlich klingendes und elegantes Spanisch ohne beanstandbare Stellen."
+  }
+}

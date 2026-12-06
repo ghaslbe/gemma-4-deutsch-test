@@ -28,18 +28,3 @@ Seed 42 · 116,8 Token/s · 14,8 s gesamt · 1708 Token (davon 822 Denk-Token) �
 > 
 > Als Elias die Uhr wieder schloss, kehrte die Stille in die Werkstatt zurück. Der Staub tanzte wieder ruhig in den Lichtstrahlen. Er sah auf das Zifferblatt hinunter; die Symbole leuchteten nun sanft und beruhigend. Er wusste jetzt, dass er nicht nur ein Handwerk erbt, sondern eine Verantwortung: Er war der Hüter der Momente, die eigentlich schon vergangen waren, aber in der silbernen Uhr für immer weiterlebten.
 
-## Lauf 2
-
-Fehler: `Antwort unvollständig (Stream brach ab)`
-
-## Lauf 3
-
-Fehler: `HTTP Error 400: Bad Request {
-    "error": {
-        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
-        "type": "invalid_request_error",
-        "param": "model",
-        "code": null
-    }
-}`
-

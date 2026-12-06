@@ -2,7 +2,7 @@
 
 Hugging Face: [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) · Größe: 27,39 GB · Name auf dem Server: `gemma-4-31b-it-uncensored-heretic-ara-mlx-affine`
 
-Note Englisch: **–**
+Note Englisch: **1,0**
 
 ## Lauf 1
 

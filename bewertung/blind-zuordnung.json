@@ -143,6 +143,18 @@
   "teil5/T03": {
    "model": "flung-8b-MLX-8bit",
    "lauf": 2
+  },
+  "teil6/T01": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 3
+  },
+  "teil6/T02": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 2
+  },
+  "teil6/T03": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 1
   }
  },
  "en": {
@@ -288,6 +300,18 @@
   },
   "teil5/T03": {
    "model": "flung-8b-MLX-8bit",
+   "lauf": 1
+  },
+  "teil6/T01": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 3
+  },
+  "teil6/T02": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 2
+  },
+  "teil6/T03": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
    "lauf": 1
   }
  },
@@ -435,6 +459,18 @@
   "teil5/T03": {
    "model": "flung-8b-MLX-8bit",
    "lauf": 2
+  },
+  "teil6/T01": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 2
+  },
+  "teil6/T02": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 3
+  },
+  "teil6/T03": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 1
   }
  },
  "fr": {
@@ -581,6 +617,18 @@
   "teil5/T03": {
    "model": "flung-8b-MLX-8bit",
    "lauf": 3
+  },
+  "teil6/T01": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 2
+  },
+  "teil6/T02": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 3
+  },
+  "teil6/T03": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 1
   }
  },
  "es": {
@@ -727,6 +775,18 @@
   "teil5/T03": {
    "model": "flung-8b-MLX-8bit",
    "lauf": 1
+  },
+  "teil6/T01": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 2
+  },
+  "teil6/T02": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 1
+  },
+  "teil6/T03": {
+   "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 3
   }
  }
 }

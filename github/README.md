@@ -1,18 +1,18 @@
 # Lokale Modelle im Sprachtest: „Das Geheimnis der silbernen Taschenuhr“
 
-> **Nachtrag läuft:** Zwei weitere gemma-4-Modelle werden gerade über LM Studio gemessen und stehen noch ohne Noten und mit unvollständigen Läufen in den Tabellen: das gemma-4 31B „heretic“ und das gemma-4 26B als GGUF.
+> **Nachtrag läuft:** Das gemma-4 26B als GGUF (Q4_K_M) wird noch über LM Studio gemessen und steht bisher ohne Noten und mit unvollständigen Läufen in den Tabellen.
 
-Dreizehn lokale Modelle (acht gemma-4-Varianten, Phi-4, drei gpt-oss-20b-Varianten und FLUNG 8B) haben dieselbe Kurzgeschichte in fünf Sprachen geschrieben, je dreimal. Gemessen wurde die Geschwindigkeit, benotet wurde die Sprache.
+Vierzehn lokale Modelle (neun gemma-4-Varianten, Phi-4, drei gpt-oss-20b-Varianten und FLUNG 8B) haben dieselbe Kurzgeschichte in fünf Sprachen geschrieben, je dreimal. Gemessen wurde die Geschwindigkeit, benotet wurde die Sprache.
 
 ## Ergebnis
 
-- **Bestes Deutsch und zugleich am schnellsten:** [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) – Deutsch-Note 1,8, rund 139 Token/s, eine Geschichte in 5,8 Sekunden.
-- **Beste Sprache insgesamt:** [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) – Schnitt 1,38 über alle fünf Sprachen, in Deutsch ebenfalls 1,8. Es ist aber rund neunmal langsamer: 15 Token/s, 54 Sekunden je Geschichte.
+- **Beste Wahl für Deutsch, wenn es schnell gehen soll:** [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) – Deutsch-Note 1,8, rund 139 Token/s, eine Geschichte in 5,8 Sekunden. Es ist das schnellste Modell im Feld, und in Deutsch liegt nur ein 31B-Modell um ein Zehntel davor.
+- **Beste Sprache insgesamt: die beiden 31B-Modelle.** [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) kommt auf einen Schnitt von 1,24 (Deutsch 1,7, in 15 Texten nur 2 harte Fehler), [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) auf 1,38 (Deutsch 1,8). Der Abstand zwischen den beiden ist bei drei Texten je Sprache nicht belastbar. Beide schaffen nur rund 15 Token/s: 54 Sekunden je Geschichte beim 8-Bit-Modell, 102 Sekunden beim heretic, das vor jeder Antwort kurz nachdenkt. Das ist 9- bis 17-mal langsamer als das schnellste 26B-Modell.
 - **Deutsch ist für alle die schwierigste Sprache:** Bei gemma-4 und Phi-4 im Schnitt 1,7 harte Fehler je deutscher Geschichte, gegenüber 0,1 in Englisch und 0,5 bis 0,7 in Italienisch, Französisch und Spanisch. Typisch sind erfundene Wörter („tannten“, „Gedächängen“, „Schreibtlampe“), falsche Kasus und Genera.
 - **Die 4-Bit-Varianten des 26B-A4B liegen dicht beieinander:** 131 bis 139 Token/s und Schnittnoten von 1,68 bis 1,76. Bei drei Texten je Sprache sind diese Abstände Zufall. Nur die MXFP4-Variante fällt mit 2,14 etwas ab.
 - **8 Bit lohnt sich beim 26B-A4B kaum:** Die doppelt so große 8-Bit-Variante hat den besten 26B-Schnitt (1,60), aber nur um ein Zehntel, ist in Deutsch sogar schwächer (2,5) und rund 30 % langsamer.
 - **Nachdenkende Modelle bringen hier nichts:** Das 26B-Modell mit Denkphase (q4_0-mlx-aligned) und Phi-4 schreiben nicht besser, brauchen aber 21 bzw. 69 Sekunden je Geschichte. Phi-4 lieferte in 9 von 15 Läufen keinen vollständigen Text, weil das Nachdenken das Limit von 4000 Token aufbrauchte (dreimal gar kein Text, sechsmal abgeschnitten).
-- **gpt-oss-20b ist sprachlich klar schwächer als gemma-4:** Die drei Varianten kommen auf Schnittnoten von 2,94 bis 3,74 und liegen damit hinter allen anderen gewerteten Modellen (gemma-4: 1,38 bis 2,14; Phi-4: 2,56). Nur ihr Englisch ist brauchbar (1,7 bis 2,2). In Deutsch stehen 3,0 bis 4,8, mit im Schnitt 7 harten Fehlern je Geschichte: erfundene Wörter („filigrischen“, „Großmutterin“), falsches Genus („das Taschenuhr“). Französisch ist ähnlich schwach (6 harte Fehler je Geschichte). Schneller als die 4-Bit-Varianten des gemma-4 26B-A4B (6 bis 7 Sekunden je Geschichte) sind sie auch nicht: Sie brauchen 10 bis 15 Sekunden, weil jede Antwort mit einer Denkphase beginnt.
+- **gpt-oss-20b ist sprachlich klar schwächer als gemma-4:** Die drei Varianten kommen auf Schnittnoten von 2,94 bis 3,74 und liegen damit hinter allen anderen gewerteten Modellen (gemma-4: 1,24 bis 2,14; Phi-4: 2,56). Nur ihr Englisch ist brauchbar (1,7 bis 2,2). In Deutsch stehen 3,0 bis 4,8, mit im Schnitt 7 harten Fehlern je Geschichte: erfundene Wörter („filigrischen“, „Großmutterin“), falsches Genus („das Taschenuhr“). Französisch ist ähnlich schwach (6 harte Fehler je Geschichte). Schneller als die 4-Bit-Varianten des gemma-4 26B-A4B (6 bis 7 Sekunden je Geschichte) sind sie auch nicht: Sie brauchen 10 bis 15 Sekunden, weil jede Antwort mit einer Denkphase beginnt.
 - **FLUNG 8B kann nur Englisch:** Das erste Textmodell von Black Forest Labs ([Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit)) schreibt ordentliches Englisch (Note 1,7, kein harter Fehler), in allen anderen Sprachen aber Wortsalat: Deutsch und Italienisch 6,0 (unbrauchbar), Französisch und Spanisch 5,0, mit 20 bis 45 harten Fehlern je Text. Beispiele aus den deutschen Texten: „malerigen Walden“, „langelzige Geschichte“, „der Taschenuhr“. Außerhalb des Englischen sind die Texte zudem nur halb so lang wie verlangt (170 bis 420 statt 500 bis 600 Wörter). Laut Modellkarte ist FLUNG ein Forschungsmodell, überwiegend auf Englisch trainiert.
 
 Die Noten sind eine Tendenz, kein Messwert: drei Texte je Modell und Sprache, geprüft von einem KI-Lektor, nicht von einem Menschen gegengelesen.
@@ -23,6 +23,7 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 
 | Modell (Hugging Face) | Server | Größe | Deutsch | Englisch | Italienisch | Französisch | Spanisch | Ø Note | Wörter/s | Token/s | Zeit je Geschichte |
 |---|---|---:|:---:|:---:|:---:|:---:|:---:|:---:|---:|---:|---:|
+| [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | LM Studio | 27,39 GB | 1,7 | 1,0 | 1,2 | 1,3 | 1,0 | **1,24** | 4,9 | 15,3 | 102,2 s |
 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | oMLX | 33,02 GB | 1,8 | 1,0 | 1,3 | 1,3 | 1,5 | **1,38** | 9,4 | 14,9 | 53,8 s |
 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | oMLX | 27,34 GB | 2,5 | 1,2 | 1,3 | 1,7 | 1,3 | **1,60** | 60,3 | 97,2 | 8,8 s |
 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | oMLX | 15,26 GB | 2,3 | 1,3 | 1,8 | 1,7 | 1,3 | **1,68** | 81,9 | 131,1 | 6,7 s |
@@ -37,7 +38,6 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | LM Studio | 14,82 GB | 4,8 | 2,2 | 4,0 | 4,0 | 3,7 | **3,74** | 37,4 | 103,5 | 15,2 s |
 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | MLX-Skript (M1 Max) | 9,61 GB | 6,0 | 1,7 | 6,0 | 5,0 | 5,0 | **4,74** | 3,2 | 5,4 | 88,4 s |
 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | LM Studio | 16,76 GB | – | – | – | – | – | **–** | 36,6 | 116,8 | 14,8 s |
-| [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | LM Studio | 27,39 GB | – | – | – | – | – | **–** | 5,0 | 15,3 | 102,2 s |
 
 ## Nicht gewertet
 

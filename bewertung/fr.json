@@ -385,6 +385,34 @@
       "weich": 14
     }
   },
+  "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine": {
+    "note": 1.3,
+    "noten_laeufe": [
+      1.5,
+      1.0,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,7 harte und 1,0 weiche Fehler",
+    "fehler": [
+      "„il remarut l’objet“ – Nicht existierende Verbform (zweimal, auch «Elias remarut que les aiguilles»); gemeint hier «il regarda/fixa l’objet», an der zweiten Stelle «remarqua».",
+      "„remarut une inscription minuscule“ – Nicht existierende Verbform; richtig: «remarqua une inscription minuscule»."
+    ],
+    "weiche_fehler": [
+      "„sous le fermoir, un déclic sec retentit“ – Falsch bezogenes Gérondif («En pressant … un minuscule bouton …, un déclic sec retentit»); besser: «Lorsqu’il pressa instinctivement un minuscule bouton …, un déclic sec retentit».",
+      "„En pressant le remontoir, un déclic sec retentit“ – Falsch bezogenes Gérondif (nicht das Klicken drückt die Krone); besser: «Lorsqu’il pressa le remontoir, un déclic sec retentit».",
+      "„seule une unique aiguille“ – Pleonastische Dopplung («seule» + «unique»); eines genügt: «où une unique aiguille d’ébène oscillait» / «où seule une aiguille d’ébène oscillait»."
+    ],
+    "kommentare": [
+      "Sehr gutes, natürlich klingendes Französisch, getrübt durch eine zweimal auftretende erfundene Verbform und eine schief bezogene Gérondif-Konstruktion.",
+      "Sehr sauberes, idiomatisches und stilsicheres Französisch ohne Normverstöße; nur eine schief bezogene Gérondif-Konstruktion.",
+      "Flüssiges, gepflegtes und idiomatisches Französisch mit einer verstümmelten Verbform und einer kleinen Dopplung."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 2,
+      "weich": 3
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.7,
     "noten_laeufe": [

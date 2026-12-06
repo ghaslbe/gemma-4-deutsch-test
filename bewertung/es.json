@@ -367,6 +367,29 @@
       "weich": 26
     }
   },
+  "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine": {
+    "note": 1.0,
+    "noten_laeufe": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 0,3 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„Se encontraba en el mismo jardín“ – Bezugsfehler: zuvor war von keinem Garten die Rede (Julián saß im «salón»), «el mismo» läuft ins Leere; gemeint etwa «Se encontraba en el jardín de la casa»."
+    ],
+    "kommentare": [
+      "Sehr sauberes, idiomatisches Spanisch ohne Normverstöße; nur ein ins Leere laufender Rückbezug.",
+      "Fehlerfreies, flüssiges und stilistisch sicheres Spanisch auf muttersprachlichem Niveau.",
+      "Fehlerfreies, natürlich klingendes und elegantes Spanisch ohne beanstandbare Stellen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 1
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.3,
     "noten_laeufe": [

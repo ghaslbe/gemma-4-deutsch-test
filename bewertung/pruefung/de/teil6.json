@@ -1,0 +1,35 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Die Zeiger waren starr auf elf Minuten vor zwölf gefroren", "problem": "Anglizismus („frozen“); deutsch „waren … erstarrt“ bzw. „standen starr auf …“."},
+      {"zitat": "Mit einem ruckartigen Gefühl wurde Elias", "problem": "Unidiomatisch; „Mit einem Ruck wurde Elias …“."},
+      {"zitat": "Der Brief war an eine Frau namens Clara gerichtet", "problem": "Sinnfehler/Widerspruch: Der zitierte Brief redet „mein Kind“ an und spricht über Clara in der dritten Person, ist also gerade nicht an sie gerichtet; gemeint wohl „Der Brief handelte von einer Frau namens Clara“."},
+      {"zitat": "weil sie nicht mehr liebte", "problem": "Fehlendes Objekt wirkt unidiomatisch; „weil sie mich nicht mehr liebte“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfreies, flüssiges Deutsch mit wenigen schiefen Wendungen und einer inhaltlichen Unstimmigkeit beim Brief."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "führte ihn die Vision zu einer lose sitzenden Diele unter dem Fenster. Die Vision des Großvaters deutete", "problem": "Störende Wiederholung von „Vision“ in direkt benachbarten Sätzen; zudem schief, dass eine „Vision“ deutet – besser „Die Erscheinung des Großvaters“ bzw. „Sein Großvater“."},
+      {"zitat": "Sie hatte ihn nicht in die Vergangenheit geführt, um dort zu bleiben", "problem": "Schiefer Bezug des „um … zu“-Satzes (Subjekt ist die Uhr, bleiben soll aber Elias); richtig „damit er dort blieb“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches Deutsch auf muttersprachlichem Niveau mit nur zwei kleinen Schiefheiten."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [
+      {"zitat": "goldene Lichtstrahlen tanzten in den Partikeln, die durch die Ritzen der Dachziegel drangen", "problem": "Sinnfehler durch vertauschte Rollen: Die Staubpartikel tanzen in den Lichtstrahlen, und die Strahlen dringen durch die Ritzen."},
+      {"zitat": "die kurz zuvor summend um seinen Kopf kreiste", "problem": "Tempus: Vorzeitigkeit („kurz zuvor“) verlangt Plusquamperfekt, „gekreist war“."},
+      {"zitat": "Doch je öfter er die Uhr benutzte, desto mehr bemerkte er eine winzige Inschrift", "problem": "Sinnfehler: Eine zuvor übersehene Inschrift bemerkt man einmal, nicht „je öfter, desto mehr“; gemeint etwa „Erst nach häufigem Gebrauch bemerkte er …“ oder „desto mehr beschäftigte ihn …“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr gutes, natürliches Deutsch ohne Grammatikfehler; lediglich drei kleine logisch-sprachliche Unschärfen."
+  }
+}

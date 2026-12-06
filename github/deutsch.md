@@ -4,24 +4,41 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
-| 1 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,8 | Je Geschichte im Schnitt 1,3 harte und 2,0 weiche Fehler | 84,0 | [Texte](geschichten/de/gemma-4-26b-a4b-it-4bit.md) |
-| 2 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 1,8 | Je Geschichte im Schnitt 0,7 harte und 3,0 weiche Fehler | 9,4 | [Texte](geschichten/de/gemma-4-31B-it-MLX-8bit.md) |
-| 3 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 2,0 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 22,6 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
-| 4 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 2,0 harte und 2,0 weiche Fehler | 84,6 | [Texte](geschichten/de/gemma-4-26b-a4b-it-mxfp4.md) |
-| 5 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 2,3 | Je Geschichte im Schnitt 2,0 harte und 1,7 weiche Fehler | 79,0 | [Texte](geschichten/de/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
-| 6 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 2,3 | Je Geschichte im Schnitt 2,0 harte und 1,7 weiche Fehler | 80,1 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-4bit.md) |
-| 7 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 2,3 | Je Geschichte im Schnitt 1,7 harte und 3,0 weiche Fehler; 2 von 3 Texten abgeschnitten | 8,1 | [Texte](geschichten/de/Phi-4-reasoning-plus-MLX-4bit.md) |
-| 8 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 2,5 | Je Geschichte im Schnitt 2,7 harte und 2,7 weiche Fehler | 59,4 | [Texte](geschichten/de/gemma-4-26B-A4B-it-MLX-8bit.md) |
-| 9 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 2,8 | Je Geschichte im Schnitt 2,0 harte und 5,0 weiche Fehler | 86,6 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
-| 10 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 3,0 | Je Geschichte im Schnitt 2,7 harte und 4,7 weiche Fehler; 1 von 3 Texten abgeschnitten | 56,2 | [Texte](geschichten/de/lmstudio-community--gpt-oss-20b.md) |
-| 11 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 4,0 | Je Geschichte im Schnitt 5,0 harte und 8,7 weiche Fehler | 59,8 | [Texte](geschichten/de/unsloth--gpt-oss-20b.md) |
-| 12 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,8 | Je Geschichte im Schnitt 13,7 harte und 7,0 weiche Fehler | 37,4 | [Texte](geschichten/de/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
-| 13 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat | 25,8 | [Texte](geschichten/de/gemma-4-26b-a4b-mxfp4.md) |
-| 14 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,2 | [Texte](geschichten/de/flung-8b-MLX-8bit.md) |
-| 15 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | 36,6 | [Texte](geschichten/de/lmstudio-community--gemma-4-26b-a4b-it.md) |
-| 16 | [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | – |  | 5,1 | [Texte](geschichten/de/gemma-4-31b-it-uncensored-heretic-ara-mlx-affine.md) |
+| 1 | [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | 1,7 | Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler | 5,1 | [Texte](geschichten/de/gemma-4-31b-it-uncensored-heretic-ara-mlx-affine.md) |
+| 2 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,8 | Je Geschichte im Schnitt 1,3 harte und 2,0 weiche Fehler | 84,0 | [Texte](geschichten/de/gemma-4-26b-a4b-it-4bit.md) |
+| 3 | [lmstudio-community/gemma-4-31B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit) | 1,8 | Je Geschichte im Schnitt 0,7 harte und 3,0 weiche Fehler | 9,4 | [Texte](geschichten/de/gemma-4-31B-it-MLX-8bit.md) |
+| 4 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 2,0 | Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler | 22,6 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned.md) |
+| 5 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 2,0 harte und 2,0 weiche Fehler | 84,6 | [Texte](geschichten/de/gemma-4-26b-a4b-it-mxfp4.md) |
+| 6 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 2,3 | Je Geschichte im Schnitt 2,0 harte und 1,7 weiche Fehler | 79,0 | [Texte](geschichten/de/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
+| 7 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 2,3 | Je Geschichte im Schnitt 2,0 harte und 1,7 weiche Fehler | 80,1 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-4bit.md) |
+| 8 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 2,3 | Je Geschichte im Schnitt 1,7 harte und 3,0 weiche Fehler; 2 von 3 Texten abgeschnitten | 8,1 | [Texte](geschichten/de/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 9 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 2,5 | Je Geschichte im Schnitt 2,7 harte und 2,7 weiche Fehler | 59,4 | [Texte](geschichten/de/gemma-4-26B-A4B-it-MLX-8bit.md) |
+| 10 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 2,8 | Je Geschichte im Schnitt 2,0 harte und 5,0 weiche Fehler | 86,6 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
+| 11 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 3,0 | Je Geschichte im Schnitt 2,7 harte und 4,7 weiche Fehler; 1 von 3 Texten abgeschnitten | 56,2 | [Texte](geschichten/de/lmstudio-community--gpt-oss-20b.md) |
+| 12 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 4,0 | Je Geschichte im Schnitt 5,0 harte und 8,7 weiche Fehler | 59,8 | [Texte](geschichten/de/unsloth--gpt-oss-20b.md) |
+| 13 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,8 | Je Geschichte im Schnitt 13,7 harte und 7,0 weiche Fehler | 37,4 | [Texte](geschichten/de/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 14 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat | 25,8 | [Texte](geschichten/de/gemma-4-26b-a4b-mxfp4.md) |
+| 15 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,2 | [Texte](geschichten/de/flung-8b-MLX-8bit.md) |
+| 16 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | 36,6 | [Texte](geschichten/de/lmstudio-community--gemma-4-26b-a4b-it.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
+
+## zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine – Note 1,7
+
+[zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) · [Texte](geschichten/de/gemma-4-31b-it-uncensored-heretic-ara-mlx-affine.md)
+
+Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler
+
+Einzelnoten der Läufe: 1,5 / 1,5 / 2,0
+
+**Weiche Fehler (Auswahl)**
+
+- „goldene Lichtstrahlen tanzten in den Partikeln, die durch die Ritzen der Dachziegel drangen“ – Sinnfehler durch vertauschte Rollen: Die Staubpartikel tanzen in den Lichtstrahlen, und die Strahlen dringen durch die Ritzen.
+- „die kurz zuvor summend um seinen Kopf kreiste“ – Tempus: Vorzeitigkeit („kurz zuvor“) verlangt Plusquamperfekt, „gekreist war“.
+- „Doch je öfter er die Uhr benutzte, desto mehr bemerkte er eine winzige Inschrift“ – Sinnfehler: Eine zuvor übersehene Inschrift bemerkt man einmal, nicht „je öfter, desto mehr“; gemeint etwa „Erst nach häufigem Gebrauch bemerkte er …“ oder „desto mehr beschäftigte ihn …“.
+- „führte ihn die Vision zu einer lose sitzenden Diele unter dem Fenster. Die Vision des Großvaters deutete“ – Störende Wiederholung von „Vision“ in direkt benachbarten Sätzen; zudem schief, dass eine „Vision“ deutet – besser „Die Erscheinung des Großvaters“ bzw. „Sein Großvater“.
+- „Sie hatte ihn nicht in die Vergangenheit geführt, um dort zu bleiben“ – Schiefer Bezug des „um … zu“-Satzes (Subjekt ist die Uhr, bleiben soll aber Elias); richtig „damit er dort blieb“.
+- „Die Zeiger waren starr auf elf Minuten vor zwölf gefroren“ – Anglizismus („frozen“); deutsch „waren … erstarrt“ bzw. „standen starr auf …“.
 
 ## mlx-community/gemma-4-26b-a4b-it-4bit – Note 1,8
 

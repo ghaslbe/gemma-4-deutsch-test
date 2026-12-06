@@ -1,0 +1,30 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "tra le assi del legno", "problem": "Schiefe Artikelsetzung; idiomatisch «tra le assi di legno» bzw. «tra le assi del pavimento»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, flüssiges und idiomatisches Italienisch auf muttersprachlichem Niveau; nur eine winzige Unschärfe."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "attico di suo nonno", "problem": "Falscher Freund von engl. «attic»: «attico» ist eine Penthouse-Wohnung; gemeint «soffitta» (Staub, Dachziegel, Truhen)."},
+      {"zitat": "assoluta immobilità", "problem": "Störende Wiederholung im selben Satz nach «un passero immobile nel volo» (zudem kurz zuvor «lancette … immobili»)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, natürlich klingendes Italienisch ohne Normverstöße; einzig «attico» für Dachboden ist ein klarer Anglizismus."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [
+      {"zitat": "quelli che portavamo nel cuore", "problem": "Perspektivbruch: plötzliche 1. Person Plural in einer Erzählung in der 3. Person; besser «quelli che si portano nel cuore» / «che portava nel cuore»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilsicheres, idiomatisches Italienisch praktisch ohne Beanstandungen."
+  }
+}

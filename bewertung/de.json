@@ -418,6 +418,34 @@
       "weich": 12
     }
   },
+  "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine": {
+    "note": 1.7,
+    "noten_laeufe": [
+      1.5,
+      1.5,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„goldene Lichtstrahlen tanzten in den Partikeln, die durch die Ritzen der Dachziegel drangen“ – Sinnfehler durch vertauschte Rollen: Die Staubpartikel tanzen in den Lichtstrahlen, und die Strahlen dringen durch die Ritzen.",
+      "„die kurz zuvor summend um seinen Kopf kreiste“ – Tempus: Vorzeitigkeit („kurz zuvor“) verlangt Plusquamperfekt, „gekreist war“.",
+      "„Doch je öfter er die Uhr benutzte, desto mehr bemerkte er eine winzige Inschrift“ – Sinnfehler: Eine zuvor übersehene Inschrift bemerkt man einmal, nicht „je öfter, desto mehr“; gemeint etwa „Erst nach häufigem Gebrauch bemerkte er …“ oder „desto mehr beschäftigte ihn …“.",
+      "„führte ihn die Vision zu einer lose sitzenden Diele unter dem Fenster. Die Vision des Großvaters deutete“ – Störende Wiederholung von „Vision“ in direkt benachbarten Sätzen; zudem schief, dass eine „Vision“ deutet – besser „Die Erscheinung des Großvaters“ bzw. „Sein Großvater“.",
+      "„Sie hatte ihn nicht in die Vergangenheit geführt, um dort zu bleiben“ – Schiefer Bezug des „um … zu“-Satzes (Subjekt ist die Uhr, bleiben soll aber Elias); richtig „damit er dort blieb“.",
+      "„Die Zeiger waren starr auf elf Minuten vor zwölf gefroren“ – Anglizismus („frozen“); deutsch „waren … erstarrt“ bzw. „standen starr auf …“."
+    ],
+    "kommentare": [
+      "Sehr gutes, natürliches Deutsch ohne Grammatikfehler; lediglich drei kleine logisch-sprachliche Unschärfen.",
+      "Sehr sauberes, idiomatisches Deutsch auf muttersprachlichem Niveau mit nur zwei kleinen Schiefheiten.",
+      "Grammatisch fehlerfreies, flüssiges Deutsch mit wenigen schiefen Wendungen und einer inhaltlichen Unstimmigkeit beim Brief."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 9
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 2.3,
     "noten_laeufe": [

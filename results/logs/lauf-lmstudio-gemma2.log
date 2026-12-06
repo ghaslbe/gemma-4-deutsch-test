@@ -11,3 +11,23 @@
    it run3 | 15.3 tok/s | 97.5s | 1475 tok (denk 209) | 504 Wörter | finish=stop
    fr run1 | 15.3 tok/s | 99.6s | 1507 tok (denk 261) | 457 Wörter | finish=stop
    fr run2 | 15.2 tok/s | 102.8s | 1544 tok (denk 256) | 475 Wörter | finish=stop
+   fr run3 | 15.3 tok/s | 113.2s | 1715 tok (denk 296) | 508 Wörter | finish=stop
+   es run1 | 15.4 tok/s | 90.9s | 1381 tok (denk 241) | 486 Wörter | finish=stop
+   es run2 | 15.1 tok/s | 124.8s | 1866 tok (denk 385) | 508 Wörter | finish=stop
+   es run3 | 15.3 tok/s | 99.5s | 1508 tok (denk 280) | 491 Wörter | finish=stop
+== gemma-4-31b-it-uncensored-heretic-ara-mlx-affine: 0 Läufe offen (Versuch 2)
+== lmstudio-community/gemma-4-26b-a4b-it: 14 Läufe offen (Versuch 1)
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   FEHLER beim Laden: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
