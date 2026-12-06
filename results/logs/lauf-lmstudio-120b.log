@@ -1,0 +1,7 @@
+== openai/gpt-oss-120b: 15 Läufe offen (Versuch 1)
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"openai/gpt-oss-120b\". Error: En), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"openai/gpt-oss-120b\". Error: En), neuer Versuch in 20 s …

@@ -95,6 +95,42 @@
   "teil3/T03": {
    "model": "gemma-4-31B-it-MLX-8bit",
    "lauf": 2
+  },
+  "teil4/T01": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 1
+  },
+  "teil4/T02": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 2
+  },
+  "teil4/T03": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 1
+  },
+  "teil4/T04": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 2
+  },
+  "teil4/T05": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 3
+  },
+  "teil4/T06": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 3
+  },
+  "teil4/T07": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 2
+  },
+  "teil4/T08": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 1
+  },
+  "teil4/T09": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 3
   }
  },
  "en": {
@@ -193,6 +229,42 @@
   "teil3/T03": {
    "model": "gemma-4-31B-it-MLX-8bit",
    "lauf": 3
+  },
+  "teil4/T01": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 2
+  },
+  "teil4/T02": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 1
+  },
+  "teil4/T03": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 2
+  },
+  "teil4/T04": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 3
+  },
+  "teil4/T05": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 3
+  },
+  "teil4/T06": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 1
+  },
+  "teil4/T07": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 3
+  },
+  "teil4/T08": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 1
+  },
+  "teil4/T09": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 2
   }
  },
  "it": {
@@ -291,6 +363,42 @@
   "teil3/T03": {
    "model": "gemma-4-31B-it-MLX-8bit",
    "lauf": 3
+  },
+  "teil4/T01": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 1
+  },
+  "teil4/T02": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 2
+  },
+  "teil4/T03": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 3
+  },
+  "teil4/T04": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 3
+  },
+  "teil4/T05": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 2
+  },
+  "teil4/T06": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 1
+  },
+  "teil4/T07": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 2
+  },
+  "teil4-leer/L01": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 3
+  },
+  "teil4/T08": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 1
   }
  },
  "fr": {
@@ -388,6 +496,42 @@
   },
   "teil3/T03": {
    "model": "gemma-4-31B-it-MLX-8bit",
+   "lauf": 3
+  },
+  "teil4/T01": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 1
+  },
+  "teil4/T02": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 2
+  },
+  "teil4/T03": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 2
+  },
+  "teil4/T04": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 3
+  },
+  "teil4/T05": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 1
+  },
+  "teil4/T06": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 1
+  },
+  "teil4/T07": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 3
+  },
+  "teil4/T08": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 2
+  },
+  "teil4/T09": {
+   "model": "unsloth--gpt-oss-20b",
    "lauf": 3
   }
  },
@@ -487,6 +631,42 @@
   "teil3/T03": {
    "model": "gemma-4-31B-it-MLX-8bit",
    "lauf": 1
+  },
+  "teil4/T01": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 1
+  },
+  "teil4/T02": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 1
+  },
+  "teil4/T03": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 3
+  },
+  "teil4/T04": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 1
+  },
+  "teil4/T05": {
+   "model": "lmstudio-community--gpt-oss-20b",
+   "lauf": 2
+  },
+  "teil4/T06": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 2
+  },
+  "teil4/T07": {
+   "model": "unsloth--gpt-oss-20b",
+   "lauf": 3
+  },
+  "teil4/T08": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 2
+  },
+  "teil4/T09": {
+   "model": "openai-gpt-oss-20b-light-uncensored-neo-imatrix",
+   "lauf": 3
   }
  }
 }

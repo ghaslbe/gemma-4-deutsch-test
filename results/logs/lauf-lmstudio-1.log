@@ -1,0 +1,181 @@
+== lmstudio-community/gpt-oss-20b: 15 Läufe offen (Versuch 1)
+   geladen in 6.2s (Referenz vorher: None tok/s)
+   de run1 | 140.1 tok/s | 8.0s | 1104 tok (denk 178) | 617 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   de run2 | 99.3 tok/s | 13.5s | 1317 tok (denk 292) | 675 Wörter | finish=stop
+   de run3 | 105.7 tok/s | 37.9s | 4000 tok (denk 3247) | 475 Wörter | finish=length
+   en run1 | 112.7 tok/s | 9.1s | 1013 tok (denk 187) | 658 Wörter | finish=stop
+   en run2 | 114.9 tok/s | 9.0s | 1021 tok (denk 151) | 695 Wörter | finish=stop
+   en run3 | 110.9 tok/s | 16.8s | 1851 tok (denk 1050) | 630 Wörter | finish=stop
+   it run1 | 102.5 tok/s | 10.6s | 1074 tok (denk 235) | 522 Wörter | finish=stop
+   it run2 | 113.1 tok/s | 11.3s | 1267 tok (denk 201) | 635 Wörter | finish=stop
+   it run3 | 105.2 tok/s | 38.1s | 4000 tok (denk 3997) | 0 Wörter | finish=length
+   fr run1 | 105.7 tok/s | 11.3s | 1176 tok (denk 231) | 638 Wörter | finish=stop
+   fr run2 | 109.8 tok/s | 10.7s | 1163 tok (denk 220) | 618 Wörter | finish=stop
+   fr run3 | 113.3 tok/s | 11.2s | 1261 tok (denk 241) | 685 Wörter | finish=stop
+   es run1 | 104.1 tok/s | 11.0s | 1138 tok (denk 218) | 667 Wörter | finish=stop
+   es run2 | 114.7 tok/s | 11.4s | 1303 tok (denk 500) | 601 Wörter | finish=stop
+   es run3 | 104.7 tok/s | 11.6s | 1206 tok (denk 360) | 615 Wörter | finish=stop
+   9 Läufe deutlich langsamer als die übrigen: werden wiederholt
+== lmstudio-community/gpt-oss-20b: 9 Läufe offen (Versuch 2)
+   geladen in 0.1s (Referenz vorher: None tok/s)
+   de run2 | 109.6 tok/s | 11.8s | 1282 tok (denk 256) | 663 Wörter | finish=stop
+   de run3 | 107.0 tok/s | 37.5s | 4000 tok (denk 3708) | 179 Wörter | finish=length
+   en run3 | 116.6 tok/s | 9.3s | 1065 tok (denk 185) | 707 Wörter | finish=stop
+   it run1 | 105.0 tok/s | 10.3s | 1074 tok (denk 235) | 522 Wörter | finish=stop
+   it run3 | 106.2 tok/s | 37.7s | 4000 tok (denk 3997) | 0 Wörter | finish=length
+   fr run1 | 109.0 tok/s | 10.9s | 1176 tok (denk 231) | 638 Wörter | finish=stop
+   fr run2 | 107.9 tok/s | 10.8s | 1163 tok (denk 220) | 618 Wörter | finish=stop
+   es run1 | 112.0 tok/s | 10.3s | 1138 tok (denk 218) | 667 Wörter | finish=stop
+   es run3 | 105.8 tok/s | 11.5s | 1206 tok (denk 360) | 615 Wörter | finish=stop
+== lmstudio-community/gpt-oss-20b: 0 Läufe offen (Versuch 3)
+== unsloth/gpt-oss-20b: 15 Läufe offen (Versuch 1)
+   geladen in 5.7s (Referenz vorher: None tok/s)
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"unsloth/gpt-oss-20b\". Error: En), neuer Versuch in 20 s …
+   de run1 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"unsloth/gpt-oss-20b\". Error: En), neuer Versuch in 20 s …
+   de run2 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"unsloth/gpt-oss-20b\". Error: En), neuer Versuch in 20 s …
+   de run3 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   en run1 | 148.4 tok/s | 9.3s | 1033 tok (denk 251) | 607 Wörter | finish=stop
+   en run2 | 148.0 tok/s | 7.9s | 1158 tok (denk 311) | 689 Wörter | finish=stop
+   en run3 | 147.9 tok/s | 8.3s | 1223 tok (denk 281) | 755 Wörter | finish=stop
+   it run1 | 147.4 tok/s | 8.7s | 1269 tok (denk 331) | 545 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   it run2 | 147.8 tok/s | 10.9s | 1156 tok (denk 141) | 598 Wörter | finish=stop
+   it run3 | 147.3 tok/s | 9.1s | 1333 tok (denk 363) | 551 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   fr run1 FEHLER: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"unsloth/gpt-oss-20b\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+   fr run2 | 145.6 tok/s | 14.2s | 1900 tok (denk 605) | 837 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   fr run3 | 147.2 tok/s | 11.5s | 1351 tok (denk 383) | 642 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   es run1 | 147.9 tok/s | 10.0s | 1121 tok (denk 295) | 613 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   es run2 | 148.1 tok/s | 9.5s | 1060 tok (denk 231) | 601 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"unsloth/gpt-oss-20b\". Error: En), neuer Versuch in 20 s …
+   es run3 FEHLER: Antwort unvollständig (Stream brach ab)
+== unsloth/gpt-oss-20b: 5 Läufe offen (Versuch 2)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"unsloth/gpt-oss-20b\". Error: En), neuer Versuch in 20 s …
+   geladen in 2.3s (Referenz vorher: None tok/s)
+   de run1 | 147.7 tok/s | 8.0s | 1167 tok (denk 151) | 651 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   de run2 | 147.8 tok/s | 10.2s | 1156 tok (denk 239) | 589 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   de run3 | 147.3 tok/s | 11.8s | 1391 tok (denk 309) | 706 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   fr run1 | 146.3 tok/s | 13.9s | 1681 tok (denk 431) | 847 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   es run3 | 147.0 tok/s | 16.7s | 1534 tok (denk 394) | 846 Wörter | finish=stop
+== unsloth/gpt-oss-20b: 0 Läufe offen (Versuch 3)
+== openai-gpt-oss-20b-light-uncensored-neo-imatrix: 15 Läufe offen (Versuch 1)
+   geladen in 0.5s (Referenz vorher: None tok/s)
+   de run1 | 122.8 tok/s | 9.4s | 1146 tok (denk 531) | 376 Wörter | finish=stop
+   de run2 | 98.2 tok/s | 11.2s | 1089 tok (denk 280) | 517 Wörter | finish=stop
+   de run3 | 100.1 tok/s | 18.4s | 1831 tok (denk 814) | 652 Wörter | finish=stop
+   en run1 | 99.9 tok/s | 15.9s | 1571 tok (denk 836) | 607 Wörter | finish=stop
+   Fehler ([Errno 54] Connection reset by peer), neuer Versuch in 20 s …
+   en run2 | 97.5 tok/s | 15.5s | 1490 tok (denk 715) | 645 Wörter | finish=stop
+   en run3 | 97.8 tok/s | 14.6s | 1418 tok (denk 607) | 629 Wörter | finish=stop
+   it run1 | 103.5 tok/s | 13.8s | 1418 tok (denk 517) | 510 Wörter | finish=stop
+   it run2 | 98.9 tok/s | 25.4s | 2500 tok (denk 1476) | 620 Wörter | finish=stop
+   it run3 | 102.1 tok/s | 16.8s | 1708 tok (denk 930) | 454 Wörter | finish=stop
+   fr run1 | 105.5 tok/s | 12.3s | 1283 tok (denk 527) | 478 Wörter | finish=stop
+   fr run2 | 101.3 tok/s | 17.4s | 1755 tok (denk 1002) | 527 Wörter | finish=stop
+   fr run3 | 97.6 tok/s | 18.2s | 1766 tok (denk 1060) | 463 Wörter | finish=stop
+   es run1 | 102.2 tok/s | 10.8s | 1094 tok (denk 317) | 578 Wörter | finish=stop
+   es run2 | 97.9 tok/s | 10.8s | 1050 tok (denk 242) | 607 Wörter | finish=stop
+   es run3 | 104.8 tok/s | 12.5s | 1307 tok (denk 542) | 551 Wörter | finish=stop
+   5 Läufe deutlich langsamer als die übrigen: werden wiederholt
+== openai-gpt-oss-20b-light-uncensored-neo-imatrix: 5 Läufe offen (Versuch 2)
+   geladen in 0.1s (Referenz vorher: None tok/s)
+   de run2 | 104.3 tok/s | 16.3s | 1685 tok (denk 683) | 609 Wörter | finish=stop
+   en run2 | 108.8 tok/s | 11.7s | 1254 tok (denk 709) | 426 Wörter | finish=stop
+   en run3 | 104.2 tok/s | 15.4s | 1593 tok (denk 819) | 637 Wörter | finish=stop
+   fr run3 | 97.7 tok/s | 15.2s | 1478 tok (denk 781) | 476 Wörter | finish=stop
+   es run2 | 108.5 tok/s | 8.5s | 908 tok (denk 244) | 477 Wörter | finish=stop
+== openai-gpt-oss-20b-light-uncensored-neo-imatrix: 0 Läufe offen (Versuch 3)
+== phi-4: 15 Läufe offen (Versuch 1)
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"phi-4\". Error: Engine protocol ), neuer Versuch in 20 s …
+   geladen in 6.3s (Referenz vorher: None tok/s)
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   de run1 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   de run2 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   de run3 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   en run1 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   en run2 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …

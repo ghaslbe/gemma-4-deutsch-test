@@ -1,6 +1,6 @@
 # Lokale Modelle im Sprachtest: „Das Geheimnis der silbernen Taschenuhr“
 
-> **Nachtrag läuft:** Die gpt-oss-Modelle und phi-4 (GGUF) werden gerade über LM Studio nachgemessen. Sie stehen schon in den Tabellen, aber noch ohne Noten und teils mit unvollständigen Läufen. Ihre Geschwindigkeit ist nur eingeschränkt vergleichbar: anderer Server, und auf dem Rechner lief während der Messung parallel ein weiteres Programm.
+> **Nachtrag läuft:** Drei gpt-oss-20b-Modelle (GGUF) sind über LM Studio nachgemessen und stehen in den Tabellen, die Noten folgen. Ihre Geschwindigkeit ist nur eingeschränkt mit den oMLX-Zahlen vergleichbar: anderer Server, keine Referenzmessung, und auf dem Rechner lief während der Messung parallel ein weiteres Programm.
 
 Neun lokale Modelle (acht gemma-4-Varianten und Phi-4) haben dieselbe Kurzgeschichte in fünf Sprachen geschrieben, je dreimal. Gemessen wurde die Geschwindigkeit, benotet wurde die Sprache.
 
@@ -39,7 +39,7 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 
 - [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) (14,51 GB): Basismodell ohne Instruktions-Training („-it“ fehlt im Namen). Es lieferte in zwei deutschen Probeläufen nur Wortsalat und wurde nicht weiter getestet.
 - [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) (27,39 GB): auf Wunsch ausgelassen. Es ist das langsamste Modell im Feld (in einem verworfenen Vorlauf über zwei Minuten je Geschichte); im endgültigen Durchgang wurde es nicht mehr gemessen.
-- [lmstudio-community/gpt-oss-120b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-120b-GGUF) (59,03 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Die Messung über LM Studio steht noch aus.
+- [lmstudio-community/gpt-oss-120b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-120b-GGUF) (59,03 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Über LM Studio scheiterte bisher schon das Laden. Noch nicht getestet.
 
 ## Berichte
 
