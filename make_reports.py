@@ -80,6 +80,9 @@ def main():
             return full(m)
         return f"[{full(m)}](https://huggingface.co/{repo or full(m)})"
 
+    def server(m):
+        return (info.get(m) or {}).get("server") or "–"
+
     def size(m):
         return ((info.get(m) or {}).get("estimated_size_formatted") or "–").replace(".", ",")
 
@@ -124,10 +127,10 @@ def main():
     L = ["# Lokale Modelle im Sprachtest: „Das Geheimnis der silbernen Taschenuhr“", ""]
     L += meta.get("fazit", []) + ["", "## Gesamtübersicht", "",
           "Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkeit als Median über alle Läufe.", "",
-          "| Modell (Hugging Face) | Größe | " + " | ".join(LANGS.values()) + " | Ø Note | Wörter/s | Token/s | Zeit je Geschichte |",
-          "|---|---:|" + ":---:|" * len(LANGS) + ":---:|---:|---:|---:|"]
+          "| Modell (Hugging Face) | Server | Größe | " + " | ".join(LANGS.values()) + " | Ø Note | Wörter/s | Token/s | Zeit je Geschichte |",
+          "|---|---|---:|" + ":---:|" * len(LANGS) + ":---:|---:|---:|---:|"]
     for r in by_avg:
-        L.append(f"| {link(r['model'])} | {size(r['model'])} | " + " | ".join(fmt(r["notes"][l]) for l in LANGS) +
+        L.append(f"| {link(r['model'])} | {server(r['model'])} | {size(r['model'])} | " + " | ".join(fmt(r["notes"][l]) for l in LANGS) +
                  f" | **{f2(r['avg'])}** | {fmt(r['wps'])} | {fmt(r['tok_s'])} | {fmt(r['total'], ' s')} |")
     excl = [r for r in rows if r["excluded"]]
     if excl or failed:
@@ -152,10 +155,10 @@ def main():
          "Sortiert nach **Wörtern pro Sekunde**: sichtbarer Text geteilt durch die gesamte Antwortzeit. "
          "Das ist die Zahl, die man beim Warten spürt, denn Denk-Token (Reasoning) kosten Zeit, liefern aber keinen Text. "
          "Alle Werte sind Mediane über alle Läufe und Sprachen.", "",
-         "| # | Modell (Hugging Face) | Größe | Wörter/s | Token/s | Zeit je Geschichte | Zeit bis 1. Token | Denk-Token | Ladezeit | Läufe |",
-         "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
+         "| # | Modell (Hugging Face) | Server | Größe | Wörter/s | Token/s | Zeit je Geschichte | Zeit bis 1. Token | Denk-Token | Ladezeit | Läufe |",
+         "|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for i, r in enumerate(by_speed, 1):
-        L.append(f"| {i} | {link(r['model'])} | {size(r['model'])} | {fmt(r['wps'])} | {fmt(r['tok_s'])} | {fmt(r['total'], ' s')} | "
+        L.append(f"| {i} | {link(r['model'])} | {server(r['model'])} | {size(r['model'])} | {fmt(r['wps'])} | {fmt(r['tok_s'])} | {fmt(r['total'], ' s')} | "
                  f"{fmt(r['ttft'], ' s')} | {fmt(int(r['think']) if r['think'] is not None else None)} | {fmt(r['load'], ' s')} | {r['n']} |")
     L += ["", "Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in der Zeit je Geschichte enthalten. "
           "Ein Strich bedeutet: Das Modell lag bei der Messung schon im Speicher.", "",

@@ -1,92 +1,104 @@
 {
-  "OpenAI-20B-MAO-uncensored-NEO-Q5_1": {
-    "display_name": "DavidAU/OpenAI-20B-MAO-uncensored-NEO-Q5_1",
-    "estimated_size_formatted": "14.82 GB",
-    "engine_type": "batched",
-    "hf_repo": ""
-  },
   "Phi-4-reasoning-plus-MLX-4bit": {
     "display_name": "lmstudio-community/Phi-4-reasoning-plus-MLX-4bit",
     "estimated_size_formatted": "8.06 GB",
-    "engine_type": "batched"
+    "engine_type": "batched",
+    "server": "oMLX"
   },
   "gemma-4-26B-A4B-it-MLX-8bit": {
     "display_name": "lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit",
     "estimated_size_formatted": "27.34 GB",
-    "engine_type": "vlm"
+    "engine_type": "vlm",
+    "server": "oMLX"
   },
   "gemma-4-26B-A4B-it-Q4_K_M": {
     "display_name": "lmstudio-community/gemma-4-26B-A4B-it-Q4_K_M",
     "estimated_size_formatted": "16.76 GB",
-    "engine_type": "vlm"
+    "engine_type": "vlm",
+    "server": "oMLX"
   },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "display_name": "lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit",
     "estimated_size_formatted": "15.26 GB",
-    "engine_type": "vlm"
+    "engine_type": "vlm",
+    "server": "oMLX"
   },
   "gemma-4-26B-A4B-it-qat-4bit": {
     "display_name": "mlx-community/gemma-4-26B-A4B-it-qat-4bit",
     "estimated_size_formatted": "15.26 GB",
-    "engine_type": "vlm"
+    "engine_type": "vlm",
+    "server": "oMLX"
   },
   "gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned": {
     "display_name": "mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned",
     "estimated_size_formatted": "15.44 GB",
-    "engine_type": "batched"
+    "engine_type": "batched",
+    "server": "oMLX"
   },
   "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit": {
     "display_name": "ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
     "estimated_size_formatted": "15.00 GB",
-    "engine_type": "vlm"
+    "engine_type": "vlm",
+    "server": "oMLX"
   },
   "gemma-4-26b-a4b-it-4bit": {
     "display_name": "mlx-community/gemma-4-26b-a4b-it-4bit",
     "estimated_size_formatted": "15.00 GB",
-    "engine_type": "vlm"
+    "engine_type": "vlm",
+    "server": "oMLX"
   },
   "gemma-4-26b-a4b-it-mxfp4": {
     "display_name": "mlx-community/gemma-4-26b-a4b-it-mxfp4",
     "estimated_size_formatted": "14.23 GB",
-    "engine_type": "vlm"
+    "engine_type": "vlm",
+    "server": "oMLX"
   },
   "gemma-4-26b-a4b-mxfp4": {
     "display_name": "mlx-community/gemma-4-26b-a4b-mxfp4",
     "estimated_size_formatted": "14.51 GB",
-    "engine_type": "vlm"
+    "engine_type": "vlm",
+    "server": "oMLX"
   },
   "gemma-4-31B-it-MLX-8bit": {
     "display_name": "lmstudio-community/gemma-4-31B-it-MLX-8bit",
     "estimated_size_formatted": "33.02 GB",
-    "engine_type": "vlm"
+    "engine_type": "vlm",
+    "server": "oMLX"
   },
   "gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine": {
     "display_name": "zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine",
     "estimated_size_formatted": "27.39 GB",
-    "engine_type": "vlm"
+    "engine_type": "vlm",
+    "server": "oMLX"
   },
-  "gpt-oss-120b-MXFP4": {
-    "display_name": "lmstudio-community/gpt-oss-120b-MXFP4",
-    "estimated_size_formatted": "59.03 GB",
-    "engine_type": "batched",
-    "hf_repo": "lmstudio-community/gpt-oss-120b-GGUF"
-  },
-  "gpt-oss-20b-MXFP4": {
-    "display_name": "lmstudio-community/gpt-oss-20b-MXFP4",
+  "lmstudio-community--gpt-oss-20b": {
+    "display_name": "lmstudio-community/gpt-oss-20b-GGUF (MXFP4)",
+    "hf_repo": "lmstudio-community/gpt-oss-20b-GGUF",
     "estimated_size_formatted": "11.28 GB",
-    "engine_type": "batched",
-    "hf_repo": "lmstudio-community/gpt-oss-20b-GGUF"
+    "server": "LM Studio"
   },
-  "gpt-oss-20b-Q4_K_S": {
-    "display_name": "unsloth/gpt-oss-20b-Q4_K_S",
+  "unsloth--gpt-oss-20b": {
+    "display_name": "unsloth/gpt-oss-20b-GGUF (Q4_K_S)",
+    "hf_repo": "unsloth/gpt-oss-20b-GGUF",
     "estimated_size_formatted": "10.82 GB",
-    "engine_type": "batched",
-    "hf_repo": "unsloth/gpt-oss-20b-GGUF"
+    "server": "LM Studio"
   },
-  "phi-4-Q4_K_M": {
-    "display_name": "lmstudio-community/phi-4-Q4_K_M",
+  "openai--gpt-oss-120b": {
+    "display_name": "lmstudio-community/gpt-oss-120b-GGUF (MXFP4)",
+    "hf_repo": "lmstudio-community/gpt-oss-120b-GGUF",
+    "estimated_size_formatted": "59.03 GB",
+    "server": "LM Studio"
+  },
+  "openai-gpt-oss-20b-light-uncensored-neo-imatrix": {
+    "display_name": "DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1)",
+    "hf_repo": "",
+    "estimated_size_formatted": "14.82 GB",
+    "server": "LM Studio"
+  },
+  "phi-4": {
+    "display_name": "lmstudio-community/phi-4-GGUF (Q4_K_M)",
+    "hf_repo": "lmstudio-community/phi-4-GGUF",
     "estimated_size_formatted": "8.43 GB",
-    "engine_type": "batched",
-    "hf_repo": "lmstudio-community/phi-4-GGUF"
+    "server": "LM Studio"
   }
 }

@@ -1,0 +1,17 @@
+== lmstudio-community/gpt-oss-20b: 15 Läufe offen (Versuch 1)
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"gemma-4-26b-a4b-it@4bit\". Error), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"gemma-4-26b-a4b-it@4bit\". Error), neuer Versuch in 20 s …
+   FEHLER beim Laden: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"gemma-4-26b-a4b-it@4bit\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+== unsloth/gpt-oss-20b: 15 Läufe offen (Versuch 1)
+   geladen in 2.3s (Referenz vorher: 144.7 tok/s)
