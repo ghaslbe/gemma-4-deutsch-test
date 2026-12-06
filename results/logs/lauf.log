@@ -126,3 +126,47 @@
    fr run1 | 57.5 tok/s | 70.0s | 4000 tok (denk 3118) | 470 Wörter | finish=length
    fr run2 | 57.5 tok/s | 69.9s | 4000 tok (denk 3999) | 0 Wörter | finish=length
    fr run3 | 57.5 tok/s | 69.9s | 4000 tok (denk 3999) | 0 Wörter | finish=length
+   es run1 | 57.8 tok/s | 59.6s | 3422 tok (denk 2359) | 626 Wörter | finish=stop
+   es run2 | 57.5 tok/s | 69.9s | 4000 tok (denk 3519) | 277 Wörter | finish=length
+   es run3 | 57.5 tok/s | 69.9s | 4000 tok (denk 3999) | 0 Wörter | finish=length
+   Referenz nachher: 143.2 tok/s
+== Phi-4-reasoning-plus-MLX-4bit: 0 Läufe offen (Versuch 2)
+== phi-4-Q4_K_M: 15 Läufe offen (Versuch 1)
+   FEHLER beim Laden: HTTP Error 409: Conflict {"error":{"message":"Splash cannot serve 'phi-4-Q4_K_M': Splash serves Qwen3.8-27B, Qwen3.6-35B-A3B, Qwen3.8-Flash-Next, Qwen3.5-122B-A10B, Flint and Inkling-2-Mini only","type":"invalid_request_error","param":null,"code":null}}
+== gpt-oss-20b-MXFP4: 15 Läufe offen (Versuch 1)
+   FEHLER beim Laden: HTTP Error 409: Conflict {"error":{"message":"Splash cannot serve 'gpt-oss-20b-MXFP4': Splash serves Qwen3.8-27B, Qwen3.6-35B-A3B, Qwen3.8-Flash-Next, Qwen3.5-122B-A10B, Flint and Inkling-2-Mini only","type":"invalid_request_error","param":null,"code":null}}
+== gpt-oss-20b-Q4_K_S: 15 Läufe offen (Versuch 1)
+   FEHLER beim Laden: HTTP Error 409: Conflict {"error":{"message":"Splash cannot serve 'gpt-oss-20b-Q4_K_S': Splash serves Qwen3.8-27B, Qwen3.6-35B-A3B, Qwen3.8-Flash-Next, Qwen3.5-122B-A10B, Flint and Inkling-2-Mini only","type":"invalid_request_error","param":null,"code":null}}
+== OpenAI-20B-MAO-uncensored-NEO-Q5_1: 15 Läufe offen (Versuch 1)
+   FEHLER beim Laden: HTTP Error 409: Conflict {"error":{"message":"Splash cannot serve 'OpenAI-20B-MAO-uncensored-NEO-Q5_1': Splash serves Qwen3.8-27B, Qwen3.6-35B-A3B, Qwen3.8-Flash-Next, Qwen3.5-122B-A10B, Flint and Inkling-2-Mini only","type":"invalid_request_error","param":null,"code":null}}
+== gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned: 15 Läufe offen (Versuch 1)
+   geladen in 24.2s (Referenz vorher: 143.4 tok/s)
+   de run1 | 120.6 tok/s | 26.9s | 3220 tok (denk 2316) | 532 Wörter | finish=stop
+   de run2 | 121.4 tok/s | 23.7s | 2853 tok (denk 1963) | 535 Wörter | finish=stop
+   de run3 | 122.6 tok/s | 18.7s | 2269 tok (denk 1386) | 530 Wörter | finish=stop
+   en run1 | 121.1 tok/s | 25.0s | 3003 tok (denk 2296) | 566 Wörter | finish=stop
+   en run2 | 122.2 tok/s | 20.6s | 2497 tok (denk 1804) | 558 Wörter | finish=stop
+   en run3 | 118.8 tok/s | 34.0s | 4000 tok (denk 3997) | 0 Wörter | finish=length
+   it run1 | 121.5 tok/s | 22.8s | 2704 tok (denk 1783) | 554 Wörter | finish=stop
+   it run2 | 122.6 tok/s | 18.6s | 2262 tok (denk 1361) | 526 Wörter | finish=stop
+   it run3 | 121.8 tok/s | 21.7s | 2620 tok (denk 1735) | 528 Wörter | finish=stop
+   fr run1 | 121.5 tok/s | 22.5s | 2712 tok (denk 1879) | 506 Wörter | finish=stop
+   fr run2 | 122.1 tok/s | 20.4s | 2466 tok (denk 1627) | 511 Wörter | finish=stop
+   fr run3 | 122.6 tok/s | 19.1s | 2316 tok (denk 1486) | 494 Wörter | finish=stop
+   es run1 | 122.6 tok/s | 19.0s | 2309 tok (denk 1540) | 535 Wörter | finish=stop
+   es run2 | 121.9 tok/s | 21.1s | 2552 tok (denk 1672) | 616 Wörter | finish=stop
+   es run3 | 122.0 tok/s | 21.2s | 2559 tok (denk 1780) | 554 Wörter | finish=stop
+   Referenz nachher: 143.0 tok/s
+== gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned: 0 Läufe offen (Versuch 2)
+== gpt-oss-120b-MXFP4: 15 Läufe offen (Versuch 1)
+   FEHLER beim Laden: HTTP Error 409: Conflict {"error":{"message":"Splash cannot serve 'gpt-oss-120b-MXFP4': Splash serves Qwen3.8-27B, Qwen3.6-35B-A3B, Qwen3.8-Flash-Next, Qwen3.5-122B-A10B, Flint and Inkling-2-Mini only","type":"invalid_request_error","param":null,"code":null}}
+== gemma-4-31B-it-MLX-8bit: 15 Läufe offen (Versuch 1)
+   geladen in 49.8s (Referenz vorher: 143.2 tok/s)
+   de run1 | 14.9 tok/s | 56.7s | 841 tok (denk 0) | 533 Wörter | finish=stop
+   de run2 | 14.9 tok/s | 57.3s | 849 tok (denk 0) | 537 Wörter | finish=stop
+   de run3 | 14.9 tok/s | 55.1s | 817 tok (denk 0) | 507 Wörter | finish=stop
+   en run1 | 14.9 tok/s | 47.2s | 700 tok (denk 0) | 553 Wörter | finish=stop
+   en run2 | 14.8 tok/s | 45.7s | 674 tok (denk 0) | 549 Wörter | finish=stop
+   en run3 | 15.0 tok/s | 44.8s | 668 tok (denk 0) | 535 Wörter | finish=stop
+   it run1 | 15.0 tok/s | 56.6s | 842 tok (denk 0) | 485 Wörter | finish=stop
+   it run2 | 14.9 tok/s | 59.0s | 877 tok (denk 0) | 495 Wörter | finish=stop

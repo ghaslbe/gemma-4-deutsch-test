@@ -1,0 +1,36 @@
+{
+  "model": "gemma-4-31B-it-MLX-8bit",
+  "lang": "de",
+  "seed": 44,
+  "max_tokens": 4000,
+  "ttft_s": 0.23,
+  "total_s": 55.1,
+  "completion_tokens": 817,
+  "reasoning_tokens": 0,
+  "tok_per_s": 14.9,
+  "words": 507,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 817,
+    "total_tokens": 880,
+    "input_tokens": 63,
+    "output_tokens": 817,
+    "prompt_tokens_details": {
+      "cached_tokens": 56
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "time_to_first_token": 0.21,
+    "time_to_first_visible_token": 0.21,
+    "total_time": 55.07,
+    "prompt_eval_duration": 0.21,
+    "generation_duration": 54.86,
+    "prompt_tokens_per_second": 33.0,
+    "generation_tokens_per_second": 14.89
+  },
+  "text": "**Das Geheimnis der silbernen Taschenuhr**\n\nElias war ein Sammler von Dingen, die die Welt vergessen hatte. In seinem kleinen Antiquariat in einer schmalen Gasse von Prag stapelten sich vergilbte Karten, staubige Folianten und mechanische Spielereien aus vergangenen Jahrhunderten. Doch das kostbarste Stück seiner Sammlung war eine silberne Taschenuhr, die er vor Jahren auf einem Flohmarkt in einer anonymen Schachtel gefunden hatte.\n\nDie Uhr war wunderschön, gefertigt aus geschliffenem Sterlingsilber mit einer Gravur von Sternbildern auf dem Deckel. Doch sie hatte einen Makel: Die Zeiger bewegten sich nicht. Egal, wie oft Elias sie aufzog oder welche Feder er ersetzte, die Uhr blieb starr auf fünf vor zwölf stehen. Für ihn war sie ein melancholisches Symbol für die Stillstellung der Zeit, bis zu jenem regnerischen Dienstagabend.\n\nAls Elias die Uhr unter seinem Vergrößerungsglas untersuchte, bemerkte er eine winzige, fast unsichtbare Kerbe am Rand des Gehäuses. Mit einer präzisen Pinzette drückte er gegen den Metallsplitter. Ein leises Klicken ertönte, und ein doppeltes Bodenfach sprang auf. Darin lag kein Schmuckstück und kein Brief, sondern ein winziger, handgeschriebener Zettel aus Pergament. Die Tinte war verblasst, doch die Worte waren noch lesbar: *„Die Zeit heilt nicht alle Wunden, aber sie bewahrt die Momente. Drehe den Kronrad-Knopf gegen den Uhrzeigersinn, wenn die Sehnsucht zu groß wird.“*\n\nElias starrte die Uhr an. Er dachte an seine verstorbene Frau Clara, deren Lachen noch immer in den Winkeln seines Ladens zu hallen schien. Seit fünf Jahren war sein Leben so still wie die Zeiger dieser Uhr. Mit zitternden Fingern griff er nach dem Kronrad und drehte es vorsichtig nach links.\n\nZuerst passierte nichts. Dann begann die Uhr zu vibrieren, und ein sanftes, goldenes Licht drang aus dem Zifferblatt. Plötzlich veränderte sich die Luft im Raum; der Geruch von altem Papier wich dem Duft von frischen Pfirsichen und Sommerregen – Claras Lieblingsduft. Die Welt um ihn herum verschwamm, und für einen Moment war die Zeit tatsächlich aufgehoben.\n\nElias sah sie. Clara stand am anderen Ende des Raumes, so lebendig und strahlend wie an ihrem letzten gemeinsamen Tag. Sie lächelte ihn an, ein Lächeln, das all den Schmerz der letzten Jahre für einen Augenblick vertrieb. Sie sprach nicht, doch ihr Blick sagte alles: *„Lebe weiter, Elias. Ich bin in jedem Moment, den du genießt.“*\n\nSo wie das Licht gekommen war, verschwand es auch wieder. Die Uhr gab ein letztes, metallisches Klicken von sich, und die Zeiger begannen plötzlich zu ticken. Rhythmisches, stetiges Ticken, das die Stille des Ladens füllte. Die Uhr lief wieder, doch sie zeigte nicht mehr die aktuelle Zeit an. Sie lief rückwärts, langsam und stetig, als wollte sie ihn daran erinnern, dass die Vergangenheit ein Ort ist, den man besuchen, aber nicht bewohnen kann.\n\nElias legte die Uhr behutsam zurück in ihr Samtgefach. Er wusste nun, dass das Geheimnis der silbernen Taschenuhr nicht darin lag, die Zeit zurückzudrehen, sondern darin, den Mut zu finden, die Zeit wieder fließen zu lassen. Er löschte das Licht in seinem Laden, schloss die Tür und trat zum ersten Mal seit Jahren mit einem Lächeln hinaus in den Regen der Stadt.",
+  "reasoning": "",
+  "load_s": 49.8
+}

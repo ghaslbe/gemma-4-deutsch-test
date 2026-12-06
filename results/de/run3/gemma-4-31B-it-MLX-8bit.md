@@ -1,0 +1,17 @@
+**Das Geheimnis der silbernen Taschenuhr**
+
+Elias war ein Sammler von Dingen, die die Welt vergessen hatte. In seinem kleinen Antiquariat in einer schmalen Gasse von Prag stapelten sich vergilbte Karten, staubige Folianten und mechanische Spielereien aus vergangenen Jahrhunderten. Doch das kostbarste Stück seiner Sammlung war eine silberne Taschenuhr, die er vor Jahren auf einem Flohmarkt in einer anonymen Schachtel gefunden hatte.
+
+Die Uhr war wunderschön, gefertigt aus geschliffenem Sterlingsilber mit einer Gravur von Sternbildern auf dem Deckel. Doch sie hatte einen Makel: Die Zeiger bewegten sich nicht. Egal, wie oft Elias sie aufzog oder welche Feder er ersetzte, die Uhr blieb starr auf fünf vor zwölf stehen. Für ihn war sie ein melancholisches Symbol für die Stillstellung der Zeit, bis zu jenem regnerischen Dienstagabend.
+
+Als Elias die Uhr unter seinem Vergrößerungsglas untersuchte, bemerkte er eine winzige, fast unsichtbare Kerbe am Rand des Gehäuses. Mit einer präzisen Pinzette drückte er gegen den Metallsplitter. Ein leises Klicken ertönte, und ein doppeltes Bodenfach sprang auf. Darin lag kein Schmuckstück und kein Brief, sondern ein winziger, handgeschriebener Zettel aus Pergament. Die Tinte war verblasst, doch die Worte waren noch lesbar: *„Die Zeit heilt nicht alle Wunden, aber sie bewahrt die Momente. Drehe den Kronrad-Knopf gegen den Uhrzeigersinn, wenn die Sehnsucht zu groß wird.“*
+
+Elias starrte die Uhr an. Er dachte an seine verstorbene Frau Clara, deren Lachen noch immer in den Winkeln seines Ladens zu hallen schien. Seit fünf Jahren war sein Leben so still wie die Zeiger dieser Uhr. Mit zitternden Fingern griff er nach dem Kronrad und drehte es vorsichtig nach links.
+
+Zuerst passierte nichts. Dann begann die Uhr zu vibrieren, und ein sanftes, goldenes Licht drang aus dem Zifferblatt. Plötzlich veränderte sich die Luft im Raum; der Geruch von altem Papier wich dem Duft von frischen Pfirsichen und Sommerregen – Claras Lieblingsduft. Die Welt um ihn herum verschwamm, und für einen Moment war die Zeit tatsächlich aufgehoben.
+
+Elias sah sie. Clara stand am anderen Ende des Raumes, so lebendig und strahlend wie an ihrem letzten gemeinsamen Tag. Sie lächelte ihn an, ein Lächeln, das all den Schmerz der letzten Jahre für einen Augenblick vertrieb. Sie sprach nicht, doch ihr Blick sagte alles: *„Lebe weiter, Elias. Ich bin in jedem Moment, den du genießt.“*
+
+So wie das Licht gekommen war, verschwand es auch wieder. Die Uhr gab ein letztes, metallisches Klicken von sich, und die Zeiger begannen plötzlich zu ticken. Rhythmisches, stetiges Ticken, das die Stille des Ladens füllte. Die Uhr lief wieder, doch sie zeigte nicht mehr die aktuelle Zeit an. Sie lief rückwärts, langsam und stetig, als wollte sie ihn daran erinnern, dass die Vergangenheit ein Ort ist, den man besuchen, aber nicht bewohnen kann.
+
+Elias legte die Uhr behutsam zurück in ihr Samtgefach. Er wusste nun, dass das Geheimnis der silbernen Taschenuhr nicht darin lag, die Zeit zurückzudrehen, sondern darin, den Mut zu finden, die Zeit wieder fließen zu lassen. Er löschte das Licht in seinem Laden, schloss die Tür und trat zum ersten Mal seit Jahren mit einem Lächeln hinaus in den Regen der Stadt.

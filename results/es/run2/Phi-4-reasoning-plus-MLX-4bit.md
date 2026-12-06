@@ -1,0 +1,9 @@
+En una pequeña villa escondida entre montañas, vivía Luis, un joven de espíritu aventurero que había heredado de su abuelo –un hombre siempre envuelto en misterio– la peculiar colección de recuerdos familiares. Entre ellos, destacaba un reloj de bolsillo de plata, cuya elegancia y antigüedad lo hacían resaltar. Desde niño, Luis había escuchado historias sobre ese reloj, que se decía guardaba un secreto familiar que jamás se había revelado.
+
+Un día, mientras exploraba el desordenado ático de la ancestral casa, Luis encontró el reloj oculto entre viejos pergaminos y ropas polvorientas. Al examinarlo detenidamente, notó que, a pesar de su apariencia clásica, algo en él era distinto: pequeñas inscripciones apenas visibles y una rueda dentada oculta a la vista. Intrigado, Luis jugó con el dispositivo y, para su sorpresa, al girar la corona en sentido contrario al de las agujas del reloj, se oyó un leve clic. Con cautela, abrió el reloj y, en una diminuta cajita interna, halló una nota amarillenta escrita en letra de su abuelo.
+
+La nota decía así:
+
+“Cuando el reloj marque la medianoche, gira la corona tres veces en sentido contrario al de las agujas, y en el reflejo del espejo de la sala, se revelará el camino hacia el secreto que custodia nuestra familia.”
+
+Sin saber muy bien a qué apuntaba la instrucción, Luis decidió esperar hasta la noche. Al caer la medianoche, con el corazón latiendo fuerte, se dirigió a la sala principal. Allí, frente al espejo antiguo que colgaba en la pared, sostuvo el reloj en su mano y siguió el mandato: giró la corona tres veces en el sentido indicado. De pronto, un sonido casi imperceptible resonó detr
