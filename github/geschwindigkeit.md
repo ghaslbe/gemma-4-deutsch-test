@@ -9,7 +9,7 @@ Sortiert nach **Wörtern pro Sekunde**: sichtbarer Text geteilt durch die gesamt
 | 3 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | oMLX | 14,23 GB | 84,9 | 135,5 | 6,2 s | 0,06 s | 0 | 24,6 s | 15 |
 | 4 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | oMLX | 15,26 GB | 81,9 | 131,1 | 6,7 s | 0,06 s | 0 | – | 15 |
 | 5 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | oMLX | 15,26 GB | 81,9 | 131,9 | 6,7 s | 0,06 s | 0 | – | 15 |
-| 6 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | LM Studio | 10,82 GB | 62,6 | 147,8 | 9,1 s | 0,11 s | 311 | 5,7 s | 7 |
+| 6 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | LM Studio | 10,82 GB | 62,6 | 147,8 | 9,3 s | 1,17 s | 295 | 5,7 s | 11 |
 | 7 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | oMLX | 27,34 GB | 60,3 | 97,2 | 8,8 s | 0,07 s | 0 | 42,0 s | 15 |
 | 8 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | LM Studio | 11,28 GB | 57,2 | 112,0 | 10,9 s | 0,09 s | 231 | 6,2 s | 15 |
 | 9 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | oMLX | 15,44 GB | 25,0 | 121,9 | 21,2 s | 0,18 s | 1780 | 24,2 s | 15 |
@@ -27,7 +27,7 @@ Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in d
 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 135,5 | 136,0 | 135,1 | 135,3 | 135,6 | 134,8 – 136,4 |
 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 130,8 | 132,1 | 129,8 | 130,9 | 131,3 | 129,5 – 132,3 |
 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 131,3 | 132,8 | 130,7 | 131,7 | 132,3 | 130,2 – 133,0 |
-| [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | – | 148,0 | 147,4 | 145,6 | – | 145,6 – 148,4 |
+| [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 147,7 | 148,0 | 147,4 | 146,4 | 148,0 | 145,6 – 148,4 |
 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 97,2 | 97,7 | 96,9 | 97,2 | 97,2 | 94,1 – 97,8 |
 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 109,6 | 114,9 | 106,2 | 109,0 | 112,0 | 105,0 – 140,1 |
 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 121,4 | 121,1 | 121,8 | 122,1 | 122,0 | 118,8 – 122,6 |
@@ -43,7 +43,7 @@ Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in d
 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 84,6 | 106,2 | 76,8 | 82,7 | 95,1 |
 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 79,0 | 104,1 | 77,8 | 77,5 | 92,4 |
 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 80,1 | 105,3 | 77,8 | 77,5 | 92,4 |
-| [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | – | 87,2 | 60,5 | 58,9 | – |
+| [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 81,4 | 87,2 | 60,5 | 57,4 | 62,3 |
 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 59,4 | 75,4 | 55,1 | 60,3 | 67,8 |
 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 56,2 | 76,0 | 50,7 | 58,5 | 53,5 |
 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | 22,6 | 22,6 | 24,3 | 25,0 | 28,2 |

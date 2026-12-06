@@ -30,7 +30,7 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 | [mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned) | oMLX | 15,44 GB | 2,0 | 2,8 | 1,3 | 1,5 | 1,2 | **1,76** | 25,0 | 121,9 | 21,2 s |
 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | oMLX | 14,23 GB | 2,3 | 2,0 | 1,8 | 2,3 | 2,3 | **2,14** | 84,9 | 135,5 | 6,2 s |
 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | oMLX | 8,06 GB | 2,3 | 1,2 | 1,7 | 4,8 | 2,8 | **2,56** | 7,6 | 58,0 | 69,1 s |
-| [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | LM Studio | 10,82 GB | – | – | – | – | – | **–** | 62,6 | 147,8 | 9,1 s |
+| [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | LM Studio | 10,82 GB | – | – | – | – | – | **–** | 62,6 | 147,8 | 9,3 s |
 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | LM Studio | 11,28 GB | – | – | – | – | – | **–** | 57,2 | 112,0 | 10,9 s |
 
 ## Nicht gewertet
