@@ -1,0 +1,184 @@
+{
+  "gemma-4-26B-A4B-it-MLX-8bit": {
+    "note": 1.7,
+    "noten_laeufe": [
+      2.0,
+      1.5,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,3 harte und 2,7 weiche Fehler",
+    "fehler": [
+      "„le dissima sous une latte du plancher“ – Nicht existierende Verbform; Korrektur: «le dissimula»."
+    ],
+    "weiche_fehler": [
+      "„glacial qui frappait les vitres du manoir“ – Störende Wiederholung von «frapper» im selben Satz («ce qui frappa Elias … qui frappait les vitres»); zudem schlägt ein Winter nicht gegen Scheiben. Besser: «l’hiver glacial qui givrait les vitres».",
+      "„les fenêtres de lucarne“ – Unidiomatisch; eine «lucarne» ist bereits das Fenster. Korrektur: «les lucarnes».",
+      "„strié de deux lunes géantes“ – Falsche Wortwahl: «strié» heißt gestreift/durchzogen, zwei Monde können einen Himmel nicht «streifen». Besser: «où brillaient deux lunes géantes».",
+      "„Saisissant la montre contre sa poitrine“ – Falsche Kollokation: «saisir contre» gibt es nicht. Korrektur: «Serrant la montre contre sa poitrine».",
+      "„le silence devint assourdissant“ – Störende Wiederholung von «devint» im selben Satz («devint d’un bleu électrique, et le silence devint assourdissant»); besser: «se fit assourdissant».",
+      "„En tournant la couronne de quelques millimètres vers la gauche, le monde autour de lui changea“ – Falsch bezogenes Gérondif (nicht «le monde» dreht die Krone). Besser: «Lorsqu’il tourna la couronne …, le monde autour de lui changea»."
+    ],
+    "kommentare": [
+      "Grammatisch sauberes, flüssiges Französisch mit einigen schiefen Wortwahlen und einer Wortwiederholung.",
+      "Orthografisch und lexikalisch sauberes, flüssiges Französisch mit zwei schief bezogenen Gérondif-Konstruktionen.",
+      "Sehr gutes, idiomatisches Französisch, getrübt durch eine verstümmelte Verbform und ein schiefes Bild."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 1,
+      "weich": 8
+    }
+  },
+  "gemma-4-26b-a4b-it-mxfp4": {
+    "note": 2.3,
+    "noten_laeufe": [
+      3.0,
+      2.5,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 2,7 harte und 1,7 weiche Fehler",
+    "fehler": [
+      "„ses silences de autrefois“ – Fehlende Elision; Korrektur: «ses silences d’autrefois».",
+      "„en extraira un microfilm“ – Falsche Verbform: «extraira» ist futur simple; «extraire» hat kein passé simple. Korrektur: «en retira» / «en sortit» / «en extirpa».",
+      "„il remarcha un détail“ – Falsches Wort/Tippfehler («remarcher» = wieder gehen); Korrektur: «il remarqua un détail».",
+      "„En ouvant le carnet“ – Tippfehler; Korrektur: «En ouvrant le carnet».",
+      "„Julien utila les archives“ – Nicht existierende Verbform; Korrektur: «utilisa» (besser noch «consulta les archives»).",
+      "„registres officaux“ – Nicht existierendes Wort; Korrektur: «registres officiels».",
+      "„remarcou que le cadran“ – Nicht existierende Verbform; Korrektur: «remarqua».",
+      "„Soudit, la réalité commença à vaciller“ – Nicht existierendes Wort; Korrektur: «Soudain» (das zudem zwei Sätze zuvor schon als Satzanfang steht)."
+    ],
+    "weiche_fehler": [
+      "„microfilm de papier“ – Sinnfehler: Ein Mikrofilm besteht nicht aus Papier; gemeint wohl «un minuscule rouleau de papier» oder schlicht «un microfilm».",
+      "„tournant à rebours“ – Störende Wiederholung von «tourner» im selben Satz («commencèrent à tourner à une vitesse folle, tournant à rebours»); besser: «à tourner à rebours à une vitesse folle».",
+      "„révélant un petit carnet de cuir“ – Störende Wiederholung von «petit» im selben Satz («Un petit tiroir … un petit carnet»).",
+      "„En l'ouvrant, les mots de son grand-père apparurent“ – Falsch bezogenes Gérondif: Subjekt des Hauptsatzes («les mots») ist nicht das von «ouvrant». Besser: «Lorsqu’il l’ouvrit, les mots … apparurent».",
+      "„un battement de cœur sourd et menaçant“ – Störende Wiederholung im selben Satz («Les ombres s’étiraient, menaçantes … sourd et menaçant»); eines der beiden ersetzen, z. B. «sourd et oppressant»."
+    ],
+    "kommentare": [
+      "Im Grundton flüssig, aber mit mehreren klaren Verb- und Tippfehlern, die den Text fehlerhaft wirken lassen.",
+      "Satzbau und Idiomatik sind ordentlich, doch drei erfundene Wortformen sind grobe Schnitzer.",
+      "Solides, gut lesbares Französisch mit einem auffälligen Tippfehler und einer Wortwiederholung."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 8,
+      "weich": 5
+    }
+  },
+  "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit": {
+    "note": 1.8,
+    "noten_laeufe": [
+      1.5,
+      1.5,
+      2.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,7 harte und 2,7 weiche Fehler",
+    "fehler": [
+      "„Elle déposait sur le comptoir un objet enveloppé de soie“ – Falsches Tempus: einmalige, abgeschlossene Handlung in der Erzählkette (nach «franchit») verlangt das passé simple. Korrektur: «Elle déposa».",
+      "„alors que la foudre déchira le ciel“ – Falsches Tempus: nach «alors que» (Hintergrundhandlung) steht das imparfait. Korrektur: «alors que la foudre déchirait le ciel»."
+    ],
+    "weiche_fehler": [
+      "„une vie qui s'est écoulée“ – Tempusbruch: In der Vergangenheitserzählung («Chaque rouage était …») müsste das plus-que-parfait stehen: «qui s’était écoulée».",
+      "„perdre pied avec la réalité“ – Vermischung zweier Wendungen: «perdre pied» (ohne Ergänzung) und «perdre contact avec la réalité». Korrektur: «perdre contact avec la réalité».",
+      "„mais semblaient bouger“ – Störende Wiederholung von «semblaient» im selben Satz («ne semblaient plus être gravées, mais semblaient bouger»); besser: «ne semblaient plus gravées : elles bougeaient».",
+      "„le ciel de la vieille demeure“ – Sinnfehler: Ein Haus hat keinen Himmel; gemeint: «le ciel au-dessus de la vieille demeure».",
+      "„fatigué par les larmes et la fatigue“ – Tautologische Wiederholung («fatigué par … la fatigue»); besser: «marqué par les larmes et la fatigue».",
+      "„Il ne se voyait plus lui.“ – Schiefe Konstruktion; korrekt wäre «Il ne se voyait plus lui-même» oder «Ce n’était plus lui qu’il voyait»."
+    ],
+    "kommentare": [
+      "Flüssiges, stilistisch ansprechendes Französisch mit zwei Tempusfehlern.",
+      "Grammatisch fehlerfreies, natürliches Französisch mit nur kleinen stilistisch-idiomatischen Unsauberkeiten.",
+      "Flüssig und rechtschreiblich sauber, aber mit einem Tempusfehler und mehreren schiefen bzw. aus dem Englischen übernommenen Formulierungen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 2,
+      "weich": 8
+    }
+  },
+  "gemma-4-26B-A4B-it-qat-4bit": {
+    "note": 1.7,
+    "noten_laeufe": [
+      2.0,
+      1.0,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„un objet enveloppé de soie“ – Störende Wiederholung im selben Satz («L’inconnu, enveloppé dans un manteau … un objet enveloppé de soie»); eines ersetzen, z. B. «emmitouflé dans un manteau».",
+      "„dévier de sa consigne“ – Unidiomatische Kollokation; üblich ist «enfreindre la consigne» / «passer outre la consigne». Außerdem hat er zuvor gar keine «promesses» gegeben.",
+      "„luttant contre l'immobilité du monde“ – Störende Wiederholung von «lutter» im selben Satz («Il lutta contre …, luttant contre …»); besser: «Il lutta contre la résistance du mécanisme et contre l’immobilité du monde».",
+      "„effondra sur son tablier“ – Falsches Wort/Sinnfehler: «tablier» ist die Schürze; gemeint ist die Werkbank: «s’effondra sur son établi».",
+      "„luire d'une lueur bleutée“ – Störende Dopplung desselben Wortstamms («luire d’une lueur»); besser: «briller d’une lueur bleutée» oder «prendre un éclat bleuté».",
+      "„dévoua ses premières heures“ – Falsche Wortwahl: «dévouer» wird so nicht mit Zeitangaben verwendet. Korrektur: «consacra ses premières heures»."
+    ],
+    "kommentare": [
+      "Grammatisch korrektes, gut lesbares Französisch mit zwei Wortwiederholungen und zwei Fehlgriffen im Wortschatz.",
+      "Sehr sauberes, idiomatisches Französisch ohne Normverstöße; nur eine kleine stilistische Dopplung.",
+      "Grammatisch korrekt und flüssig, aber mit mehreren Fehlgriffen in der Wortwahl und einem inhaltlichen Widerspruch."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 9
+    }
+  },
+  "gemma-4-26b-a4b-it-4bit": {
+    "note": 1.3,
+    "noten_laeufe": [
+      1.0,
+      1.5,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler",
+    "fehler": [
+      "„une délicatestes infinie“ – Nicht existierendes Wort; Korrektur: «une délicatesse infinie»."
+    ],
+    "weiche_fehler": [
+      "„le ciel devenait gris comme de la cendre“ – Störende Wiederholung von «devenir» im selben Satz («les murs … devenaient translucides, le ciel devenait gris»); besser: «le ciel virait au gris cendre».",
+      "„vivant par procuration les splendeurs“ – Störende Wiederholung im selben Satz («cette splendeur spectrale … les splendeurs d’un monde disparu»); eines ersetzen, z. B. «les fastes d’un monde disparu».",
+      "„La montre était redevenue un simple objet de métal froid“ – Wiederholung von «redevenir» in direkt benachbarten Sätzen («Le décor redevint … La montre était redevenue»); besser: «La montre n’était plus qu’un simple objet».",
+      "„ordre duquel il faisait, enfin, partie“ – Verunglückte Relativkonstruktion («un cercle de l’ordre duquel …» = «ein Kreis, zu dessen Ordnung er gehörte»); gemeint ist schlicht «un cercle dont il faisait, enfin, partie»."
+    ],
+    "kommentare": [
+      "Sprachlich sehr sauberes, natürliches Französisch; lediglich eine Wortwiederholung.",
+      "Sehr gepflegtes, idiomatisches Französisch ohne Normverstöße; nur zwei Wortwiederholungen.",
+      "Überwiegend sehr gutes, natürliches Französisch mit einem entstellten Wort und einem verunglückten Schlusssatz."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 1,
+      "weich": 4
+    }
+  },
+  "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
+    "note": 1.7,
+    "noten_laeufe": [
+      2.0,
+      1.0,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„un objet enveloppé de soie“ – Störende Wiederholung im selben Satz («L’inconnu, enveloppé dans un manteau … un objet enveloppé de soie»); eines ersetzen, z. B. «emmitouflé dans un manteau».",
+      "„dévier de sa consigne“ – Unidiomatische Kollokation; üblich ist «enfreindre la consigne» / «passer outre la consigne». Außerdem hat er zuvor gar keine «promesses» gegeben.",
+      "„luttant contre l'immobilité du monde“ – Störende Wiederholung von «lutter» im selben Satz («Il lutta contre …, luttant contre …»); besser: «Il lutta contre la résistance du mécanisme et contre l’immobilité du monde».",
+      "„effondra sur son tablier“ – Falsches Wort/Sinnfehler: «tablier» ist die Schürze; gemeint ist die Werkbank: «s’effondra sur son établi».",
+      "„luire d'une lueur bleutée“ – Störende Dopplung desselben Wortstamms («luire d’une lueur»); besser: «briller d’une lueur bleutée» oder «prendre un éclat bleuté».",
+      "„dévoua ses premières heures“ – Falsche Wortwahl: «dévouer» wird so nicht mit Zeitangaben verwendet. Korrektur: «consacra ses premières heures»."
+    ],
+    "kommentare": [
+      "Grammatisch korrektes, gut lesbares Französisch mit zwei Wortwiederholungen und zwei Fehlgriffen im Wortschatz.",
+      "Sehr sauberes, idiomatisches Französisch ohne Normverstöße; nur eine kleine stilistische Dopplung.",
+      "Grammatisch korrekt und flüssig, aber mit mehreren Fehlgriffen in der Wortwahl und einem inhaltlichen Widerspruch."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 9
+    },
+    "hinweis": "Texte wortgleich mit gemma-4-26B-A4B-it-qat-4bit (gleiche Gewichte); Bewertung übernommen."
+  }
+}

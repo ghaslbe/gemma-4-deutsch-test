@@ -1,127 +1,212 @@
 {
-  "gemma-4-31B-it-MLX-8bit": {
-    "note": 1.7,
-    "kurz": "Sauberstes Deutsch im Feld, aber sehr langsam",
-    "staerken": [
-      "Natürlicher Satzbau, stimmige Wortwahl, keine Tippfehler",
-      "Runde, abgeschlossene Handlung"
-    ],
-    "fehler": [
-      "„Drehe den Kronrad“ – falsches Genus (das Kronrad; üblich wäre „die Krone“)",
-      "„es gäbe keinen mechanischen Defekt“ – in indirekter Rede korrekt „es gebe“",
-      "„das ferne Klingen von Pferdehufen“ – schiefe Wortwahl (Klappern)"
-    ]
-  },
-  "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
-    "note": 2.0,
-    "kurz": "Gutes Deutsch, nur kleine Schnitzer",
-    "staerken": [
-      "Keine harten Grammatik- oder Rechtschreibfehler",
-      "Bildhafte, flüssige Sprache"
-    ],
-    "fehler": [
-      "„Er hatte sie bereits mehrfach versucht, aufzuziehen“ – verunglückter Satzbau (richtig: „Er hatte bereits mehrfach versucht, sie aufzuziehen“)",
-      "„das Rad leistete keinen Widerstand“ – gemeint ist die Krone",
-      "„Das Prasseln des Regens … blieb mitten im Fall stehen“ – schiefes Bild (ein Geräusch fällt nicht)"
-    ],
-    "hinweis": "Bei gleichem Seed wortgleich mit mlx-community/gemma-4-26B-A4B-it-qat-4bit – offenbar dieselben Gewichte."
-  },
   "gemma-4-26B-A4B-it-qat-4bit": {
-    "note": 2.0,
-    "kurz": "Gutes Deutsch, nur kleine Schnitzer",
-    "staerken": [
-      "Keine harten Grammatik- oder Rechtschreibfehler",
-      "Bildhafte, flüssige Sprache"
-    ],
-    "fehler": [
-      "„Er hatte sie bereits mehrfach versucht, aufzuziehen“ – verunglückter Satzbau",
-      "„das Rad leistete keinen Widerstand“ – gemeint ist die Krone",
-      "„Das Prasseln des Regens … blieb mitten im Fall stehen“ – schiefes Bild"
-    ],
-    "hinweis": "Bei gleichem Seed wortgleich mit lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit – offenbar dieselben Gewichte."
-  },
-  "gemma-4-26B-A4B-it-qat-q4_0-mlx-aligned": {
     "note": 2.3,
-    "kurz": "Gutes Deutsch, denkt aber erst lange auf Englisch nach",
-    "staerken": [
-      "Flüssiger, stimmungsvoller Text",
-      "Korrekter Genitiv („anstatt des gewohnten mechanischen Tickens“)"
+    "noten_laeufe": [
+      1.5,
+      3.0,
+      2.5
     ],
+    "kurz": "Je Geschichte im Schnitt 2,0 harte und 1,7 weiche Fehler",
     "fehler": [
-      "„eine Schönheit, die ihn den Atem raubte“ – falscher Kasus (ihm)",
-      "„etwas, das Elias nicht wusste“ – falsches Verb (kannte)",
-      "„Neugierig, fast unwissend“ – unpassende Wortwahl",
-      "Der Zettel wird gefunden, sein Inhalt aber nie verraten"
+      "„Sie war schwer in der Hand zu liegen“ – Falsche Verbkonstruktion; richtig „Sie lag schwer in der Hand“.",
+      "„das sich direkt in seinem Handgelenk zu übertragen schien“ – Falsche Präposition/Kasus: „sich auf sein Handgelenk zu übertragen schien“.",
+      "„nach einem unsichtbaren Rhythmus tannten“ – Nicht existierende Verbform; richtig „tanzen“.",
+      "„beobachtte die Uhr“ – Tippfehler: „beobachtete“.",
+      "„Elias blickte auf die Wanduhr hinter ihm“ – Falsches Pronomen: Bezug auf das Subjekt verlangt das Reflexivum, „hinter sich“.",
+      "„in seinem Gedächängen existierte“ – Nicht existierendes Wort; gemeint wohl „in seinem Gedächtnis“ bzw. „in seinen Gedanken“."
     ],
-    "hinweis": "Schreibt vor der Geschichte über 2000 Denk-Token. Mit dem Limit von 1500 Token kam im ersten Versuch gar kein sichtbarer Text; gewertet ist der Versuch mit 4000 Token."
-  },
-  "gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine": {
-    "note": 2.7,
-    "kurz": "Ordentlich, einige Wortfehler; denkt vorab und ist langsam",
-    "staerken": [
-      "Klarer Aufbau, guter Brieftext"
+    "weiche_fehler": [
+      "„Er hatte sie bereits mehrfach versucht, aufzuziehen“ – Schiefe Wortstellung: Das Objekt gehört in den Infinitivsatz; richtig: „Er hatte bereits mehrfach versucht, sie aufzuziehen“.",
+      "„Das Prasseln des Regens gegen die Fensterscheiben blieb mitten im Fall stehen“ – Sinnfehler: Ein Geräusch (Prasseln) kann nicht „im Fall stehen bleiben“; gemeint ist der Regen bzw. die Tropfen, das Prasseln könnte nur verstummen.",
+      "„verholzten Möbelstücken“ – Falsche Wortwahl: „verholzt“ ist ein botanischer Begriff; gemeint etwa „wurmstichigen/morschen Möbelstücken“.",
+      "„Der Staub in der Luft erstarrte plötzlich und blieb wie Diamanten in der Luft stehen“ – Störende Wiederholung von „in der Luft“ im selben Satz.",
+      "„Julian nahm einen mutigen Schritt nach vorne“ – Anglizismus („took a step“); deutsch „machte/tat einen mutigen Schritt“."
     ],
-    "fehler": [
-      "„Die Uhr war stillgelegt“ – falsches Wort (stehen geblieben)",
-      "„Die Zeiger verharren starr“ – Tempusbruch (verharrten)",
-      "„Museum der Stillstille“ – erfundenes Wort"
+    "kommentare": [
+      "Grammatisch sauberes, flüssiges Deutsch mit nur zwei kleineren Schiefheiten.",
+      "Lesbar, aber mit mehreren klaren Fehlern (verunglückte Konstruktion, erfundene Verbform) und einem deutlichen Anglizismus.",
+      "Der Text ist idiomatisch und flüssig, wird aber durch einen Tippfehler, ein verstümmeltes Wort und ein falsches Pronomen getrübt."
     ],
-    "hinweis": "Im ersten Versuch nach 1500 Token mitten im Satz abgeschnitten, weil rund die Hälfte für Denk-Token draufging."
-  },
-  "gemma-4-26b-a4b-it-4bit": {
-    "note": 3.0,
-    "kurz": "Flüssig, aber mit Sinnfehler und fremdem Schriftzeichen",
-    "staerken": [
-      "Dichte Atmosphäre, klare Handlung"
-    ],
-    "fehler": [
-      "„Herr Kaltмann“ – ein kyrillisches „м“ mitten im Namen",
-      "„In den folgenden Tagen konnte Elias nicht an die Uhr denken“ – sagt das Gegenteil des Gemeinten",
-      "„Das Grollen des Donners erstarrte zu einem dumpfen Grollen“ – Wortwiederholung",
-      "„das Gesicht der Uhr“ – Anglizismus (Zifferblatt)",
-      "„mit ungebrochener Geschwindigkeit“, „seine Haut feiner“ – schiefe Wortwahl"
-    ]
+    "anzahl": {
+      "texte": 3,
+      "hart": 6,
+      "weich": 5
+    }
   },
   "gemma-4-26B-A4B-it-MLX-8bit": {
-    "note": 3.0,
-    "kurz": "Schöner Stil, aber mehrere Grammatikfehler",
-    "staerken": [
-      "Die literarisch stärkste Idee der 26B-Varianten"
+    "note": 2.5,
+    "noten_laeufe": [
+      3.0,
+      2.0,
+      2.5
     ],
+    "kurz": "Je Geschichte im Schnitt 2,7 harte und 2,7 weiche Fehler",
     "fehler": [
-      "„eine Frau in einen tiefblauen Mantel“ – falscher Kasus (einem)",
-      "„widersetzte jeder Logik“ – fehlendes „sich“",
-      "„Spiralfederbalancier“ – erfundenes Wort",
-      "„der unaufhaltsamen vergehenden Zeit“ – richtig „unaufhaltsam vergehenden“",
-      "„aus weißem Emaille“ – falsches Genus (weißer Emaille / weißem Email)"
-    ]
+      "„der unaufhaltsamen vergehenden Zeit“ – Falsche Endung: Adverbial gebraucht muss es „der unaufhaltsam vergehenden Zeit“ heißen.",
+      "„eine Frau in einen tiefblauen Mantel“ – Falscher Kasus: Dativ nötig, „in einem tiefblauen Mantel“.",
+      "„aus weißem Emaille“ – Falsches Genus: „die Emaille“ (oder „das Email“); richtig „aus weißer Emaille“ bzw. „aus weißem Email“.",
+      "„widersetzte jeder Logik“ – Fehlendes Reflexivpronomen: „widersetzte sich jeder Logik“ (oder „widersprach jeder Logik“).",
+      "„über das weiße Emaille legten“ – Falsches Genus: „die weiße Emaille“ (oder „das weiße Email“).",
+      "„Wer versuchte, in der Vergangenheit festzuhalten“ – Fehlendes Objekt/falsche Konstruktion: „sich an der Vergangenheit festzuhalten“ oder „die Vergangenheit festzuhalten“.",
+      "„nach dem Rhythmus ihres Ticksens“ – Tippfehler: „Tickens“.",
+      "„Das Ticken der hunderten Uhren“ – Falsche Form des Zahlworts: „der Hunderte von Uhren“ oder „der hundert Uhren“."
+    ],
+    "weiche_fehler": [
+      "„keinen Spiralfederbalancier“ – Kein gebräuchliches deutsches Wort; „Balancier“ ist zudem nur ein anderes Wort für die eben genannte Unruh. Besser: „keine Unruh, keine Spiralfeder“.",
+      "„wie sie in Zeitlupe geformt schien“ – Schiefe Formulierung, Sinn unklar; gemeint wohl „wie sie sich wie in Zeitlupe bewegte“.",
+      "„Er verbrachte, was sich wie Stunden anfühlte, in diesem einen“ – Lehnübersetzung aus dem Englischen („spent what felt like hours“); idiomatisch: „Er verharrte gefühlt stundenlang in …“.",
+      "„doch er war nicht der kranke, gebrechliche Mann gewesen, den Julian zuletzt gesehen hatte“ – Tempusfehler: Das Plusquamperfekt ist hier falsch; richtig „doch er war nicht der kranke, gebrechliche Mann, den …“.",
+      "„Eine Stille, so absolut und schwer, legte sich über den Raum, dass Elias“ – Englisch geprägter Satzbau; idiomatisch: „Eine so absolute und schwere Stille legte sich über den Raum, dass …“.",
+      "„auf einem Balkon, der über ein Meer aus Wolken blickte“ – Calque von „overlooking“: Ein Balkon blickt nicht; besser „von dem aus man über ein Wolkenmeer blickte“."
+    ],
+    "kommentare": [
+      "Stilistisch ordentlich, aber mit mehreren eindeutigen Grammatikfehlern (Kasus, Genus, fehlendes „sich“) und einigen Anglizismen.",
+      "Flüssiges, weitgehend idiomatisches Deutsch mit wenigen, aber eindeutigen Ausrutschern.",
+      "Insgesamt gut lesbar, mit einem Tippfehler, einer falschen Zahlwortform und einigen englisch gefärbten Konstruktionen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 8,
+      "weich": 8
+    }
   },
   "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit": {
-    "note": 3.3,
-    "kurz": "Lesbar, aber Tippfehler und falsche Verbformen",
-    "staerken": [
-      "Schlüssige Handlung mit Dialog"
+    "note": 2.8,
+    "noten_laeufe": [
+      2.5,
+      3.0,
+      3.0
     ],
+    "kurz": "Je Geschichte im Schnitt 2,0 harte und 5,0 weiche Fehler",
     "fehler": [
-      "„Schreibtlampe“ – Tippfehler (Schreibtischlampe)",
-      "„Als er den Verschluss mit dem Fingernagel aufsprang“ – falsches Verb (aufspringen ließ)",
-      "„bis es zu einem donnernden Grollen anschwang“ – falsche Verbform (anschwoll)",
-      "„ein Geschenk, das er nur richtig zu lesen wusste“ – gemeint: „lesen lernen musste“"
-    ]
+      "„seiner Schreibtlampe“ – Tippfehler: „Schreibtischlampe“.",
+      "„Als er den Verschluss mit dem Fingernagel aufsprang“ – „aufspringen“ ist intransitiv; richtig „aufspringen ließ“ oder „aufdrückte“.",
+      "„zu einem donnernden Grollen anschwang“ – Falsche Verbform: Präteritum von „anschwellen“ ist „anschwoll“.",
+      "„die wie wirkende Ranken über das Metall wucherten“ – Sinnloses bzw. überzähliges Wort „wirkende“; richtig etwa „die wie Ranken über das Metall wucherten“.",
+      "„aus alten Fotografen seines Großvaters“ – Falsches Wort: „Fotografien“ (Fotografen sind Personen).",
+      "„frisch gemäuchtem Gras“ – Nicht existierende Form; richtig „frisch gemähtem Gras“."
+    ],
+    "weiche_fehler": [
+      "„Elias verbrachte, was sich wie Stunden anfühlte, im Gespräch“ – Lehnübersetzung aus dem Englischen („spent what felt like hours“); idiomatisch „Gefühlt stundenlang sprach Elias mit …“.",
+      "„ein Geschenk, das er nur richtig zu lesen wusste“ – Sinnfehler/schiefe Wendung: gemeint „das er nur richtig zu lesen lernen musste“; ein Geschenk „liest“ man zudem nicht.",
+      "„Zwischen zerfurchten Büchern“ – Falsche Kollokation: „zerfurcht“ sagt man von Gesichtern oder Böden; gemeint „zerfledderten/abgegriffenen Büchern“.",
+      "„Elias setzte die Uhr in die Handfläche“ – Falsches Verb: „legte die Uhr in die Handfläche“.",
+      "„für eine Alterskrankheit des alten Mannes gehalten“ – Falsche Wortwahl: gemeint ist „Altersmarotte/Schrulle“; zudem Doppelung „Alters…/alten“.",
+      "„drückte vorsichtig auf den Drücker der Uhr“ – Störende Wiederholung „drückte … Drücker“."
+    ],
+    "kommentare": [
+      "Im Grundton ordentlich, aber mit drei eindeutigen Form- und Tippfehlern sowie englisch gefärbten Wendungen.",
+      "Grammatisch weitgehend korrekt, aber auffällig viele schiefe Wortwahlen und unidiomatische Wortbildungen.",
+      "Atmosphärisch gelungen, doch mit zwei groben Wortfehlern und mehreren schiefen oder doppelnden Formulierungen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 6,
+      "weich": 15
+    }
   },
   "gemma-4-26b-a4b-it-mxfp4": {
-    "note": 3.3,
-    "kurz": "Gute Ideen, aber gehäuft Kasus- und Satzbaufehler",
-    "staerken": [
-      "Originelles Zifferblatt-Motiv, guter Schluss"
+    "note": 2.3,
+    "noten_laeufe": [
+      3.0,
+      1.5,
+      2.5
     ],
+    "kurz": "Je Geschichte im Schnitt 2,0 harte und 2,0 weiche Fehler",
     "fehler": [
-      "„Anstatt des vertrauten Klicken“ – fehlendes Genitiv-s (Klickens)",
-      "„mit dichten Efeu bedeckt“ – falscher Kasus (dichtem)",
-      "„das Alter, in dem er würde sterben“ – falsche Wortstellung (sterben würde)",
-      "„das Kind, … das lachend durch den Regen rennt“ – Tempusbruch",
-      "„jedes Buch hatte seinen Platz, jede Teetasse ihren festen Platz“ – Wortwiederholung"
-    ]
+      "„Anstatt des vertrauten Klicken der Zahnräder“ – Fehlende Genitivendung: „des vertrauten Klickens“.",
+      "„mit dichten Efeu bedeckt“ – Falsche Adjektivendung: „mit dichtem Efeu“.",
+      "„in dem er würde sterben“ – Falsche Wortstellung im Nebensatz: „in dem er sterben würde“.",
+      "„einem alten Tagebuch seines Großvaters, den er nach dessen Tod geerbt hatte“ – Falsches Relativpronomen: Bezug ist „Tagebuch“, also „das er nach dessen Tod geerbt hatte“.",
+      "„einer Mischlich aus Neugier und Unbehagen“ – Nicht existierendes Wort; richtig „Mischung“.",
+      "„auf den nächstenjenigen, der bereit war“ – Nicht existierendes Wort; richtig „auf den Nächsten, der bereit war“ bzw. „auf denjenigen“."
+    ],
+    "weiche_fehler": [
+      "„Jedes Buch hatte seinen Platz, jede Teetasse ihren festen Platz“ – Störende Wiederholung von „Platz“ im selben Satz.",
+      "„obwohl draußen vor wenigen Sekunden noch grauer Regen niederging“ – Tempus: Vorzeitigkeit verlangt Plusquamperfekt, „niedergegangen war“.",
+      "„das lachend durch den Regen rennt“ – Tempusbruch ins Präsens; richtig „rannte“.",
+      "„Die Stille war zurück, der Regen klopfte wieder gegen das Glas“ – Sinnfehler: Die Stille herrschte gerade in der Zwischenwelt; mit der Rückkehr kommen die Geräusche zurück, nicht die Stille.",
+      "„Das Ticken, das er zuvor nur als Gefühl wahrgenommen hatte“ – Sinnfehler/Widerspruch: Zuvor hieß es ausdrücklich „Die Uhr tickte nicht“; gemeint ist „das Pulsieren“.",
+      "„Er stellte sie zurück in die Holzkiste“ – Falsches Verb für eine Taschenuhr: „legte sie zurück“."
+    ],
+    "kommentare": [
+      "Solider Erzählton, aber mehrere eindeutige Endungs- und Wortstellungsfehler sowie Tempusunsicherheiten.",
+      "Sehr sauberes, natürliches Deutsch mit nur einem Kongruenzfehler und einer kleinen logischen Unstimmigkeit.",
+      "Überwiegend sauberes Deutsch, jedoch mit zwei erfundenen Wörtern und einem inhaltlichen Widerspruch."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 6,
+      "weich": 6
+    }
+  },
+  "gemma-4-26b-a4b-it-4bit": {
+    "note": 1.8,
+    "noten_laeufe": [
+      2.5,
+      1.5,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,3 harte und 2,0 weiche Fehler",
+    "fehler": [
+      "„Herr Kaltмann“ – Kyrillischer Buchstabe „м“ im Namen; richtig „Kaltmann“.",
+      "„um die Sekunden um ihn herum zu manipulieren“ – Falsches Pronomen: Bezug auf das Subjekt verlangt das Reflexivum, „um sich herum“.",
+      "„das Ticken der hunderte Uhren“ – Falsche Form: „der Hunderte von Uhren“ oder „der hundert Uhren“.",
+      "„kein mechanisches Gerämeln“ – Nicht existierendes Wort; gemeint etwa „Geräusch“, „Rasseln“ oder „Surren“."
+    ],
+    "weiche_fehler": [
+      "„In den folgenden Tagen konnte Elias nicht an die Uhr denken“ – Sinnfehler: Gemeint ist das Gegenteil, etwa „konnte Elias an nichts anderes als die Uhr denken“.",
+      "„Das ferne Grollen des Donners erstarrte zu einem dumpfen Grollen“ – Störende Wiederholung von „Grollen“ im selben Satz.",
+      "„als er das Gesicht der Uhr betrachtete“ – Anglizismus („face of the watch“); deutsch „das Zifferblatt“.",
+      "„mit ungebrochener Geschwindigkeit“ – Falsche Kollokation; gemeint „mit ungebremster Geschwindigkeit“.",
+      "„Es war kein Verstehen, eher ein Gefühl von Erinnerung“ – Schiefer Bezug: Ein Flüstern ist kein „Verstehen“; gemeint etwa „Er verstand keine Worte, es war eher ein Gefühl von Erinnerung“.",
+      "„Ihr Gehäuse war so fein graviert, dass die feinen Linien“ – Störende Wiederholung „fein … feinen“ im selben Satz."
+    ],
+    "kommentare": [
+      "Flüssig erzählt, aber mit einem Fremdschriftzeichen, einem sinnentstellenden Satz und einigen Kollokationsfehlern.",
+      "Sehr sauberes, idiomatisches Deutsch mit nur einem klaren Formfehler.",
+      "Sehr sauberes, idiomatisches Deutsch; einziger grober Fehler ist ein erfundenes Wort."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 4,
+      "weich": 6
+    }
+  },
+  "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
+    "note": 2.3,
+    "noten_laeufe": [
+      1.5,
+      3.0,
+      2.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 2,0 harte und 1,7 weiche Fehler",
+    "fehler": [
+      "„Sie war schwer in der Hand zu liegen“ – Falsche Verbkonstruktion; richtig „Sie lag schwer in der Hand“.",
+      "„das sich direkt in seinem Handgelenk zu übertragen schien“ – Falsche Präposition/Kasus: „sich auf sein Handgelenk zu übertragen schien“.",
+      "„nach einem unsichtbaren Rhythmus tannten“ – Nicht existierende Verbform; richtig „tanzen“.",
+      "„beobachtte die Uhr“ – Tippfehler: „beobachtete“.",
+      "„Elias blickte auf die Wanduhr hinter ihm“ – Falsches Pronomen: Bezug auf das Subjekt verlangt das Reflexivum, „hinter sich“.",
+      "„in seinem Gedächängen existierte“ – Nicht existierendes Wort; gemeint wohl „in seinem Gedächtnis“ bzw. „in seinen Gedanken“."
+    ],
+    "weiche_fehler": [
+      "„Er hatte sie bereits mehrfach versucht, aufzuziehen“ – Schiefe Wortstellung: Das Objekt gehört in den Infinitivsatz; richtig: „Er hatte bereits mehrfach versucht, sie aufzuziehen“.",
+      "„Das Prasseln des Regens gegen die Fensterscheiben blieb mitten im Fall stehen“ – Sinnfehler: Ein Geräusch (Prasseln) kann nicht „im Fall stehen bleiben“; gemeint ist der Regen bzw. die Tropfen, das Prasseln könnte nur verstummen.",
+      "„verholzten Möbelstücken“ – Falsche Wortwahl: „verholzt“ ist ein botanischer Begriff; gemeint etwa „wurmstichigen/morschen Möbelstücken“.",
+      "„Der Staub in der Luft erstarrte plötzlich und blieb wie Diamanten in der Luft stehen“ – Störende Wiederholung von „in der Luft“ im selben Satz.",
+      "„Julian nahm einen mutigen Schritt nach vorne“ – Anglizismus („took a step“); deutsch „machte/tat einen mutigen Schritt“."
+    ],
+    "kommentare": [
+      "Grammatisch sauberes, flüssiges Deutsch mit nur zwei kleineren Schiefheiten.",
+      "Lesbar, aber mit mehreren klaren Fehlern (verunglückte Konstruktion, erfundene Verbform) und einem deutlichen Anglizismus.",
+      "Der Text ist idiomatisch und flüssig, wird aber durch einen Tippfehler, ein verstümmeltes Wort und ein falsches Pronomen getrübt."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 6,
+      "weich": 5
+    },
+    "hinweis": "Texte wortgleich mit gemma-4-26B-A4B-it-qat-4bit (gleiche Gewichte); Bewertung übernommen."
   },
   "gemma-4-26b-a4b-mxfp4": {
     "note": 6.0,

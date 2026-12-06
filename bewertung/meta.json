@@ -1,10 +1,12 @@
 {
   "fazit": [
-    "> **Zwischenstand** – der Test läuft noch: 15 Modelle (gemma-4, gpt-oss, Phi-4) in fünf Sprachen mit je drei Läufen. Die Tabelle zeigt nur Modelle, die schon gemessen sind. Bewertet ist bisher nur Deutsch, und nur der erste der drei Läufe; die übrigen Noten und die Rangfolge folgen.",
+    "> **Zwischenstand** – der Test läuft noch: 15 Modelle (gemma-4, gpt-oss, Phi-4) in fünf Sprachen mit je drei Läufen. Benotet sind bisher sechs gemma-4-Modelle (26B-A4B-Varianten). Phi-4, gpt-oss, das nachdenkende 26B-Modell und die beiden 31B-Modelle folgen; Modelle ohne Noten in der Tabelle sind gemessen, aber noch nicht geprüft.",
     "",
-    "Die Geschwindigkeit ist neu gemessen: Im ersten Anlauf war der Rechner zeitweise gebremst, diese Zahlen sind verworfen. Jetzt prüft eine Referenzmessung vor und nach jedem Modell, dass der Rechner mit voller Leistung läuft."
+    "- **Tempo:** Die 4-Bit-Varianten des 26B-A4B liegen mit 131 bis 139 Token/s praktisch gleichauf, eine Geschichte dauert rund 6 Sekunden. Die 8-Bit-Variante kommt auf 97 Token/s.",
+    "- **Sprache:** Deutsch ist für alle sechs die schwächste der fünf Sprachen (Noten 1,8 bis 2,8), Englisch die stärkste (1,2 bis 2,0). Die Unterschiede zwischen den Varianten sind klein und liegen bei drei Texten je Sprache im Bereich des Zufalls.",
+    "- **8 Bit lohnt sich hier nicht eindeutig:** Die doppelt so große 8-Bit-Variante schreibt nicht erkennbar besser als die 4-Bit-Varianten, ist aber langsamer."
   ],
-  "methode": "Bewertet wird jede Geschichte auf Grammatik, Wortwahl, Rechtschreibung und Stil. Grundlage sind drei Texte je Modell und Sprache; das ist eine kleine Stichprobe, die Noten sind deshalb als Tendenz zu lesen.",
+  "methode": "Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0; unbrauchbarer Text 6,0). Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar.",
   "aufbau": [
     "Rechner: Apple M5 Max mit 128 GB, Server-Software oMLX (OpenAI-kompatible Schnittstelle)",
     "Aufgabe: eine Kurzgeschichte von 500 bis 600 Wörtern mit dem Titel „Das Geheimnis der silbernen Taschenuhr“; Auftrag und Titel jeweils in der Zielsprache (Wortlaut in `bench.py`)",

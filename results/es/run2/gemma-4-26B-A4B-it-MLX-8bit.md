@@ -1,0 +1,15 @@
+**El secreto del reloj de bolsillo de plata**
+
+Elías heredó la pequeña relojería de su abuelo en una calle empedrada de Praga, un lugar donde el tiempo parecía detenerse entre el olor a aceite de ballena y madera vieja. Entre los cientos de mecanismos que llenaban las vitrinas, había un objeto que siempre lo había cautivado: un reloj de bolsillo de plata, grabado con motivos de enredaderas que parecían moverse bajo la luz de las velas. No tenía marca, ni número de serie, solo una superficie fría y un tic-tac inusualmente profundo, como un latido.
+
+Durante años, Elías intentó abrirlo. El reloj no presentaba ninguna ranura para la llave ni un botón de apertura convencional. Parecía una pieza sólida, una moneda de plata demasiado gruesa para ser un simple accesorio. Sin embargo, una noche de tormenta, mientras la lluvia golpeaba con furia los cristales del taller, Elías notó algo extraño. Al limpiar la superficie con un paño de seda, el roce de sus dedos siguiendo el patrón de las enredaderas provocó un sonido metálico, un clic casi imperceptible.
+
+Con el corazón acelerado, Elías comprendió que el reloj no se abría con fuerza, sino con ritmo. Siguió el relieve de las hojas de plata, presionando los nudos de las ramas en una secuencia específica que coincidía con el compás de su propio pulso. De repente, la tapa se deslizó hacia atrás con una suavidad sobrenatural.
+
+Lo que encontró en su interior no fue el engranaje de cobre o el resorte de acero que esperaba. En el centro del mecanismo, suspendido en un vacío de cristal, flotaba una pequeña esfera de luz dorada que giraba sobre sí misma. No había manecillas, ni números. Al acercar el oído, Elías no escuchó el segundero, sino voces. Eran susurros lejanos, fragmentos de conversaciones que aún no habían ocurrido y ecos de risas que ya se habían perdido en el pasado.
+
+Al tocar la esfera con la punta del dedo, el taller desapareció. Por un instante fugaz, Elías no estuvo en Praga, sino en un jardín bañado por un sol eterno, viendo a su abuelo, joven y radiante, caminando junto a una mujer cuyo rostro no lograba reconocer. El tiempo no era una línea recta, comprendió con horror y maravilla, sino un tejido circular donde todo ocurría simultáneamente. El reloj no medía los minutos; era el ancla que mantenía la realidad unida.
+
+El miedo lo invadió. Intentó retirar la mano, pero el reloj parecía succionar su conciencia hacia ese océano de momentos infinitos. Justo antes de perderse por completo, recordó las palabras de su abuelo: «El tiempo es un regalo, pero su secreto es la presencia». Con un esfuerzo sobrehumano, Elías cerró la tapa de plata con un golpe seco.
+
+El silencio regresó al taller. La lluvia seguía cayendo y el tic-tac volvió a su ritmo monótono. Elías se sentó en su taburete, temblando, con el reloj de plata descansando en su palma. Ya no era un simple relojero; era el guardián de una verdad que ningún hombre debería poseer. Miró el objeto y, por primera vez en su vida, no sintió la urgencia de mirar la hora, sino el profundo respeto por el instante presente, el único momento donde el tiempo, por fin, deja de ser un misterio para convertirse en vida.

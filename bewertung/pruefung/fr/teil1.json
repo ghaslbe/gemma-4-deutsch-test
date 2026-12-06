@@ -1,0 +1,175 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "glacial qui frappait les vitres du manoir", "problem": "Störende Wiederholung von «frapper» im selben Satz («ce qui frappa Elias … qui frappait les vitres»); zudem schlägt ein Winter nicht gegen Scheiben. Besser: «l’hiver glacial qui givrait les vitres»."},
+      {"zitat": "les fenêtres de lucarne", "problem": "Unidiomatisch; eine «lucarne» ist bereits das Fenster. Korrektur: «les lucarnes»."},
+      {"zitat": "strié de deux lunes géantes", "problem": "Falsche Wortwahl: «strié» heißt gestreift/durchzogen, zwei Monde können einen Himmel nicht «streifen». Besser: «où brillaient deux lunes géantes»."},
+      {"zitat": "Saisissant la montre contre sa poitrine", "problem": "Falsche Kollokation: «saisir contre» gibt es nicht. Korrektur: «Serrant la montre contre sa poitrine»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch sauberes, flüssiges Französisch mit einigen schiefen Wortwahlen und einer Wortwiederholung."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "le dissima sous une latte du plancher", "problem": "Nicht existierende Verbform; Korrektur: «le dissimula»."}
+    ],
+    "weich": [
+      {"zitat": "la foudre zébrait le ciel de la petite boutique", "problem": "Sinnfehler: Eine Boutique hat keinen Himmel. Gemeint: «zébrait le ciel au-dessus de la petite boutique»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr gutes, idiomatisches Französisch, getrübt durch eine verstümmelte Verbform und ein schiefes Bild."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "Soudit, la réalité commença à vaciller", "problem": "Nicht existierendes Wort; Korrektur: «Soudain» (das zudem zwei Sätze zuvor schon als Satzanfang steht)."}
+    ],
+    "weich": [
+      {"zitat": "un battement de cœur sourd et menaçant", "problem": "Störende Wiederholung im selben Satz («Les ombres s’étiraient, menaçantes … sourd et menaçant»); eines der beiden ersetzen, z. B. «sourd et oppressant»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Solides, gut lesbares Französisch mit einem auffälligen Tippfehler und einer Wortwiederholung."
+  },
+  "T04": {
+    "hart": [],
+    "weich": [
+      {"zitat": "perdre pied avec la réalité", "problem": "Vermischung zweier Wendungen: «perdre pied» (ohne Ergänzung) und «perdre contact avec la réalité». Korrektur: «perdre contact avec la réalité»."},
+      {"zitat": "mais semblaient bouger", "problem": "Störende Wiederholung von «semblaient» im selben Satz («ne semblaient plus être gravées, mais semblaient bouger»); besser: «ne semblaient plus gravées : elles bougeaient»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfreies, natürliches Französisch mit nur kleinen stilistisch-idiomatischen Unsauberkeiten."
+  },
+  "T05": {
+    "hart": [
+      {"zitat": "Elle déposait sur le comptoir un objet enveloppé de soie", "problem": "Falsches Tempus: einmalige, abgeschlossene Handlung in der Erzählkette (nach «franchit») verlangt das passé simple. Korrektur: «Elle déposa»."}
+    ],
+    "weich": [
+      {"zitat": "une vie qui s'est écoulée", "problem": "Tempusbruch: In der Vergangenheitserzählung («Chaque rouage était …») müsste das plus-que-parfait stehen: «qui s’était écoulée»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssiges, stilistisch ansprechendes Französisch mit zwei Tempusfehlern."
+  },
+  "T06": {
+    "hart": [],
+    "weich": [
+      {"zitat": "luire d'une lueur bleutée", "problem": "Störende Dopplung desselben Wortstamms («luire d’une lueur»); besser: «briller d’une lueur bleutée» oder «prendre un éclat bleuté»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches Französisch ohne Normverstöße; nur eine kleine stilistische Dopplung."
+  },
+  "T07": {
+    "hart": [],
+    "weich": [
+      {"zitat": "le ciel devenait gris comme de la cendre", "problem": "Störende Wiederholung von «devenir» im selben Satz («les murs … devenaient translucides, le ciel devenait gris»); besser: «le ciel virait au gris cendre»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich sehr sauberes, natürliches Französisch; lediglich eine Wortwiederholung."
+  },
+  "T08": {
+    "hart": [],
+    "weich": [
+      {"zitat": "dévoua ses premières heures", "problem": "Falsche Wortwahl: «dévouer» wird so nicht mit Zeitangaben verwendet. Korrektur: «consacra ses premières heures»."},
+      {"zitat": "heures de libération", "problem": "Schiefe Wortwahl: «libération» (Befreiung) statt «liberté»/«temps libre»; gemeint ist «ses premières heures de liberté»."},
+      {"zitat": "Le vieil homme sembla regarder directement Julien", "problem": "Sinnfehler: Der Großvater wurde im Satz davor ausdrücklich als «jeune» beschrieben; «Le vieil homme» widerspricht dem. Besser: «Le jeune capitaine» oder «L’homme»."},
+      {"zitat": "la carte que son grand-père semblait avoir pointée", "problem": "Anglizismus («to point at»): «pointer une carte» bedeutet nicht «auf eine Karte zeigen». Korrektur: «la carte que son grand-père semblait avoir désignée»; zudem ist der Satz logisch schief (er untersucht die Karte und findet einen Fleck auf der Schachtel)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch korrekt und flüssig, aber mit mehreren Fehlgriffen in der Wortwahl und einem inhaltlichen Widerspruch."
+  },
+  "T09": {
+    "hart": [],
+    "weich": [
+      {"zitat": "un objet enveloppé de soie", "problem": "Störende Wiederholung im selben Satz («L’inconnu, enveloppé dans un manteau … un objet enveloppé de soie»); eines ersetzen, z. B. «emmitouflé dans un manteau»."},
+      {"zitat": "dévier de sa consigne", "problem": "Unidiomatische Kollokation; üblich ist «enfreindre la consigne» / «passer outre la consigne». Außerdem hat er zuvor gar keine «promesses» gegeben."},
+      {"zitat": "luttant contre l'immobilité du monde", "problem": "Störende Wiederholung von «lutter» im selben Satz («Il lutta contre …, luttant contre …»); besser: «Il lutta contre la résistance du mécanisme et contre l’immobilité du monde»."},
+      {"zitat": "effondra sur son tablier", "problem": "Falsches Wort/Sinnfehler: «tablier» ist die Schürze; gemeint ist die Werkbank: «s’effondra sur son établi»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch korrektes, gut lesbares Französisch mit zwei Wortwiederholungen und zwei Fehlgriffen im Wortschatz."
+  },
+  "T10": {
+    "hart": [
+      {"zitat": "ses silences de autrefois", "problem": "Fehlende Elision; Korrektur: «ses silences d’autrefois»."},
+      {"zitat": "en extraira un microfilm", "problem": "Falsche Verbform: «extraira» ist futur simple; «extraire» hat kein passé simple. Korrektur: «en retira» / «en sortit» / «en extirpa»."},
+      {"zitat": "il remarcha un détail", "problem": "Falsches Wort/Tippfehler («remarcher» = wieder gehen); Korrektur: «il remarqua un détail»."},
+      {"zitat": "En ouvant le carnet", "problem": "Tippfehler; Korrektur: «En ouvrant le carnet»."}
+    ],
+    "weich": [
+      {"zitat": "microfilm de papier", "problem": "Sinnfehler: Ein Mikrofilm besteht nicht aus Papier; gemeint wohl «un minuscule rouleau de papier» oder schlicht «un microfilm»."},
+      {"zitat": "tournant à rebours", "problem": "Störende Wiederholung von «tourner» im selben Satz («commencèrent à tourner à une vitesse folle, tournant à rebours»); besser: «à tourner à rebours à une vitesse folle»."},
+      {"zitat": "révélant un petit carnet de cuir", "problem": "Störende Wiederholung von «petit» im selben Satz («Un petit tiroir … un petit carnet»)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Im Grundton flüssig, aber mit mehreren klaren Verb- und Tippfehlern, die den Text fehlerhaft wirken lassen."
+  },
+  "T11": {
+    "hart": [],
+    "weich": [
+      {"zitat": "vivant par procuration les splendeurs", "problem": "Störende Wiederholung im selben Satz («cette splendeur spectrale … les splendeurs d’un monde disparu»); eines ersetzen, z. B. «les fastes d’un monde disparu»."},
+      {"zitat": "La montre était redevenue un simple objet de métal froid", "problem": "Wiederholung von «redevenir» in direkt benachbarten Sätzen («Le décor redevint … La montre était redevenue»); besser: «La montre n’était plus qu’un simple objet»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr gepflegtes, idiomatisches Französisch ohne Normverstöße; nur zwei Wortwiederholungen."
+  },
+  "T12": {
+    "hart": [
+      {"zitat": "une délicatestes infinie", "problem": "Nicht existierendes Wort; Korrektur: «une délicatesse infinie»."}
+    ],
+    "weich": [
+      {"zitat": "ordre duquel il faisait, enfin, partie", "problem": "Verunglückte Relativkonstruktion («un cercle de l’ordre duquel …» = «ein Kreis, zu dessen Ordnung er gehörte»); gemeint ist schlicht «un cercle dont il faisait, enfin, partie»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Überwiegend sehr gutes, natürliches Französisch mit einem entstellten Wort und einem verunglückten Schlusssatz."
+  },
+  "T13": {
+    "hart": [
+      {"zitat": "Julien utila les archives", "problem": "Nicht existierende Verbform; Korrektur: «utilisa» (besser noch «consulta les archives»)."},
+      {"zitat": "registres officaux", "problem": "Nicht existierendes Wort; Korrektur: «registres officiels»."},
+      {"zitat": "remarcou que le cadran", "problem": "Nicht existierende Verbform; Korrektur: «remarqua»."}
+    ],
+    "weich": [
+      {"zitat": "En l'ouvrant, les mots de son grand-père apparurent", "problem": "Falsch bezogenes Gérondif: Subjekt des Hauptsatzes («les mots») ist nicht das von «ouvrant». Besser: «Lorsqu’il l’ouvrit, les mots … apparurent»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Satzbau und Idiomatik sind ordentlich, doch drei erfundene Wortformen sind grobe Schnitzer."
+  },
+  "T14": {
+    "hart": [],
+    "weich": [
+      {"zitat": "le silence devint assourdissant", "problem": "Störende Wiederholung von «devint» im selben Satz («devint d’un bleu électrique, et le silence devint assourdissant»); besser: «se fit assourdissant»."},
+      {"zitat": "En tournant la couronne de quelques millimètres vers la gauche, le monde autour de lui changea", "problem": "Falsch bezogenes Gérondif (nicht «le monde» dreht die Krone). Besser: «Lorsqu’il tourna la couronne …, le monde autour de lui changea»."},
+      {"zitat": "En refermant le boîtier, le monde de la bibliothèque", "problem": "Erneut falsch bezogenes Gérondif (Subjekt «le monde» statt Julien). Besser: «Lorsqu’il referma le boîtier, le monde de la bibliothèque s’évapora»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Orthografisch und lexikalisch sauberes, flüssiges Französisch mit zwei schief bezogenen Gérondif-Konstruktionen."
+  },
+  "T15": {
+    "hart": [
+      {"zitat": "alors que la foudre déchira le ciel", "problem": "Falsches Tempus: nach «alors que» (Hintergrundhandlung) steht das imparfait. Korrektur: «alors que la foudre déchirait le ciel»."}
+    ],
+    "weich": [
+      {"zitat": "le ciel de la vieille demeure", "problem": "Sinnfehler: Ein Haus hat keinen Himmel; gemeint: «le ciel au-dessus de la vieille demeure»."},
+      {"zitat": "fatigué par les larmes et la fatigue", "problem": "Tautologische Wiederholung («fatigué par … la fatigue»); besser: «marqué par les larmes et la fatigue»."},
+      {"zitat": "Il ne se voyait plus lui.", "problem": "Schiefe Konstruktion; korrekt wäre «Il ne se voyait plus lui-même» oder «Ce n’était plus lui qu’il voyait»."},
+      {"zitat": "mais dans un futur proche", "problem": "Sinnfehler: Im nächsten Satz ist er «vieux, marqué par le temps» – das ist keine nahe Zukunft; gemeint: «dans un futur lointain»."},
+      {"zitat": "que seul le cœur peut vraiment naviguer", "problem": "Calque aus dem Englischen («to navigate an ocean»): «naviguer» ist intransitiv. Korrektur: «sur lequel seul le cœur peut vraiment naviguer»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssig und rechtschreiblich sauber, aber mit einem Tempusfehler und mehreren schiefen bzw. aus dem Englischen übernommenen Formulierungen."
+  }
+}

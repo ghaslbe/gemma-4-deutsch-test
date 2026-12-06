@@ -1,0 +1,176 @@
+{
+  "gemma-4-26b-a4b-it-mxfp4": {
+    "note": 2.3,
+    "noten_laeufe": [
+      3.0,
+      1.5,
+      2.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,7 harte und 3,3 weiche Fehler",
+    "fehler": [
+      "„una vieja llarra“ – «llarra» ist kein spanisches Wort; die Stelle ist unverständlich (gemeint evtl. «llave» oder «guitarra»).",
+      "„los círcos concéntricos“ – Verstümmeltes Wort; korrekt «los círculos concéntricos» (so auch weiter oben im Text).",
+      "„Intentó lamento la llanura de la plata“ – Ungrammatischer Wortsalat: nach «Intentó» fehlt ein Infinitiv, «lamento» und «llanura» ergeben keinen Sinn; gemeint etwa «Intentó palpar la lisura de la plata».",
+      "„la lona de tercielo“ – «tercielo» ist kein spanisches Wort; gemeint ist «terciopelo». Zudem passt «lona» (Segeltuch) nicht; korrekt etwa «el forro de terciopelo».",
+      "„el sonido del tráfico lloviznaba afuera se desvaneció“ – Satzbau zerstört: das Verb «lloviznaba» steht ohne syntaktische Anbindung und ergibt keinen Sinn; korrekt etwa «el sonido del tráfico de afuera se desvaneció»."
+    ],
+    "weiche_fehler": [
+      "„su peso lúgubre“ – Schiefe Kollokation: ein Gewicht kann nicht «lúgubre» (düster, schaurig) sein; gemeint etwa «su peso inusual».",
+      "„a pesar de no haber sido lidiado durante décadas“ – Falsche Wortwahl/Sinnfehler: «lidiar» heißt kämpfen bzw. einen Stier bekämpfen; gemeint ist «a pesar de que nadie le había dado cuerda durante décadas».",
+      "„como si el metal hubiera sido liso desde siempre“ – Störende Wiederholung im selben Satz («estaba lisa … hubiera sido liso»); besser «como si nunca hubiera tenido grabado alguno».",
+      "„una vieja llantera“ – Sinnwidrige Wortwahl: «llantera» bedeutet umgangssprachlich Heulerei bzw. regional Reifenwerkstatt und ist als geerbter Gegenstand unverständlich.",
+      "„gotas de cristal liofilizado“ – Falsche Wortwahl: «liofilizado» heißt gefriergetrocknet und passt nicht zu Glas; besser einfach «gotas de cristal».",
+      "„Durante semanas, Julián lidiaba con la tentación“ – Aspektfehler: bei abgeschlossener Zeitspanne mit «durante semanas» steht das indefinido: «lidió con la tentación» (idiomatischer: «luchó contra la tentación»)."
+    ],
+    "kommentare": [
+      "Über weite Strecken lesbar, aber durch erfundene Wörter, einen völlig entgleisten Satz und mehrere sinnwidrig eingesetzte Vokabeln deutlich beschädigt.",
+      "Grammatisch weitgehend korrekt und flüssig, jedoch mit zwei deutlich deplatzierten Vokabeln und einem Aspektfehler.",
+      "Überwiegend flüssiges Spanisch, aber mit einem erfundenen Wort, einem syntaktisch zerbrochenen Satz und mehreren auffällig deplatzierten Wörtern."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 5,
+      "weich": 10
+    }
+  },
+  "gemma-4-26B-A4B-it-qat-4bit": {
+    "note": 1.3,
+    "noten_laeufe": [
+      1.5,
+      1.0,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler",
+    "fehler": [
+      "„La primera vez que lo dio cuerda“ – Falsches Pronomen (Loísmo): «dar cuerda a algo» verlangt das indirekte Objekt: «La primera vez que le dio cuerda»."
+    ],
+    "weiche_fehler": [
+      "„para alimentar la estática del universo“ – Schiefe Wortwahl: «la estática» bezeichnet die Statik bzw. Störrauschen; gemeint ist «la quietud» oder «la inmovilidad del universo».",
+      "„Elías sintió una extraña sensación de calma“ – Pleonasmus «sentir una sensación»; besser «Elías experimentó una extraña sensación de calma» oder «sintió una extraña calma».",
+      "„su voz sonando clara y joven“ – Absolute Gerundialkonstruktion nach englischem Muster («his voice sounding …»); idiomatisch «con una voz clara y joven» oder «y su voz sonaba clara y joven».",
+      "„momentos que valieran la pena ser rescatados“ – Schiefe Konstruktionsmischung aus «valer la pena» und «merecer»; korrekt «momentos que valiera la pena rescatar» oder «que merecieran ser rescatados»."
+    ],
+    "kommentare": [
+      "Sprachlich sauber und idiomatisch, mit einem klaren Pronomenfehler und einer ungenauen Wortwahl.",
+      "Sehr sauberes, idiomatisches Spanisch ohne Normverstöße, lediglich eine kleine stilistische Redundanz.",
+      "Sehr gutes, flüssiges Spanisch mit nur zwei leicht unidiomatischen Konstruktionen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 1,
+      "weich": 4
+    }
+  },
+  "gemma-4-26b-a4b-it-4bit": {
+    "note": 1.7,
+    "noten_laeufe": [
+      1.5,
+      1.0,
+      2.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,0 harte und 1,3 weiche Fehler",
+    "fehler": [
+      "„No había piezas faltas“ – «faltas» ist hier falsch gebildet; korrekt «No faltaban piezas» oder «No había piezas faltantes».",
+      "„el guardiño de su existencia“ – «guardiño» existiert nicht; korrekt «el guardián de su existencia».",
+      "„—pregó Mateo“ – «pregó» ist keine spanische Verbform; korrekt «preguntó Mateo»."
+    ],
+    "weiche_fehler": [
+      "„cada segundo sería un tesoro y cada segundo, una aventura“ – Störende Wiederholung im selben Satz, die wie ein Versehen wirkt; besser «cada segundo sería un tesoro y cada minuto, una aventura» oder «un tesoro y una aventura».",
+      "„sin dejar rastro de lo que había perdido“ – Störende Wiederholung von «rastro» im selben Satz («No había rastro de Julián … sin dejar rastro»); eines der beiden ersetzen, z. B. «sin dejar huella».",
+      "„una tarde, mientras el sol se ponía tras las montañas“ – Störende Wiederholung: die Szene wurde direkt zuvor schon mit «Una tarde de otoño» eingeführt; das zweite «una tarde» streichen.",
+      "„no pudo contener la tentación“ – Falsche Kollokation: man sagt «resistir la tentación» (bzw. «contener el impulso»)."
+    ],
+    "kommentare": [
+      "Gut lesbares, weitgehend korrektes Spanisch mit einem eindeutigen Wortbildungsfehler und einem holprigen Schlusssatz.",
+      "Sehr sauberes, natürlich klingendes Spanisch ohne Normverstöße; nur eine Wortwiederholung im Schlusssatz.",
+      "Im Kern ordentliches Spanisch, aber zwei verstümmelte, nicht existierende Wörter und kleinere Unsauberkeiten bei Kollokation und Wiederholung."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 3,
+      "weich": 4
+    }
+  },
+  "gemma-4-26B-A4B-it-MLX-8bit": {
+    "note": 1.3,
+    "noten_laeufe": [
+      2.0,
+      1.0,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„ofrecía una resistencia férrea, como si el tiempo mismo se resistiera“ – Störende Wiederholung desselben Wortstamms im selben Satz («resistencia … se resistiera»); besser «como si el tiempo mismo se negara a ser manipulado».",
+      "„el sonido de la lluvia se detuvo, quedando suspendido en el aire como gotas de cristal estáticas“ – Sinnfehler: grammatisch bleibt «el sonido» wie Tropfen in der Luft hängen; gemeint ist der Regen: «la lluvia se detuvo, suspendida en el aire como gotas de cristal».",
+      "„Con un esfuerzo sobrehumano, Elías no intentó detener el reloj“ – Schiefe Logik: eine «übermenschliche Anstrengung» wird mit einer Verneinung verbunden; besser «Elías dejó de intentar detener el reloj y, con un esfuerzo sobrehumano, lo aceptó».",
+      "„su rítmico y mundano sonido“ – Falscher Freund aus dem Englischen («mundane»): «mundano» bedeutet weltlich/mondän; gemeint ist «corriente», «cotidiano» oder «vulgar»."
+    ],
+    "kommentare": [
+      "Grammatisch fehlerfrei und stilistisch gewandt, aber mit einigen schiefen Formulierungen und einem Anglizismus.",
+      "Fehlerfreies, flüssiges und idiomatisches Spanisch auf muttersprachlichem Niveau.",
+      "Sprachlich einwandfreies, natürliches Spanisch ohne beanstandbare Stellen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 4
+    }
+  },
+  "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit": {
+    "note": 1.3,
+    "noten_laeufe": [
+      1.5,
+      1.5,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,3 harte und 1,0 weiche Fehler",
+    "fehler": [
+      "„recorriendo sus venientes“ – «venientes» existiert nicht; korrekt «recorriendo sus venas»."
+    ],
+    "weiche_fehler": [
+      "„Durante años, Elías ignoró la advertencia“ – Sinnfehler: gemeint ist das Gegenteil, denn erst danach «decidió desafiar» er die Warnung; korrekt «Durante años, Elías respetó la advertencia».",
+      "„comprendiendo que la belleza de la vida reside“ – Störende Wiederholung in benachbarten Sätzen («Comprendió que … comprendiendo que»); besser «consciente de que» oder «sabiendo que».",
+      "„permaneció suspendida en el vacío“ – Störende Wiederholung in direkt aufeinanderfolgenden Sätzen («quedó suspendida en el aire … permaneció suspendida en el vacío»); einmal variieren, z. B. «permaneció detenida en el vacío»."
+    ],
+    "kommentare": [
+      "Stilistisch gelungenes, idiomatisches Spanisch mit einem einzelnen erfundenen Wort.",
+      "Sprachlich korrektes und elegantes Spanisch; beanstandet werden nur ein sinnverkehrendes Verb und eine Wortwiederholung.",
+      "Sauberes, idiomatisches Spanisch ohne Normverstöße; nur eine kleine Wortwiederholung."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 1,
+      "weich": 3
+    }
+  },
+  "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
+    "note": 1.3,
+    "noten_laeufe": [
+      1.5,
+      1.0,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler",
+    "fehler": [
+      "„La primera vez que lo dio cuerda“ – Falsches Pronomen (Loísmo): «dar cuerda a algo» verlangt das indirekte Objekt: «La primera vez que le dio cuerda»."
+    ],
+    "weiche_fehler": [
+      "„para alimentar la estática del universo“ – Schiefe Wortwahl: «la estática» bezeichnet die Statik bzw. Störrauschen; gemeint ist «la quietud» oder «la inmovilidad del universo».",
+      "„Elías sintió una extraña sensación de calma“ – Pleonasmus «sentir una sensación»; besser «Elías experimentó una extraña sensación de calma» oder «sintió una extraña calma».",
+      "„su voz sonando clara y joven“ – Absolute Gerundialkonstruktion nach englischem Muster («his voice sounding …»); idiomatisch «con una voz clara y joven» oder «y su voz sonaba clara y joven».",
+      "„momentos que valieran la pena ser rescatados“ – Schiefe Konstruktionsmischung aus «valer la pena» und «merecer»; korrekt «momentos que valiera la pena rescatar» oder «que merecieran ser rescatados»."
+    ],
+    "kommentare": [
+      "Sprachlich sauber und idiomatisch, mit einem klaren Pronomenfehler und einer ungenauen Wortwahl.",
+      "Sehr sauberes, idiomatisches Spanisch ohne Normverstöße, lediglich eine kleine stilistische Redundanz.",
+      "Sehr gutes, flüssiges Spanisch mit nur zwei leicht unidiomatischen Konstruktionen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 1,
+      "weich": 4
+    },
+    "hinweis": "Texte wortgleich mit gemma-4-26B-A4B-it-qat-4bit (gleiche Gewichte); Bewertung übernommen."
+  }
+}

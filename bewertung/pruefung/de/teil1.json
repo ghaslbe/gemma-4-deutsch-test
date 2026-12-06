@@ -1,0 +1,205 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Er hatte sie bereits mehrfach versucht, aufzuziehen", "problem": "Schiefe Wortstellung: Das Objekt gehört in den Infinitivsatz; richtig: „Er hatte bereits mehrfach versucht, sie aufzuziehen“."},
+      {"zitat": "Das Prasseln des Regens gegen die Fensterscheiben blieb mitten im Fall stehen", "problem": "Sinnfehler: Ein Geräusch (Prasseln) kann nicht „im Fall stehen bleiben“; gemeint ist der Regen bzw. die Tropfen, das Prasseln könnte nur verstummen."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch sauberes, flüssiges Deutsch mit nur zwei kleineren Schiefheiten."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "der unaufhaltsamen vergehenden Zeit", "problem": "Falsche Endung: Adverbial gebraucht muss es „der unaufhaltsam vergehenden Zeit“ heißen."},
+      {"zitat": "eine Frau in einen tiefblauen Mantel", "problem": "Falscher Kasus: Dativ nötig, „in einem tiefblauen Mantel“."},
+      {"zitat": "aus weißem Emaille", "problem": "Falsches Genus: „die Emaille“ (oder „das Email“); richtig „aus weißer Emaille“ bzw. „aus weißem Email“."},
+      {"zitat": "widersetzte jeder Logik", "problem": "Fehlendes Reflexivpronomen: „widersetzte sich jeder Logik“ (oder „widersprach jeder Logik“)."}
+    ],
+    "weich": [
+      {"zitat": "keinen Spiralfederbalancier", "problem": "Kein gebräuchliches deutsches Wort; „Balancier“ ist zudem nur ein anderes Wort für die eben genannte Unruh. Besser: „keine Unruh, keine Spiralfeder“."},
+      {"zitat": "wie sie in Zeitlupe geformt schien", "problem": "Schiefe Formulierung, Sinn unklar; gemeint wohl „wie sie sich wie in Zeitlupe bewegte“."},
+      {"zitat": "Er verbrachte, was sich wie Stunden anfühlte, in diesem einen", "problem": "Lehnübersetzung aus dem Englischen („spent what felt like hours“); idiomatisch: „Er verharrte gefühlt stundenlang in …“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilistisch ordentlich, aber mit mehreren eindeutigen Grammatikfehlern (Kasus, Genus, fehlendes „sich“) und einigen Anglizismen."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "nach dem Rhythmus ihres Ticksens", "problem": "Tippfehler: „Tickens“."},
+      {"zitat": "Das Ticken der hunderten Uhren", "problem": "Falsche Form des Zahlworts: „der Hunderte von Uhren“ oder „der hundert Uhren“."}
+    ],
+    "weich": [
+      {"zitat": "Eine Stille, so absolut und schwer, legte sich über den Raum, dass Elias", "problem": "Englisch geprägter Satzbau; idiomatisch: „Eine so absolute und schwere Stille legte sich über den Raum, dass …“."},
+      {"zitat": "auf einem Balkon, der über ein Meer aus Wolken blickte", "problem": "Calque von „overlooking“: Ein Balkon blickt nicht; besser „von dem aus man über ein Wolkenmeer blickte“."},
+      {"zitat": "die man verloren glaubte – das Lachen eines verstorbenen Freundes, der Duft eines Sommers aus der Kindheit, das Gefühl eines Glücks, das man nie wieder einzufangen glaubte", "problem": "Störende Wiederholung von „glaubte“ im selben Satz."},
+      {"zitat": "das ihn fast ohrenbetäubend erschreckte", "problem": "Schiefe Verbindung: „ohrenbetäubend“ passt nicht als Adverb zu „erschrecken“; gemeint etwa „das ihm ohrenbetäubend vorkam und ihn erschreckte“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Insgesamt gut lesbar, mit einem Tippfehler, einer falschen Zahlwortform und einigen englisch gefärbten Konstruktionen."
+  },
+  "T04": {
+    "hart": [
+      {"zitat": "die wie wirkende Ranken über das Metall wucherten", "problem": "Sinnloses bzw. überzähliges Wort „wirkende“; richtig etwa „die wie Ranken über das Metall wucherten“."}
+    ],
+    "weich": [
+      {"zitat": "Zwischen zerfurchten Büchern", "problem": "Falsche Kollokation: „zerfurcht“ sagt man von Gesichtern oder Böden; gemeint „zerfledderten/abgegriffenen Büchern“."},
+      {"zitat": "Elias setzte die Uhr in die Handfläche", "problem": "Falsches Verb: „legte die Uhr in die Handfläche“."},
+      {"zitat": "für eine Alterskrankheit des alten Mannes gehalten", "problem": "Falsche Wortwahl: gemeint ist „Altersmarotte/Schrulle“; zudem Doppelung „Alters…/alten“."},
+      {"zitat": "drückte vorsichtig auf den Drücker der Uhr", "problem": "Störende Wiederholung „drückte … Drücker“."},
+      {"zitat": "um das Deckelgehäuse zu öffnen", "problem": "Ungebräuchliche Wortbildung; gemeint „den Deckel“ bzw. „das Gehäuse“."},
+      {"zitat": "Anstatt der üblichen Ziffernblatt-Anzeige", "problem": "Unbeholfene Bildung; idiomatisch „Anstelle des üblichen Zifferblatts“ (im Text sonst auch „Zifferblatt“)."},
+      {"zitat": "wie er völlig versunken in ein Buch war, die Welt um sich herum völlig vergessen", "problem": "Störende Wiederholung von „völlig“ im selben Satz."},
+      {"zitat": "dass die Zeit nicht gezählt werden muss, um sie wirklich zu besitzen", "problem": "Schiefer Bezug des „um … zu“-Satzes (Subjekt des Passivsatzes ist „die Zeit“); besser „dass man die Zeit nicht zählen muss, um sie wirklich zu besitzen“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch weitgehend korrekt, aber auffällig viele schiefe Wortwahlen und unidiomatische Wortbildungen."
+  },
+  "T05": {
+    "hart": [
+      {"zitat": "einer Mischlich aus Neugier und Unbehagen", "problem": "Nicht existierendes Wort; richtig „Mischung“."},
+      {"zitat": "auf den nächstenjenigen, der bereit war", "problem": "Nicht existierendes Wort; richtig „auf den Nächsten, der bereit war“ bzw. „auf denjenigen“."}
+    ],
+    "weich": [
+      {"zitat": "Das Ticken, das er zuvor nur als Gefühl wahrgenommen hatte", "problem": "Sinnfehler/Widerspruch: Zuvor hieß es ausdrücklich „Die Uhr tickte nicht“; gemeint ist „das Pulsieren“."},
+      {"zitat": "Er stellte sie zurück in die Holzkiste", "problem": "Falsches Verb für eine Taschenuhr: „legte sie zurück“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Überwiegend sauberes Deutsch, jedoch mit zwei erfundenen Wörtern und einem inhaltlichen Widerspruch."
+  },
+  "T06": {
+    "hart": [
+      {"zitat": "Sie war schwer in der Hand zu liegen", "problem": "Falsche Verbkonstruktion; richtig „Sie lag schwer in der Hand“."},
+      {"zitat": "das sich direkt in seinem Handgelenk zu übertragen schien", "problem": "Falsche Präposition/Kasus: „sich auf sein Handgelenk zu übertragen schien“."},
+      {"zitat": "nach einem unsichtbaren Rhythmus tannten", "problem": "Nicht existierende Verbform; richtig „tanzen“."}
+    ],
+    "weich": [
+      {"zitat": "verholzten Möbelstücken", "problem": "Falsche Wortwahl: „verholzt“ ist ein botanischer Begriff; gemeint etwa „wurmstichigen/morschen Möbelstücken“."},
+      {"zitat": "Der Staub in der Luft erstarrte plötzlich und blieb wie Diamanten in der Luft stehen", "problem": "Störende Wiederholung von „in der Luft“ im selben Satz."},
+      {"zitat": "Julian nahm einen mutigen Schritt nach vorne", "problem": "Anglizismus („took a step“); deutsch „machte/tat einen mutigen Schritt“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Lesbar, aber mit mehreren klaren Fehlern (verunglückte Konstruktion, erfundene Verbform) und einem deutlichen Anglizismus."
+  },
+  "T07": {
+    "hart": [
+      {"zitat": "über das weiße Emaille legten", "problem": "Falsches Genus: „die weiße Emaille“ (oder „das weiße Email“)."},
+      {"zitat": "Wer versuchte, in der Vergangenheit festzuhalten", "problem": "Fehlendes Objekt/falsche Konstruktion: „sich an der Vergangenheit festzuhalten“ oder „die Vergangenheit festzuhalten“."}
+    ],
+    "weich": [
+      {"zitat": "doch er war nicht der kranke, gebrechliche Mann gewesen, den Julian zuletzt gesehen hatte", "problem": "Tempusfehler: Das Plusquamperfekt ist hier falsch; richtig „doch er war nicht der kranke, gebrechliche Mann, den …“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssiges, weitgehend idiomatisches Deutsch mit wenigen, aber eindeutigen Ausrutschern."
+  },
+  "T08": {
+    "hart": [
+      {"zitat": "Anstatt des vertrauten Klicken der Zahnräder", "problem": "Fehlende Genitivendung: „des vertrauten Klickens“."},
+      {"zitat": "mit dichten Efeu bedeckt", "problem": "Falsche Adjektivendung: „mit dichtem Efeu“."},
+      {"zitat": "in dem er würde sterben", "problem": "Falsche Wortstellung im Nebensatz: „in dem er sterben würde“."}
+    ],
+    "weich": [
+      {"zitat": "Jedes Buch hatte seinen Platz, jede Teetasse ihren festen Platz", "problem": "Störende Wiederholung von „Platz“ im selben Satz."},
+      {"zitat": "obwohl draußen vor wenigen Sekunden noch grauer Regen niederging", "problem": "Tempus: Vorzeitigkeit verlangt Plusquamperfekt, „niedergegangen war“."},
+      {"zitat": "das lachend durch den Regen rennt", "problem": "Tempusbruch ins Präsens; richtig „rannte“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Solider Erzählton, aber mehrere eindeutige Endungs- und Wortstellungsfehler sowie Tempusunsicherheiten."
+  },
+  "T09": {
+    "hart": [
+      {"zitat": "aus alten Fotografen seines Großvaters", "problem": "Falsches Wort: „Fotografien“ (Fotografen sind Personen)."},
+      {"zitat": "frisch gemäuchtem Gras", "problem": "Nicht existierende Form; richtig „frisch gemähtem Gras“."}
+    ],
+    "weich": [
+      {"zitat": "den Kronstein der Uhr", "problem": "Kein Uhrenbegriff; gemeint ist „die Krone“."},
+      {"zitat": "die Blumen in ihren Knospen zusammenschrumpften", "problem": "Schief formuliert; gemeint „die Blumen wieder zu Knospen zusammenschrumpften“."},
+      {"zitat": "es war das Porträt aus dem Antiquariat, das Bild des Mannes", "problem": "Sinnfehler: Der Mann auf der Bank kann kein Porträt sein; gemeint „es war der Mann aus dem Antiquariat“."},
+      {"zitat": "fand er sich wieder in seinem staubigen Arbeitszimmer wieder", "problem": "Störende Doppelung von „wieder“; eines streichen."},
+      {"zitat": "Er legte sie in eine Schatulle und legte sie ganz unten in die Schublade", "problem": "Störende Wiederholung von „legte sie“ im selben Satz."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Atmosphärisch gelungen, doch mit zwei groben Wortfehlern und mehreren schiefen oder doppelnden Formulierungen."
+  },
+  "T10": {
+    "hart": [
+      {"zitat": "das Ticken der hunderte Uhren", "problem": "Falsche Form: „der Hunderte von Uhren“ oder „der hundert Uhren“."}
+    ],
+    "weich": [
+      {"zitat": "Es war kein Verstehen, eher ein Gefühl von Erinnerung", "problem": "Schiefer Bezug: Ein Flüstern ist kein „Verstehen“; gemeint etwa „Er verstand keine Worte, es war eher ein Gefühl von Erinnerung“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches Deutsch mit nur einem klaren Formfehler."
+  },
+  "T11": {
+    "hart": [
+      {"zitat": "Herr Kaltмann", "problem": "Kyrillischer Buchstabe „м“ im Namen; richtig „Kaltmann“."},
+      {"zitat": "um die Sekunden um ihn herum zu manipulieren", "problem": "Falsches Pronomen: Bezug auf das Subjekt verlangt das Reflexivum, „um sich herum“."}
+    ],
+    "weich": [
+      {"zitat": "In den folgenden Tagen konnte Elias nicht an die Uhr denken", "problem": "Sinnfehler: Gemeint ist das Gegenteil, etwa „konnte Elias an nichts anderes als die Uhr denken“."},
+      {"zitat": "Das ferne Grollen des Donners erstarrte zu einem dumpfen Grollen", "problem": "Störende Wiederholung von „Grollen“ im selben Satz."},
+      {"zitat": "als er das Gesicht der Uhr betrachtete", "problem": "Anglizismus („face of the watch“); deutsch „das Zifferblatt“."},
+      {"zitat": "mit ungebrochener Geschwindigkeit", "problem": "Falsche Kollokation; gemeint „mit ungebremster Geschwindigkeit“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssig erzählt, aber mit einem Fremdschriftzeichen, einem sinnentstellenden Satz und einigen Kollokationsfehlern."
+  },
+  "T12": {
+    "hart": [
+      {"zitat": "einem alten Tagebuch seines Großvaters, den er nach dessen Tod geerbt hatte", "problem": "Falsches Relativpronomen: Bezug ist „Tagebuch“, also „das er nach dessen Tod geerbt hatte“."}
+    ],
+    "weich": [
+      {"zitat": "Die Stille war zurück, der Regen klopfte wieder gegen das Glas", "problem": "Sinnfehler: Die Stille herrschte gerade in der Zwischenwelt; mit der Rückkehr kommen die Geräusche zurück, nicht die Stille."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, natürliches Deutsch mit nur einem Kongruenzfehler und einer kleinen logischen Unstimmigkeit."
+  },
+  "T13": {
+    "hart": [
+      {"zitat": "seiner Schreibtlampe", "problem": "Tippfehler: „Schreibtischlampe“."},
+      {"zitat": "Als er den Verschluss mit dem Fingernagel aufsprang", "problem": "„aufspringen“ ist intransitiv; richtig „aufspringen ließ“ oder „aufdrückte“."},
+      {"zitat": "zu einem donnernden Grollen anschwang", "problem": "Falsche Verbform: Präteritum von „anschwellen“ ist „anschwoll“."}
+    ],
+    "weich": [
+      {"zitat": "Elias verbrachte, was sich wie Stunden anfühlte, im Gespräch", "problem": "Lehnübersetzung aus dem Englischen („spent what felt like hours“); idiomatisch „Gefühlt stundenlang sprach Elias mit …“."},
+      {"zitat": "ein Geschenk, das er nur richtig zu lesen wusste", "problem": "Sinnfehler/schiefe Wendung: gemeint „das er nur richtig zu lesen lernen musste“; ein Geschenk „liest“ man zudem nicht."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Im Grundton ordentlich, aber mit drei eindeutigen Form- und Tippfehlern sowie englisch gefärbten Wendungen."
+  },
+  "T14": {
+    "hart": [
+      {"zitat": "kein mechanisches Gerämeln", "problem": "Nicht existierendes Wort; gemeint etwa „Geräusch“, „Rasseln“ oder „Surren“."}
+    ],
+    "weich": [
+      {"zitat": "Ihr Gehäuse war so fein graviert, dass die feinen Linien", "problem": "Störende Wiederholung „fein … feinen“ im selben Satz."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches Deutsch; einziger grober Fehler ist ein erfundenes Wort."
+  },
+  "T15": {
+    "hart": [
+      {"zitat": "beobachtte die Uhr", "problem": "Tippfehler: „beobachtete“."},
+      {"zitat": "Elias blickte auf die Wanduhr hinter ihm", "problem": "Falsches Pronomen: Bezug auf das Subjekt verlangt das Reflexivum, „hinter sich“."},
+      {"zitat": "in seinem Gedächängen existierte", "problem": "Nicht existierendes Wort; gemeint wohl „in seinem Gedächtnis“ bzw. „in seinen Gedanken“."}
+    ],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Der Text ist idiomatisch und flüssig, wird aber durch einen Tippfehler, ein verstümmeltes Wort und ein falsches Pronomen getrübt."
+  }
+}

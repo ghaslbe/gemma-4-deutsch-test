@@ -1,0 +1,17 @@
+Le vieux grenier de la demeure des Valmont sentait la poussière et le temps suspendu. Julien, chargé de vider la propriété de son grand-oncle disparu, s'avançait avec prudence parmi les malles de cuir craquelé et les meubles recouverts de draps blancs, semblables à des fantômes immobiles. C’est au fond d’un coffret en acajou qu’il la trouva : une montre à gousset en argent, finement ciselée de motifs de lierre.
+
+L'objet était d'une beauté saisissante, mais il semblait étrangement lourd pour sa taille. En la faisant glisser entre ses doigts, Julien remarqua que le cadran ne marquait pas les heures, mais des symboles astrologiques inconnus. Lorsqu’il pressa le bouton de remontage, un déclic métallique résonna dans le silence de la pièce, et un mécanisme complexe s'enclencha. Ce n'était pas le tic-tac habituel d'un garde-temps, mais un murmure fluide, presque organique.
+
+Intrigué, Julien observa le verre de la montre. Une minuscule aiguille, d'une finesse d'épingle, commença à tourner à une vitesse folle, puis ralentit brusquement pour s'arrêter sur une constellation précise. À cet instant, la pièce sembla vaciller. La lumière du soleil qui perçait les lucarnes devint d'un bleu électrique, et le silence devint assourdissant.
+
+Soudain, le couvercle de la montre se mit à vibrer. Une lueur argentée s'en échappa, projetant des ombres mouvantes sur les murs du grenier. Julien, pétrifié, vit les ombres se détacher de la paroi pour former des silhouettes humaines. Des visages familiers apparurent dans la pénombre : l'oncle qu'il n'avait jamais connu, des ancêtres dont il n'avait vu que les portraits jaunis, tous semblaient figés dans une danse silencieuse.
+
+Il comprit alors que la montre n'était pas un instrument de mesure, mais un ancrage. Elle ne donnait pas l'heure, elle révélait l'épaisseur du temps. En tournant la couronne de quelques millimètres vers la gauche, le monde autour de lui changea. Le grenier disparut pour laisser place à une bibliothèque immense, baignée par la lumière d'un crépuscule éternel. Il n'était plus seul. Devant lui, un homme aux cheveux d'argent, dont les traits rappelaient étrangement les siens, l'attendait.
+
+— Tu as enfin trouvé la clé, Julien, dit l'inconnu d'une voix qui semblait venir de très loin.
+
+L'homme tenait lui aussi une montre identique. Il expliqua que la famille Valmont n'était pas simplement gardienne d'un patrimoine, mais gardienne de la trame chronologique. Chaque montre était un fragment de la mémoire du monde, un outil permettant de naviguer dans les replis de l'histoire pour empêcher l'oubli de tout effacer.
+
+— Le secret n'est pas dans l'argent, mais dans le mouvement, reprit l'ancêtre. Tant que la montre bat, l'histoire continue.
+
+Julien sentit une responsabilité immense peser sur ses épaules. La montre dans sa paume était chaude, presque vivante. Il comprit que sa vie venait de basculer. Il n'était plus un simple héritier de biens matériels, mais le nouveau gardien du temps. En refermant le boîtier, le monde de la bibliothèque s'évapora, le ramenant brutalement dans la poussière de son grenier. Mais alors qu'il rangeait l'objet dans sa poche, le tic-tac régulier et rassurant contre sa cuisse lui confirma que ce n'était pas un rêve. Le voyage ne faisait que commencer.

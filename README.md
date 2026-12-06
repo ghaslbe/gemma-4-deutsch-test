@@ -20,4 +20,4 @@ python3 bench.py <modell-id>     # einzelne Modelle
 python3 make_reports.py          # Berichte unter ./github neu erzeugen
 ```
 
-Rohdaten liegen unter `results/<sprache>/run<n>/`, die Sprachbewertung unter `bewertung/`.
+Rohdaten liegen unter `results/<sprache>/run<n>/`, die Fehlerlisten der Blindprüfung unter `bewertung/pruefung/`; `noten.py` rechnet sie in Noten um.

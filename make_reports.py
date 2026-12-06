@@ -186,7 +186,9 @@ def main():
             if e.get("staerken"):
                 L += ["**Stärken**", ""] + [f"- {s}" for s in e["staerken"]] + [""]
             if e.get("fehler"):
-                L += ["**Gefundene Fehler**", ""] + [f"- {s}" for s in e["fehler"]] + [""]
+                L += ["**Harte Fehler (Auswahl)**", ""] + [f"- {s}" for s in e["fehler"]] + [""]
+            if e.get("weiche_fehler"):
+                L += ["**Weiche Fehler (Auswahl)**", ""] + [f"- {s}" for s in e["weiche_fehler"]] + [""]
             if e.get("hinweis"):
                 L += [f"*{e['hinweis']}*", ""]
         write(f"{FILES[lang]}.md", L)

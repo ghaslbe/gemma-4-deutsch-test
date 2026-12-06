@@ -1,0 +1,12 @@
+{
+  "gemma-4-26b-a4b-mxfp4": {
+    "note": 6.0,
+    "kurz": "Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat",
+    "staerken": [],
+    "fehler": [
+      "Wiederholt zuerst die Anweisung in Varianten und endet dann in einer Endlosschleife („KERN_WAT_WAT_WAT…“)",
+      "Keine Geschichte, kein zusammenhängender deutscher Text"
+    ],
+    "hinweis": "Kein Fehler der Quantisierung: Dem Modell fehlt das Instruktions-Training („-it“), es ist nicht für Chat-Anfragen gedacht."
+  }
+}

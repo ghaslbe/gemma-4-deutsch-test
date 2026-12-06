@@ -1,0 +1,312 @@
+{
+ "de": {
+  "teil1/T01": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 1
+  },
+  "teil1/T02": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 1
+  },
+  "teil1/T03": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 3
+  },
+  "teil1/T04": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 2
+  },
+  "teil1/T05": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 3
+  },
+  "teil1/T06": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 2
+  },
+  "teil1/T07": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 2
+  },
+  "teil1/T08": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 1
+  },
+  "teil1/T09": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 3
+  },
+  "teil1/T10": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 2
+  },
+  "teil1/T11": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 1
+  },
+  "teil1/T12": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 2
+  },
+  "teil1/T13": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 1
+  },
+  "teil1/T14": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 3
+  },
+  "teil1/T15": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 3
+  }
+ },
+ "en": {
+  "teil1/T01": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 3
+  },
+  "teil1/T02": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 3
+  },
+  "teil1/T03": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 3
+  },
+  "teil1/T04": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 2
+  },
+  "teil1/T05": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 2
+  },
+  "teil1/T06": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 2
+  },
+  "teil1/T07": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 1
+  },
+  "teil1/T08": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 1
+  },
+  "teil1/T09": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 2
+  },
+  "teil1/T10": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 3
+  },
+  "teil1/T11": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 1
+  },
+  "teil1/T12": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 1
+  },
+  "teil1/T13": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 2
+  },
+  "teil1/T14": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 3
+  },
+  "teil1/T15": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 1
+  }
+ },
+ "it": {
+  "teil1/T01": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 3
+  },
+  "teil1/T02": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 2
+  },
+  "teil1/T03": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 1
+  },
+  "teil1/T04": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 2
+  },
+  "teil1/T05": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 2
+  },
+  "teil1/T06": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 2
+  },
+  "teil1/T07": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 2
+  },
+  "teil1/T08": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 3
+  },
+  "teil1/T09": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 3
+  },
+  "teil1/T10": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 3
+  },
+  "teil1/T11": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 1
+  },
+  "teil1/T12": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 1
+  },
+  "teil1/T13": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 1
+  },
+  "teil1/T14": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 3
+  },
+  "teil1/T15": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 1
+  }
+ },
+ "fr": {
+  "teil1/T01": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 1
+  },
+  "teil1/T02": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 3
+  },
+  "teil1/T03": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 3
+  },
+  "teil1/T04": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 2
+  },
+  "teil1/T05": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 1
+  },
+  "teil1/T06": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 2
+  },
+  "teil1/T07": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 1
+  },
+  "teil1/T08": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 3
+  },
+  "teil1/T09": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 1
+  },
+  "teil1/T10": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 1
+  },
+  "teil1/T11": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 2
+  },
+  "teil1/T12": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 3
+  },
+  "teil1/T13": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 2
+  },
+  "teil1/T14": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 2
+  },
+  "teil1/T15": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 3
+  }
+ },
+ "es": {
+  "teil1/T01": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 3
+  },
+  "teil1/T02": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 1
+  },
+  "teil1/T03": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 1
+  },
+  "teil1/T04": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 2
+  },
+  "teil1/T05": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 1
+  },
+  "teil1/T06": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 2
+  },
+  "teil1/T07": {
+   "model": "gemma-4-26b-a4b-it-4bit",
+   "lauf": 3
+  },
+  "teil1/T08": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 2
+  },
+  "teil1/T09": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 1
+  },
+  "teil1/T10": {
+   "model": "gemma-4-26B-A4B-it-MLX-8bit",
+   "lauf": 3
+  },
+  "teil1/T11": {
+   "model": "gemma-4-26B-A4B-it-qat-4bit",
+   "lauf": 3
+  },
+  "teil1/T12": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 1
+  },
+  "teil1/T13": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 3
+  },
+  "teil1/T14": {
+   "model": "gemma-4-26b-a4b-it-mxfp4",
+   "lauf": 2
+  },
+  "teil1/T15": {
+   "model": "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit",
+   "lauf": 2
+  }
+ }
+}

@@ -1,14 +1,140 @@
 # Französisch
 
-Bewertet wird jede Geschichte auf Grammatik, Wortwahl, Rechtschreibung und Stil. Grundlage sind drei Texte je Modell und Sprache; das ist eine kleine Stichprobe, die Noten sind deshalb als Tendenz zu lesen.
+Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0; unbrauchbarer Text 6,0). Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar.
 
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
-| 1 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | – |  | 86,7 | [Texte](geschichten/fr/gemma-4-26b-a4b-it-4bit.md) |
-| 2 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | – |  | 85,2 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
-| 3 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | – |  | 82,7 | [Texte](geschichten/fr/gemma-4-26b-a4b-it-mxfp4.md) |
-| 4 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | – |  | 77,5 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
-| 5 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | – |  | 77,5 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-4bit.md) |
+| 1 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,3 | Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler | 86,7 | [Texte](geschichten/fr/gemma-4-26b-a4b-it-4bit.md) |
+| 2 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,7 | Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler | 77,5 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
+| 3 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,7 | Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler | 77,5 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-4bit.md) |
+| 4 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 1,7 | Je Geschichte im Schnitt 0,3 harte und 2,7 weiche Fehler | 60,3 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-MLX-8bit.md) |
+| 5 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 1,8 | Je Geschichte im Schnitt 0,7 harte und 2,7 weiche Fehler | 85,2 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
+| 6 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 2,7 harte und 1,7 weiche Fehler | 82,7 | [Texte](geschichten/fr/gemma-4-26b-a4b-it-mxfp4.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
+
+## mlx-community/gemma-4-26b-a4b-it-4bit – Note 1,3
+
+[mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) · [Texte](geschichten/fr/gemma-4-26b-a4b-it-4bit.md)
+
+Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler
+
+Einzelnoten der Läufe: 1,0 / 1,5 / 1,5
+
+**Harte Fehler (Auswahl)**
+
+- „une délicatestes infinie“ – Nicht existierendes Wort; Korrektur: «une délicatesse infinie».
+
+**Weiche Fehler (Auswahl)**
+
+- „le ciel devenait gris comme de la cendre“ – Störende Wiederholung von «devenir» im selben Satz («les murs … devenaient translucides, le ciel devenait gris»); besser: «le ciel virait au gris cendre».
+- „vivant par procuration les splendeurs“ – Störende Wiederholung im selben Satz («cette splendeur spectrale … les splendeurs d’un monde disparu»); eines ersetzen, z. B. «les fastes d’un monde disparu».
+- „La montre était redevenue un simple objet de métal froid“ – Wiederholung von «redevenir» in direkt benachbarten Sätzen («Le décor redevint … La montre était redevenue»); besser: «La montre n’était plus qu’un simple objet».
+- „ordre duquel il faisait, enfin, partie“ – Verunglückte Relativkonstruktion («un cercle de l’ordre duquel …» = «ein Kreis, zu dessen Ordnung er gehörte»); gemeint ist schlicht «un cercle dont il faisait, enfin, partie».
+
+## lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit – Note 1,7
+
+[lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) · [Texte](geschichten/fr/gemma-4-26B-A4B-it-QAT-MLX-4bit.md)
+
+Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler
+
+Einzelnoten der Läufe: 2,0 / 1,0 / 2,0
+
+**Weiche Fehler (Auswahl)**
+
+- „un objet enveloppé de soie“ – Störende Wiederholung im selben Satz («L’inconnu, enveloppé dans un manteau … un objet enveloppé de soie»); eines ersetzen, z. B. «emmitouflé dans un manteau».
+- „dévier de sa consigne“ – Unidiomatische Kollokation; üblich ist «enfreindre la consigne» / «passer outre la consigne». Außerdem hat er zuvor gar keine «promesses» gegeben.
+- „luttant contre l'immobilité du monde“ – Störende Wiederholung von «lutter» im selben Satz («Il lutta contre …, luttant contre …»); besser: «Il lutta contre la résistance du mécanisme et contre l’immobilité du monde».
+- „effondra sur son tablier“ – Falsches Wort/Sinnfehler: «tablier» ist die Schürze; gemeint ist die Werkbank: «s’effondra sur son établi».
+- „luire d'une lueur bleutée“ – Störende Dopplung desselben Wortstamms («luire d’une lueur»); besser: «briller d’une lueur bleutée» oder «prendre un éclat bleuté».
+- „dévoua ses premières heures“ – Falsche Wortwahl: «dévouer» wird so nicht mit Zeitangaben verwendet. Korrektur: «consacra ses premières heures».
+
+*Texte wortgleich mit gemma-4-26B-A4B-it-qat-4bit (gleiche Gewichte); Bewertung übernommen.*
+
+## mlx-community/gemma-4-26B-A4B-it-qat-4bit – Note 1,7
+
+[mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) · [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-4bit.md)
+
+Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler
+
+Einzelnoten der Läufe: 2,0 / 1,0 / 2,0
+
+**Weiche Fehler (Auswahl)**
+
+- „un objet enveloppé de soie“ – Störende Wiederholung im selben Satz («L’inconnu, enveloppé dans un manteau … un objet enveloppé de soie»); eines ersetzen, z. B. «emmitouflé dans un manteau».
+- „dévier de sa consigne“ – Unidiomatische Kollokation; üblich ist «enfreindre la consigne» / «passer outre la consigne». Außerdem hat er zuvor gar keine «promesses» gegeben.
+- „luttant contre l'immobilité du monde“ – Störende Wiederholung von «lutter» im selben Satz («Il lutta contre …, luttant contre …»); besser: «Il lutta contre la résistance du mécanisme et contre l’immobilité du monde».
+- „effondra sur son tablier“ – Falsches Wort/Sinnfehler: «tablier» ist die Schürze; gemeint ist die Werkbank: «s’effondra sur son établi».
+- „luire d'une lueur bleutée“ – Störende Dopplung desselben Wortstamms («luire d’une lueur»); besser: «briller d’une lueur bleutée» oder «prendre un éclat bleuté».
+- „dévoua ses premières heures“ – Falsche Wortwahl: «dévouer» wird so nicht mit Zeitangaben verwendet. Korrektur: «consacra ses premières heures».
+
+## lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit – Note 1,7
+
+[lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) · [Texte](geschichten/fr/gemma-4-26B-A4B-it-MLX-8bit.md)
+
+Je Geschichte im Schnitt 0,3 harte und 2,7 weiche Fehler
+
+Einzelnoten der Läufe: 2,0 / 1,5 / 1,5
+
+**Harte Fehler (Auswahl)**
+
+- „le dissima sous une latte du plancher“ – Nicht existierende Verbform; Korrektur: «le dissimula».
+
+**Weiche Fehler (Auswahl)**
+
+- „glacial qui frappait les vitres du manoir“ – Störende Wiederholung von «frapper» im selben Satz («ce qui frappa Elias … qui frappait les vitres»); zudem schlägt ein Winter nicht gegen Scheiben. Besser: «l’hiver glacial qui givrait les vitres».
+- „les fenêtres de lucarne“ – Unidiomatisch; eine «lucarne» ist bereits das Fenster. Korrektur: «les lucarnes».
+- „strié de deux lunes géantes“ – Falsche Wortwahl: «strié» heißt gestreift/durchzogen, zwei Monde können einen Himmel nicht «streifen». Besser: «où brillaient deux lunes géantes».
+- „Saisissant la montre contre sa poitrine“ – Falsche Kollokation: «saisir contre» gibt es nicht. Korrektur: «Serrant la montre contre sa poitrine».
+- „le silence devint assourdissant“ – Störende Wiederholung von «devint» im selben Satz («devint d’un bleu électrique, et le silence devint assourdissant»); besser: «se fit assourdissant».
+- „En tournant la couronne de quelques millimètres vers la gauche, le monde autour de lui changea“ – Falsch bezogenes Gérondif (nicht «le monde» dreht die Krone). Besser: «Lorsqu’il tourna la couronne …, le monde autour de lui changea».
+
+## ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit – Note 1,8
+
+[ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) · [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md)
+
+Je Geschichte im Schnitt 0,7 harte und 2,7 weiche Fehler
+
+Einzelnoten der Läufe: 1,5 / 1,5 / 2,5
+
+**Harte Fehler (Auswahl)**
+
+- „Elle déposait sur le comptoir un objet enveloppé de soie“ – Falsches Tempus: einmalige, abgeschlossene Handlung in der Erzählkette (nach «franchit») verlangt das passé simple. Korrektur: «Elle déposa».
+- „alors que la foudre déchira le ciel“ – Falsches Tempus: nach «alors que» (Hintergrundhandlung) steht das imparfait. Korrektur: «alors que la foudre déchirait le ciel».
+
+**Weiche Fehler (Auswahl)**
+
+- „une vie qui s'est écoulée“ – Tempusbruch: In der Vergangenheitserzählung («Chaque rouage était …») müsste das plus-que-parfait stehen: «qui s’était écoulée».
+- „perdre pied avec la réalité“ – Vermischung zweier Wendungen: «perdre pied» (ohne Ergänzung) und «perdre contact avec la réalité». Korrektur: «perdre contact avec la réalité».
+- „mais semblaient bouger“ – Störende Wiederholung von «semblaient» im selben Satz («ne semblaient plus être gravées, mais semblaient bouger»); besser: «ne semblaient plus gravées : elles bougeaient».
+- „le ciel de la vieille demeure“ – Sinnfehler: Ein Haus hat keinen Himmel; gemeint: «le ciel au-dessus de la vieille demeure».
+- „fatigué par les larmes et la fatigue“ – Tautologische Wiederholung («fatigué par … la fatigue»); besser: «marqué par les larmes et la fatigue».
+- „Il ne se voyait plus lui.“ – Schiefe Konstruktion; korrekt wäre «Il ne se voyait plus lui-même» oder «Ce n’était plus lui qu’il voyait».
+
+## mlx-community/gemma-4-26b-a4b-it-mxfp4 – Note 2,3
+
+[mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) · [Texte](geschichten/fr/gemma-4-26b-a4b-it-mxfp4.md)
+
+Je Geschichte im Schnitt 2,7 harte und 1,7 weiche Fehler
+
+Einzelnoten der Läufe: 3,0 / 2,5 / 1,5
+
+**Harte Fehler (Auswahl)**
+
+- „ses silences de autrefois“ – Fehlende Elision; Korrektur: «ses silences d’autrefois».
+- „en extraira un microfilm“ – Falsche Verbform: «extraira» ist futur simple; «extraire» hat kein passé simple. Korrektur: «en retira» / «en sortit» / «en extirpa».
+- „il remarcha un détail“ – Falsches Wort/Tippfehler («remarcher» = wieder gehen); Korrektur: «il remarqua un détail».
+- „En ouvant le carnet“ – Tippfehler; Korrektur: «En ouvrant le carnet».
+- „Julien utila les archives“ – Nicht existierende Verbform; Korrektur: «utilisa» (besser noch «consulta les archives»).
+- „registres officaux“ – Nicht existierendes Wort; Korrektur: «registres officiels».
+- „remarcou que le cadran“ – Nicht existierende Verbform; Korrektur: «remarqua».
+- „Soudit, la réalité commença à vaciller“ – Nicht existierendes Wort; Korrektur: «Soudain» (das zudem zwei Sätze zuvor schon als Satzanfang steht).
+
+**Weiche Fehler (Auswahl)**
+
+- „microfilm de papier“ – Sinnfehler: Ein Mikrofilm besteht nicht aus Papier; gemeint wohl «un minuscule rouleau de papier» oder schlicht «un microfilm».
+- „tournant à rebours“ – Störende Wiederholung von «tourner» im selben Satz («commencèrent à tourner à une vitesse folle, tournant à rebours»); besser: «à tourner à rebours à une vitesse folle».
+- „révélant un petit carnet de cuir“ – Störende Wiederholung von «petit» im selben Satz («Un petit tiroir … un petit carnet»).
+- „En l'ouvrant, les mots de son grand-père apparurent“ – Falsch bezogenes Gérondif: Subjekt des Hauptsatzes («les mots») ist nicht das von «ouvrant». Besser: «Lorsqu’il l’ouvrit, les mots … apparurent».
+- „un battement de cœur sourd et menaçant“ – Störende Wiederholung im selben Satz («Les ombres s’étiraient, menaçantes … sourd et menaçant»); eines der beiden ersetzen, z. B. «sourd et oppressant».
 

@@ -2,7 +2,7 @@
 
 Hugging Face: [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) · Größe: 15,26 GB · Name auf dem Server: `gemma-4-26B-A4B-it-qat-4bit`
 
-Note Spanisch: **–**
+Note Spanisch: **1,3**
 
 ## Lauf 1
 

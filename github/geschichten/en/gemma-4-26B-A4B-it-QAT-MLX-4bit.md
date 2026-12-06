@@ -2,7 +2,7 @@
 
 Hugging Face: [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) · Größe: 15,26 GB · Name auf dem Server: `gemma-4-26B-A4B-it-QAT-MLX-4bit`
 
-Note Englisch: **–**
+Note Englisch: **1,3**
 
 ## Lauf 1
 

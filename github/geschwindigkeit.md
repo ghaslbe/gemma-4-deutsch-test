@@ -9,7 +9,8 @@ Sortiert nach **Wörtern pro Sekunde**: sichtbarer Text geteilt durch die gesamt
 | 3 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 14,23 GB | 84,9 | 135,5 | 6,2 s | 0,06 s | 0 | 24,6 s | 15 |
 | 4 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 15,26 GB | 81,9 | 131,1 | 6,7 s | 0,06 s | 0 | 0,1 s | 15 |
 | 5 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 15,26 GB | 81,9 | 131,9 | 6,7 s | 0,06 s | 0 | 0,1 s | 15 |
-| 6 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 27,34 GB | 60,1 | 97,4 | 9,1 s | 0,07 s | 0 | 42,0 s | 7 |
+| 6 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 27,34 GB | 60,3 | 97,2 | 8,8 s | 0,07 s | 0 | 42,0 s | 15 |
+| 7 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 8,06 GB | 9,1 | 58,3 | 65,6 s | 0,33 s | 2882 | 11,9 s | 6 |
 
 Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in der Zeit je Geschichte enthalten.
 
@@ -22,7 +23,8 @@ Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in d
 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 135,5 | 136,0 | 135,1 | 135,3 | 135,6 | 134,8 – 136,4 |
 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 130,8 | 132,1 | 129,8 | 130,9 | 131,3 | 129,5 – 132,3 |
 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 131,3 | 132,8 | 130,7 | 131,7 | 132,3 | 130,2 – 133,0 |
-| [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 97,2 | 97,7 | 97,1 | – | – | 96,5 – 97,8 |
+| [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 97,2 | 97,7 | 96,9 | 97,2 | 97,2 | 94,1 – 97,8 |
+| [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 58,2 | 58,4 | – | – | – | 58,0 – 59,0 |
 
 ## Wörter pro Sekunde je Sprache
 
@@ -33,4 +35,5 @@ Die Ladezeit (Modell in den Speicher holen) ist getrennt gemessen und nicht in d
 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 84,6 | 106,2 | 76,8 | 82,7 | 95,1 |
 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 79,0 | 104,1 | 77,8 | 77,5 | 92,4 |
 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 80,1 | 105,3 | 77,8 | 77,5 | 92,4 |
-| [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 59,4 | 75,4 | 54,0 | – | – |
+| [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 59,4 | 75,4 | 55,1 | 60,3 | 67,8 |
+| [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 8,1 | 10,1 | – | – | – |

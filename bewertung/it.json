@@ -1,0 +1,188 @@
+{
+  "gemma-4-26B-A4B-it-qat-4bit": {
+    "note": 1.8,
+    "noten_laeufe": [
+      1.5,
+      1.5,
+      2.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler",
+    "fehler": [
+      "„un pezzo di argentezza pura“ – «argentezza» existiert nicht; korrekt: «un pezzo d'argento puro».",
+      "„da un zio mai conosciuto“ – Falscher Artikel vor z-: «da uno zio».",
+      "„un guscio vuoto di argenteo opaco“ – Adjektiv «argenteo» fälschlich als Substantiv gebraucht; korrekt: «di argento opaco»."
+    ],
+    "weiche_fehler": [
+      "„scosse la testa, cercando di scuotere via“ – Wortwiederholung «scosse … scuotere» und Calque von «shake off»; idiomatisch «cercando di scacciare l'allucinazione».",
+      "„Vide una luce dorata del pomeriggio“ – Schiefe Artikelsetzung; idiomatisch «Vide la luce dorata di un pomeriggio di cinquant'anni prima».",
+      "„mentre la luna cresceva alta nel cielo terso“ – Schiefe Kollokation: Der Mond «wächst» nicht hoch am Himmel; gemeint «saliva alta» / «splendeva alta».",
+      "„acceso solo da una singola candela“ – Falsche Wortwahl: «acceso» (angezündet) statt «illuminato/illuminata»; Bezug auf Elias bzw. die scrivania schief.",
+      "„Fu allora che lo vide: nel riflesso del vetro“ – «lo» ohne Bezugswort und störende Wiederholung «lo vide … non vide … Vide … lo vide … vide» in direkter Folge.",
+      "„Proprio mentre il battito dell'orologio raggiunse il culmine“ – «mentre» mit passato remoto für punktuelles Ereignis schief; besser «Proprio quando … raggiunse» oder «mentre … raggiungeva»."
+    ],
+    "kommentare": [
+      "Grammatisch fehlerfreies, flüssiges Italienisch mit nur kleinen idiomatischen Schwächen.",
+      "Grammatisch sauberes, idiomatisches Italienisch mit nur wenigen schiefen Formulierungen.",
+      "Überwiegend flüssiges Italienisch, aber mit einem erfundenen Wort, einem Artikelfehler und einem völlig entgleisten Satz am Schluss."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 3,
+      "weich": 7
+    }
+  },
+  "gemma-4-26B-A4B-it-MLX-8bit": {
+    "note": 1.3,
+    "noten_laeufe": [
+      2.0,
+      1.0,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 1,7 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„un taschino d’argento massiccio“ – Falsche Wortwahl: «taschino» bedeutet (Westen-)Tasche, nicht Taschenuhr; korrekt «un orologio da taschino d'argento massiccio».",
+      "„lo aveva scosso con una strana urgenza“ – Schiefe Wortwahl als Redeeinleitung: «scosso» (geschüttelt) statt «ammonito/avvertito».",
+      "„Cercò il piccolo pulsante laterale, ma non accadde nulla“ – Sinnfehler: «Cercò» (suchte) passt nicht zu «non accadde nulla»; gemeint «Premette il piccolo pulsante».",
+      "„secco come lo schiocco di un ramo secco“ – Störende Wortwiederholung «secco … secco» im selben Satz.",
+      "„Sullo schermo di vetro“ – Falsche Wortwahl: «schermo» (Bildschirm) für das Uhrglas; korrekt «Sul vetro del quadrante»."
+    ],
+    "kommentare": [
+      "Grammatisch korrekt, aber mit mehreren Wortwahl-Ungenauigkeiten, vor allem «taschino» für die Uhr selbst.",
+      "Sehr sauberes, natürlich klingendes Italienisch mit nur einer unpassenden Wortwahl.",
+      "Fehlerfreies, flüssiges und idiomatisches Italienisch auf muttersprachlichem Niveau."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 5
+    }
+  },
+  "gemma-4-26b-a4b-it-4bit": {
+    "note": 2.0,
+    "noten_laeufe": [
+      1.5,
+      2.5,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,3 harte und 1,7 weiche Fehler",
+    "fehler": [
+      "„si illuminamente“ – Nicht existierende Verbform; korrekt «si illuminarono».",
+      "„opportunazione“ – Nicht existierendes Wort; korrekt «un'opportunità».",
+      "„una strana magnetismo“ – Genusfehler: «magnetismo» ist maskulin; korrekt «uno strano magnetismo».",
+      "„Eppiamo che il tempo sembrava accelerare“ – «Eppiamo» existiert nicht; korrekt «Eppure il tempo sembrava accelerare»."
+    ],
+    "weiche_fehler": [
+      "„ultimazione del nonno“ – Falsche Wortwahl: «ultimazione» heißt Fertigstellung; gemeint «il divieto / l'ammonimento / l'ultimatum del nonno».",
+      "„il lucchetto si sciolse“ – Schiefe Kollokation: Ein Schloss «schmilzt/löst sich» nicht; idiomatisch «il lucchetto si aprì / scattò».",
+      "„fino a diventare una sfocatura“ – Calque von engl. «a blur of silver»; idiomatisch etwa «una macchia/scia d'argento indistinta».",
+      "„Se era affrettato e ansioso“ – «affrettato» wird nicht auf Personen bezogen; idiomatisch «Se andava di fretta ed era ansioso» / «Se era frettoloso».",
+      "„non chiese il prezzo“ – Sinnfehler: Der Verkäufer «fragt» nicht nach dem Preis; gemeint «non disse il prezzo» / «non chiese denaro»."
+    ],
+    "kommentare": [
+      "Korrektes, natürliches Italienisch mit einer auffälligen Wortverwechslung («ultimazione»).",
+      "Im Ganzen gut lesbar, jedoch mit zwei groben Wortbildungsfehlern (erfundene Formen) in einem einzigen Absatz.",
+      "Solide erzählt, jedoch mit einem klaren Kongruenzfehler und einem erfundenen Wort."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 4,
+      "weich": 5
+    }
+  },
+  "gemma-4-26b-a4b-it-mxfp4": {
+    "note": 1.8,
+    "noten_laeufe": [
+      2.5,
+      2.0,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,0 harte und 1,7 weiche Fehler",
+    "fehler": [
+      "„un lince“ – Genusfehler: «lince» ist feminin; korrekt «una lince».",
+      "„Vi c'era scritto“ – Doppeltes Ortspronomen (vi + ci); korrekt «C'era scritto» oder «Vi era scritto».",
+      "„inconnito“ – Nicht existierendes Wort (Französismus «inconnu»); korrekt «lo sconosciuto»."
+    ],
+    "weiche_fehler": [
+      "„anidride“ – Sinnfehler/falsche Wortwahl: «anidride» (Anhydrid) ist kein Reinigungsmittel für Uhrwerke; gemeint etwa «benzina rettificata» / «alcol».",
+      "„ago dei secondi“ – Falsche Wortwahl: Uhrzeiger heißt «lancetta», nicht «ago»; korrekt «la lancetta dei secondi».",
+      "„aprì il quadrante“ – Sinnfehler: Ein Zifferblatt öffnet man nicht; gemeint «aprì la cassa / il coperchio».",
+      "„nei momenti che l'hanno definita“ – Tempusbruch in der Vergangenheitserzählung; korrekt «che l'avevano definita» (zudem Calque von «defined»).",
+      "„aveva mai lasciato sognare“ – Sinn unklar/schief: Ein Gegenstand, der ihn «nie träumen ließ»; gemeint wohl «che non l'aveva mai lasciato dormire / in pace»."
+    ],
+    "kommentare": [
+      "Flüssig erzählt, aber mit einem Genusfehler, einer fehlerhaften Pronomendopplung und zwei falschen Fachwörtern.",
+      "Stilistisch flüssig und weitgehend korrekt, mit einem erfundenen Wort und kleineren Unschärfen.",
+      "Sehr sauberes, idiomatisches Italienisch ohne Normverstöße; nur eine semantisch unklare Stelle."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 3,
+      "weich": 5
+    }
+  },
+  "gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit": {
+    "note": 1.7,
+    "noten_laeufe": [
+      1.0,
+      2.0,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler",
+    "fehler": [
+      "„Elias non era un uomo avo“ – «avo» (Ahn) ist kein Adjektiv und ergibt hier keinen Sinn; gemeint offenbar «ricco».",
+      "„un capolavoro di argentistica“ – «argentistica» existiert nicht; korrekt «di argenteria» / «d'arte argentiera»."
+    ],
+    "weiche_fehler": [
+      "„rimasta sospesa“ – Störende Wiederholung direkt nach «era semplicemente... sospeso» im Vorsatz (sospeso/sospesa unmittelbar benachbart).",
+      "„che, si diceva, avesse riparato“ – Nach eingeschobenem «si diceva» steht im Relativsatz der Indikativ: «che, si diceva, aveva riparato» (oder «che si diceva avesse riparato» ohne Kommas).",
+      "„potrebbe essere stato“ – Calque von «might have been» und Tempusbruch; korrekt «il tempo che avrebbe potuto essere».",
+      "„utente veniva trasportato“ – Unpassende Wortwahl: «utente» (Nutzer, technisch) für den Besitzer einer Uhr; besser «chi lo possedeva».",
+      "„da lasciargli il fiato sospeso“ – Schiefe Redewendung: «col fiato sospeso» bezeichnet Spannung; gemeint «da lasciarlo senza fiato» / «da togliergli il fiato».",
+      "„fino a rendere i rami degli alberi fuori dalla finestra dei frenetici movimenti di danza“ – Schiefe Konstruktion («rendere i rami … dei movimenti»); besser «fino a trasformare il movimento dei rami … in una danza frenetica»."
+    ],
+    "kommentare": [
+      "Sprachlich sehr sicheres, idiomatisches Italienisch praktisch ohne Beanstandungen.",
+      "Gutes Erzählitalienisch, aber gleich im ersten Satz ein sinnloses Wort und einige anglisierende Wendungen.",
+      "Überwiegend korrektes, gut lesbares Italienisch mit einem erfundenen Fachwort und zwei verunglückten Formulierungen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 2,
+      "weich": 6
+    }
+  },
+  "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
+    "note": 1.8,
+    "noten_laeufe": [
+      1.5,
+      1.5,
+      2.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,0 harte und 2,3 weiche Fehler",
+    "fehler": [
+      "„un pezzo di argentezza pura“ – «argentezza» existiert nicht; korrekt: «un pezzo d'argento puro».",
+      "„da un zio mai conosciuto“ – Falscher Artikel vor z-: «da uno zio».",
+      "„un guscio vuoto di argenteo opaco“ – Adjektiv «argenteo» fälschlich als Substantiv gebraucht; korrekt: «di argento opaco»."
+    ],
+    "weiche_fehler": [
+      "„scosse la testa, cercando di scuotere via“ – Wortwiederholung «scosse … scuotere» und Calque von «shake off»; idiomatisch «cercando di scacciare l'allucinazione».",
+      "„Vide una luce dorata del pomeriggio“ – Schiefe Artikelsetzung; idiomatisch «Vide la luce dorata di un pomeriggio di cinquant'anni prima».",
+      "„mentre la luna cresceva alta nel cielo terso“ – Schiefe Kollokation: Der Mond «wächst» nicht hoch am Himmel; gemeint «saliva alta» / «splendeva alta».",
+      "„acceso solo da una singola candela“ – Falsche Wortwahl: «acceso» (angezündet) statt «illuminato/illuminata»; Bezug auf Elias bzw. die scrivania schief.",
+      "„Fu allora che lo vide: nel riflesso del vetro“ – «lo» ohne Bezugswort und störende Wiederholung «lo vide … non vide … Vide … lo vide … vide» in direkter Folge.",
+      "„Proprio mentre il battito dell'orologio raggiunse il culmine“ – «mentre» mit passato remoto für punktuelles Ereignis schief; besser «Proprio quando … raggiunse» oder «mentre … raggiungeva»."
+    ],
+    "kommentare": [
+      "Grammatisch fehlerfreies, flüssiges Italienisch mit nur kleinen idiomatischen Schwächen.",
+      "Grammatisch sauberes, idiomatisches Italienisch mit nur wenigen schiefen Formulierungen.",
+      "Überwiegend flüssiges Italienisch, aber mit einem erfundenen Wort, einem Artikelfehler und einem völlig entgleisten Satz am Schluss."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 3,
+      "weich": 7
+    },
+    "hinweis": "Texte wortgleich mit gemma-4-26B-A4B-it-qat-4bit (gleiche Gewichte); Bewertung übernommen."
+  }
+}

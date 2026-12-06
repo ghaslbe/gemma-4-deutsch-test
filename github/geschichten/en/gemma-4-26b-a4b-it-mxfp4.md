@@ -2,7 +2,7 @@
 
 Hugging Face: [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) · Größe: 14,23 GB · Name auf dem Server: `gemma-4-26b-a4b-it-mxfp4`
 
-Note Englisch: **–**
+Note Englisch: **2,0**
 
 ## Lauf 1
 

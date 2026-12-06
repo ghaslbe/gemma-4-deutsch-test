@@ -2,7 +2,7 @@
 
 Hugging Face: [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) · Größe: 15,00 GB · Name auf dem Server: `gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit`
 
-Note Französisch: **–**
+Note Französisch: **1,8**
 
 ## Lauf 1
 

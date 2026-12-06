@@ -1,0 +1,154 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "The sound of a distant rainstorm outside froze mid-drop.", "problem": "Schiefes Bild: Ein Geräusch kann nicht ‚mid-drop‘ einfrieren; gemeint ist der Regen selbst (z. B. ‚The distant rain outside froze mid-drop.‘)."},
+      {"zitat": "He realized then that the watch", "problem": "Störende Wiederholung: ‚realized‘ steht bereits im unmittelbar vorangehenden Satz (‚Elias gasped, and realized his breath hung …‘); eines ersetzen, z. B. ‚saw‘ oder ‚He understood then‘."},
+      {"zitat": "For weeks, the watch became his secret world.", "problem": "Aspekt passt nicht: Zeitdauer ‚For weeks‘ verträgt sich nicht mit punktuellem ‚became‘; besser ‚was his secret world‘ oder ‚Over the following weeks, the watch became …‘."},
+      {"zitat": "fleeting and fleetingly beautiful", "problem": "Ungelenke Dopplung desselben Wortstamms; besser z. B. ‚fleeting and beautiful‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch sauberes, flüssiges Englisch mit einigen schiefen Bildern und Wortdopplungen."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "the dusty floor became a floor of polished obsidian", "problem": "Störende Wortwiederholung ‚floor … floor‘ im selben Teilsatz (zudem ‚floorboards‘ im Satz davor); besser ‚the dusty boards became polished obsidian‘."},
+      {"zitat": "the voice said again", "problem": "‚said again‘ bedeutet, dass dasselbe wiederholt wird; die Stimme sagt aber etwas Neues. Gemeint: ‚the voice spoke again‘ / ‚the voice said‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches Englisch mit nur zwei kleinen stilistischen Unebenheiten."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "catching the dim light of the attic own", "problem": "Überzähliges bzw. verstümmeltes Wort ‚own‘; der Satz ist so ungrammatisch. Korrektur: ‚the dim light of the attic‘ oder ‚of the attic window‘."}
+    ],
+    "weich": [
+      {"zitat": "a microscopic, translucent sliver of glass", "problem": "Falsche Wortwahl: ‚microscopic‘ heißt mit bloßem Auge nicht sichtbar; Elias hält die Linse aber ans Auge. Gemeint: ‚tiny‘ / ‚minute‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Überwiegend korrektes Englisch, aber gleich im ersten Satz ein klarer Textfehler (‚attic own‘)."
+  },
+  "T04": {
+    "hart": [],
+    "weich": [
+      {"zitat": "A sensation of rushing wind whipped through the room", "problem": "Schiefe Konstruktion: Eine ‚sensation‘ kann nicht durch den Raum peitschen; besser ‚A rushing wind seemed to whip through the room‘."},
+      {"zitat": "The old man reached out", "problem": "Sinnfehler: Der Großvater wird in dieser Szene ausdrücklich als ‚young and vigorous‘ bzw. ‚the young version‘ beschrieben; ‚The old man‘ widerspricht dem. Besser ‚The young man‘ / ‚He‘."},
+      {"zitat": "the grandfather whispered", "problem": "Unidiomatischer Artikel bei der Verwandtschaftsbezeichnung aus Sicht der Figur; richtig ‚his grandfather whispered‘."},
+      {"zitat": "The light in the reflection flickered and died, leaving Elias staring at his own wide-eyed reflection", "problem": "Störende Wortwiederholung ‚reflection … reflection‘ im selben Satz; z. B. ‚The light in the mirror image flickered and died …‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfrei, aber mit mehreren unsauberen Bezügen und einer widersprüchlichen Bezeichnung der Figur."
+  },
+  "T05": {
+    "hart": [],
+    "weich": [
+      {"zitat": "his frantic movements echoing in the bustling street", "problem": "Schiefe Kollokation: Bewegungen ‚hallen‘ nicht wider, schon gar nicht in einer belebten Straße; besser ‚his frantic movements drawing stares in the bustling street‘ o. Ä."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sicheres, idiomatisches Englisch ohne Grammatikfehler; nur ein schiefes Bild."
+  },
+  "T06": {
+    "hart": [],
+    "weich": [
+      {"zitat": "began to glow with a soft, blue luminescence", "problem": "Wortwiederholung: ‚soft‘ steht bereits im direkt vorangehenden Satz (‚A soft click echoed …‘); eines ersetzen, z. B. ‚a faint click‘."},
+      {"zitat": "a sky filled with two moons", "problem": "Schiefe Wortwahl: Zwei Monde ‚füllen‘ keinen Himmel; besser ‚a sky that held two moons‘ / ‚under a sky with two moons‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sauberes, flüssiges Englisch mit nur kleinen stilistischen Schwächen."
+  },
+  "T07": {
+    "hart": [
+      {"zitat": "a soft, melodic hum eman out of the silver casing", "problem": "‚eman‘ ist kein englisches Wort (verstümmelte Verbform); richtig ‚emanated from the silver casing‘."}
+    ],
+    "weich": [
+      {"zitat": "A voice, thin and melodic as a flute", "problem": "Wortwiederholung: ‚melodic‘ steht bereits im direkt vorangehenden Satz (‚a soft, melodic hum‘); z. B. ‚thin and clear as a flute‘."},
+      {"zitat": "Tucked beneath a stack of yellowed newspapers, he found it", "problem": "Hängendes Partizip: ‚Tucked‘ bezieht sich grammatisch auf ‚he‘ statt auf die Uhr; besser ‚Tucked beneath a stack of yellowed newspapers lay a silver pocket watch‘ oder ‚He found it tucked beneath …‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Im Ganzen gutes Englisch, aber mit einem eindeutig verstümmelten Verb (‚eman‘) und kleinen Unsauberkeiten."
+  },
+  "T08": {
+    "hart": [
+      {"zitat": "couldn's hold onto", "problem": "Tippfehler: ‚couldn's‘ statt ‚couldn't‘."}
+    ],
+    "weich": [
+      {"zitat": "surrounded by trunks of his grandfather’s legacy", "problem": "Schiefe Kollokation: ‚trunks of … legacy‘ ist unidiomatisch; besser ‚trunks holding his grandfather’s legacy‘ / ‚trunks of his grandfather’s belongings‘."},
+      {"zitat": "As he stared at the clock face", "problem": "Falscher Begriff für eine Taschenuhr: ‚clock face‘ gehört zu einer (Wand-/Stand-)Uhr; richtig ‚watch face‘ oder ‚dial‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssiges Englisch mit einem klaren Tippfehler und zwei unpassenden Wortwahlen."
+  },
+  "T09": {
+    "hart": [],
+    "weich": [
+      {"zitat": "the remnants of his grandfather’s life, a man who had been more myth than person", "problem": "Falscher Bezug der Apposition: ‚a man‘ hängt grammatisch an ‚life‘ statt an ‚grandfather‘; besser ‚the remnants of the life of his grandfather, a man who …‘."},
+      {"zitat": "The sound of the rain on the roof stretched, slowing until each drop sounded like a heavy drumbeat.", "problem": "Wortwiederholung ‚sound … sounded‘ im selben Satz; z. B. ‚until each drop fell like a heavy drumbeat‘."},
+      {"zitat": "the fleeting instances that life usually steals away", "problem": "Falsche Wortwahl: ‚instances‘ (Fälle, Beispiele) statt ‚instants‘ bzw. ‚moments‘ (Augenblicke)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch korrektes, gut lesbares Englisch mit wenigen ungenauen Formulierungen."
+  },
+  "T10": {
+    "hart": [],
+    "weich": [
+      {"zitat": "a crate of unclaimed estates", "problem": "Schiefe Konstruktion: Eine Kiste kann keine ‚Nachlässe‘ enthalten; gemeint ‚a crate from an unclaimed estate‘ / ‚a crate of unclaimed estate items‘."},
+      {"zitat": "The seam where the lid met the base was invisible to the naked eye, a seamless fusion of silver", "problem": "‚seam … seamless‘ im selben Satz: störende Dopplung und in sich widersprüchlich (eine Naht, die nahtlos ist); z. B. ‚The join … was invisible, a seamless fusion of silver‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr gutes, stilsicheres Englisch ohne Grammatikfehler; nur zwei schiefe Formulierungen."
+  },
+  "T11": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich einwandfreies, idiomatisches Englisch ohne sicher anzustreichende Stellen."
+  },
+  "T12": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sauberes, flüssiges Englisch ohne eindeutige Fehler; allenfalls kleinere Geschmacksfragen."
+  },
+  "T13": {
+    "hart": [],
+    "weich": [
+      {"zitat": "The silent ticking of the grandfather clock", "problem": "Sinnfehler/Oxymoron: Ein Ticken, das die stille Uhr ‚verspottet‘, kann nicht ‚silent‘ sein; gemeint ‚steady ticking‘ / ‚relentless ticking‘."},
+      {"zitat": "while cleaning the dust from the attic", "problem": "Unidiomatisch (‚dusting the attic‘) und sinnwidrig: Uhr, Schreibtisch und Lampe befinden sich laut Text im Arbeitszimmer (‚study‘), nicht auf dem Dachboden."},
+      {"zitat": "The scent of ozone and old parchment filled the air.", "problem": "Wortwiederholung: ‚air‘ steht bereits im direkt vorangehenden Satz (‚the air in the room began to thicken‘); z. B. ‚filled the room‘ bzw. den vorherigen Satz umstellen."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch korrekt, aber mit einem Oxymoron, einer unidiomatischen Wendung und einer Wortdopplung."
+  },
+  "T14": {
+    "hart": [],
+    "weich": [
+      {"zitat": "marveling at the statuesque humans", "problem": "Falsche Wortwahl: ‚statuesque‘ bedeutet ‚groß und würdevoll-schön‘, nicht ‚zu Statuen erstarrt‘; gemeint ‚statue-like‘ / ‚frozen‘ (und eher ‚people‘ als ‚humans‘)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches Englisch mit nur einer unpassenden Wortwahl."
+  },
+  "T15": {
+    "hart": [],
+    "weich": [
+      {"zitat": "as he looked at the silent, frozen beauty of the world he had just witnessed", "problem": "Sinnfehler: Die Welt ist an dieser Stelle bereits wieder in Bewegung, er kann die erstarrte Welt nicht mehr ‚ansehen‘; gemeint ‚as he thought back on the silent, frozen beauty he had just witnessed‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich korrektes, flüssiges Englisch mit einer einzigen logisch schiefen Stelle."
+  }
+}

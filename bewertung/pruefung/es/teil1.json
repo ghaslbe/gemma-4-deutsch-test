@@ -1,0 +1,160 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "la lona de tercielo", "problem": "«tercielo» ist kein spanisches Wort; gemeint ist «terciopelo». Zudem passt «lona» (Segeltuch) nicht; korrekt etwa «el forro de terciopelo»."},
+      {"zitat": "el sonido del tráfico lloviznaba afuera se desvaneció", "problem": "Satzbau zerstört: das Verb «lloviznaba» steht ohne syntaktische Anbindung und ergibt keinen Sinn; korrekt etwa «el sonido del tráfico de afuera se desvaneció»."}
+    ],
+    "weich": [
+      {"zitat": "una nota ladeada", "problem": "Schiefe Wortwahl: eine «schräg geneigte» Notiz ergibt keinen klaren Sinn; gemeint wohl «una nota escrita con letra ladeada» oder «una nota doblada»."},
+      {"zitat": "la mecánica del mecanismo", "problem": "Störende Dopplung desselben Wortstamms; besser «el funcionamiento del mecanismo»."},
+      {"zitat": "Durante semanas, Julián lidiaba con la tentación", "problem": "Aspektfehler: bei abgeschlossener Zeitspanne mit «durante semanas» steht das indefinido: «lidió con la tentación» (idiomatischer: «luchó contra la tentación»)."},
+      {"zitat": "con su brillo lúteo", "problem": "Falsche Wortwahl: «lúteo» bedeutet schlammfarben/gelblich und passt nicht zu Silber; gemeint etwa «brillo plateado» oder «lunar»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Überwiegend flüssiges Spanisch, aber mit einem erfundenen Wort, einem syntaktisch zerbrochenen Satz und mehreren auffällig deplatzierten Wörtern."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "La primera vez que lo dio cuerda", "problem": "Falsches Pronomen (Loísmo): «dar cuerda a algo» verlangt das indirekte Objekt: «La primera vez que le dio cuerda»."}
+    ],
+    "weich": [
+      {"zitat": "para alimentar la estática del universo", "problem": "Schiefe Wortwahl: «la estática» bezeichnet die Statik bzw. Störrauschen; gemeint ist «la quietud» oder «la inmovilidad del universo»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich sauber und idiomatisch, mit einem klaren Pronomenfehler und einer ungenauen Wortwahl."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "No había piezas faltas", "problem": "«faltas» ist hier falsch gebildet; korrekt «No faltaban piezas» oder «No había piezas faltantes»."}
+    ],
+    "weich": [
+      {"zitat": "cada segundo sería un tesoro y cada segundo, una aventura", "problem": "Störende Wiederholung im selben Satz, die wie ein Versehen wirkt; besser «cada segundo sería un tesoro y cada minuto, una aventura» oder «un tesoro y una aventura»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Gut lesbares, weitgehend korrektes Spanisch mit einem eindeutigen Wortbildungsfehler und einem holprigen Schlusssatz."
+  },
+  "T04": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Elías sintió una extraña sensación de calma", "problem": "Pleonasmus «sentir una sensación»; besser «Elías experimentó una extraña sensación de calma» oder «sintió una extraña calma»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches Spanisch ohne Normverstöße, lediglich eine kleine stilistische Redundanz."
+  },
+  "T05": {
+    "hart": [],
+    "weich": [
+      {"zitat": "ofrecía una resistencia férrea, como si el tiempo mismo se resistiera", "problem": "Störende Wiederholung desselben Wortstamms im selben Satz («resistencia … se resistiera»); besser «como si el tiempo mismo se negara a ser manipulado»."},
+      {"zitat": "el sonido de la lluvia se detuvo, quedando suspendido en el aire como gotas de cristal estáticas", "problem": "Sinnfehler: grammatisch bleibt «el sonido» wie Tropfen in der Luft hängen; gemeint ist der Regen: «la lluvia se detuvo, suspendida en el aire como gotas de cristal»."},
+      {"zitat": "Con un esfuerzo sobrehumano, Elías no intentó detener el reloj", "problem": "Schiefe Logik: eine «übermenschliche Anstrengung» wird mit einer Verneinung verbunden; besser «Elías dejó de intentar detener el reloj y, con un esfuerzo sobrehumano, lo aceptó»."},
+      {"zitat": "su rítmico y mundano sonido", "problem": "Falscher Freund aus dem Englischen («mundane»): «mundano» bedeutet weltlich/mondän; gemeint ist «corriente», «cotidiano» oder «vulgar»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfrei und stilistisch gewandt, aber mit einigen schiefen Formulierungen und einem Anglizismus."
+  },
+  "T06": {
+    "hart": [],
+    "weich": [
+      {"zitat": "sin dejar rastro de lo que había perdido", "problem": "Störende Wiederholung von «rastro» im selben Satz («No había rastro de Julián … sin dejar rastro»); eines der beiden ersetzen, z. B. «sin dejar huella»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, natürlich klingendes Spanisch ohne Normverstöße; nur eine Wortwiederholung im Schlusssatz."
+  },
+  "T07": {
+    "hart": [
+      {"zitat": "el guardiño de su existencia", "problem": "«guardiño» existiert nicht; korrekt «el guardián de su existencia»."},
+      {"zitat": "—pregó Mateo", "problem": "«pregó» ist keine spanische Verbform; korrekt «preguntó Mateo»."}
+    ],
+    "weich": [
+      {"zitat": "una tarde, mientras el sol se ponía tras las montañas", "problem": "Störende Wiederholung: die Szene wurde direkt zuvor schon mit «Una tarde de otoño» eingeführt; das zweite «una tarde» streichen."},
+      {"zitat": "no pudo contener la tentación", "problem": "Falsche Kollokation: man sagt «resistir la tentación» (bzw. «contener el impulso»)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Im Kern ordentliches Spanisch, aber zwei verstümmelte, nicht existierende Wörter und kleinere Unsauberkeiten bei Kollokation und Wiederholung."
+  },
+  "T08": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, flüssiges und idiomatisches Spanisch auf muttersprachlichem Niveau."
+  },
+  "T09": {
+    "hart": [
+      {"zitat": "una vieja llarra", "problem": "«llarra» ist kein spanisches Wort; die Stelle ist unverständlich (gemeint evtl. «llave» oder «guitarra»)."},
+      {"zitat": "los círcos concéntricos", "problem": "Verstümmeltes Wort; korrekt «los círculos concéntricos» (so auch weiter oben im Text)."},
+      {"zitat": "Intentó lamento la llanura de la plata", "problem": "Ungrammatischer Wortsalat: nach «Intentó» fehlt ein Infinitiv, «lamento» und «llanura» ergeben keinen Sinn; gemeint etwa «Intentó palpar la lisura de la plata»."}
+    ],
+    "weich": [
+      {"zitat": "su peso lúgubre", "problem": "Schiefe Kollokation: ein Gewicht kann nicht «lúgubre» (düster, schaurig) sein; gemeint etwa «su peso inusual»."},
+      {"zitat": "a pesar de no haber sido lidiado durante décadas", "problem": "Falsche Wortwahl/Sinnfehler: «lidiar» heißt kämpfen bzw. einen Stier bekämpfen; gemeint ist «a pesar de que nadie le había dado cuerda durante décadas»."},
+      {"zitat": "como si el metal hubiera sido liso desde siempre", "problem": "Störende Wiederholung im selben Satz («estaba lisa … hubiera sido liso»); besser «como si nunca hubiera tenido grabado alguno»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Über weite Strecken lesbar, aber durch erfundene Wörter, einen völlig entgleisten Satz und mehrere sinnwidrig eingesetzte Vokabeln deutlich beschädigt."
+  },
+  "T10": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich einwandfreies, natürliches Spanisch ohne beanstandbare Stellen."
+  },
+  "T11": {
+    "hart": [],
+    "weich": [
+      {"zitat": "su voz sonando clara y joven", "problem": "Absolute Gerundialkonstruktion nach englischem Muster («his voice sounding …»); idiomatisch «con una voz clara y joven» oder «y su voz sonaba clara y joven»."},
+      {"zitat": "momentos que valieran la pena ser rescatados", "problem": "Schiefe Konstruktionsmischung aus «valer la pena» und «merecer»; korrekt «momentos que valiera la pena rescatar» oder «que merecieran ser rescatados»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr gutes, flüssiges Spanisch mit nur zwei leicht unidiomatischen Konstruktionen."
+  },
+  "T12": {
+    "hart": [
+      {"zitat": "recorriendo sus venientes", "problem": "«venientes» existiert nicht; korrekt «recorriendo sus venas»."}
+    ],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilistisch gelungenes, idiomatisches Spanisch mit einem einzelnen erfundenen Wort."
+  },
+  "T13": {
+    "hart": [],
+    "weich": [
+      {"zitat": "permaneció suspendida en el vacío", "problem": "Störende Wiederholung in direkt aufeinanderfolgenden Sätzen («quedó suspendida en el aire … permaneció suspendida en el vacío»); einmal variieren, z. B. «permaneció detenida en el vacío»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sauberes, idiomatisches Spanisch ohne Normverstöße; nur eine kleine Wortwiederholung."
+  },
+  "T14": {
+    "hart": [],
+    "weich": [
+      {"zitat": "una vieja llantera", "problem": "Sinnwidrige Wortwahl: «llantera» bedeutet umgangssprachlich Heulerei bzw. regional Reifenwerkstatt und ist als geerbter Gegenstand unverständlich."},
+      {"zitat": "gotas de cristal liofilizado", "problem": "Falsche Wortwahl: «liofilizado» heißt gefriergetrocknet und passt nicht zu Glas; besser einfach «gotas de cristal»."},
+      {"zitat": "Durante semanas, Julián lidiaba con la tentación", "problem": "Aspektfehler: bei abgeschlossener Zeitspanne mit «durante semanas» steht das indefinido: «lidió con la tentación» (idiomatischer: «luchó contra la tentación»)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch weitgehend korrekt und flüssig, jedoch mit zwei deutlich deplatzierten Vokabeln und einem Aspektfehler."
+  },
+  "T15": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Durante años, Elías ignoró la advertencia", "problem": "Sinnfehler: gemeint ist das Gegenteil, denn erst danach «decidió desafiar» er die Warnung; korrekt «Durante años, Elías respetó la advertencia»."},
+      {"zitat": "comprendiendo que la belleza de la vida reside", "problem": "Störende Wiederholung in benachbarten Sätzen («Comprendió que … comprendiendo que»); besser «consciente de que» oder «sabiendo que»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich korrektes und elegantes Spanisch; beanstandet werden nur ein sinnverkehrendes Verb und eine Wortwiederholung."
+  }
+}

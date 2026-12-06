@@ -1,15 +1,121 @@
 # Englisch
 
-Bewertet wird jede Geschichte auf Grammatik, Wortwahl, Rechtschreibung und Stil. Grundlage sind drei Texte je Modell und Sprache; das ist eine kleine Stichprobe, die Noten sind deshalb als Tendenz zu lesen.
+Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0; unbrauchbarer Text 6,0). Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar.
 
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
-| 1 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | – |  | 106,0 | [Texte](geschichten/en/gemma-4-26b-a4b-it-4bit.md) |
-| 2 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | – |  | 110,8 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
-| 3 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | – |  | 106,2 | [Texte](geschichten/en/gemma-4-26b-a4b-it-mxfp4.md) |
-| 4 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | – |  | 104,1 | [Texte](geschichten/en/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
-| 5 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | – |  | 105,3 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-4bit.md) |
-| 6 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | – |  | 75,4 | [Texte](geschichten/en/gemma-4-26B-A4B-it-MLX-8bit.md) |
+| 1 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 1,2 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 110,8 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
+| 2 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 1,2 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 75,4 | [Texte](geschichten/en/gemma-4-26B-A4B-it-MLX-8bit.md) |
+| 3 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 104,1 | [Texte](geschichten/en/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
+| 4 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,3 | Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler | 105,3 | [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-4bit.md) |
+| 5 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,7 | Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler | 106,0 | [Texte](geschichten/en/gemma-4-26b-a4b-it-4bit.md) |
+| 6 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,0 | Je Geschichte im Schnitt 0,3 harte und 3,3 weiche Fehler | 106,2 | [Texte](geschichten/en/gemma-4-26b-a4b-it-mxfp4.md) |
+| 7 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | – |  | 10,1 | [Texte](geschichten/en/Phi-4-reasoning-plus-MLX-4bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
+
+## ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit – Note 1,2
+
+[ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) · [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md)
+
+Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler
+
+Einzelnoten der Läufe: 1,0 / 1,0 / 1,5
+
+**Weiche Fehler (Auswahl)**
+
+- „as he looked at the silent, frozen beauty of the world he had just witnessed“ – Sinnfehler: Die Welt ist an dieser Stelle bereits wieder in Bewegung, er kann die erstarrte Welt nicht mehr ‚ansehen‘; gemeint ‚as he thought back on the silent, frozen beauty he had just witnessed‘.
+- „his frantic movements echoing in the bustling street“ – Schiefe Kollokation: Bewegungen ‚hallen‘ nicht wider, schon gar nicht in einer belebten Straße; besser ‚his frantic movements drawing stares in the bustling street‘ o. Ä.
+- „a crate of unclaimed estates“ – Schiefe Konstruktion: Eine Kiste kann keine ‚Nachlässe‘ enthalten; gemeint ‚a crate from an unclaimed estate‘ / ‚a crate of unclaimed estate items‘.
+- „The seam where the lid met the base was invisible to the naked eye, a seamless fusion of silver“ – ‚seam … seamless‘ im selben Satz: störende Dopplung und in sich widersprüchlich (eine Naht, die nahtlos ist); z. B. ‚The join … was invisible, a seamless fusion of silver‘.
+
+## lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit – Note 1,2
+
+[lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) · [Texte](geschichten/en/gemma-4-26B-A4B-it-MLX-8bit.md)
+
+Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler
+
+Einzelnoten der Läufe: 1,0 / 1,5 / 1,0
+
+**Weiche Fehler (Auswahl)**
+
+- „the remnants of his grandfather’s life, a man who had been more myth than person“ – Falscher Bezug der Apposition: ‚a man‘ hängt grammatisch an ‚life‘ statt an ‚grandfather‘; besser ‚the remnants of the life of his grandfather, a man who …‘.
+- „The sound of the rain on the roof stretched, slowing until each drop sounded like a heavy drumbeat.“ – Wortwiederholung ‚sound … sounded‘ im selben Satz; z. B. ‚until each drop fell like a heavy drumbeat‘.
+- „the fleeting instances that life usually steals away“ – Falsche Wortwahl: ‚instances‘ (Fälle, Beispiele) statt ‚instants‘ bzw. ‚moments‘ (Augenblicke).
+- „marveling at the statuesque humans“ – Falsche Wortwahl: ‚statuesque‘ bedeutet ‚groß und würdevoll-schön‘, nicht ‚zu Statuen erstarrt‘; gemeint ‚statue-like‘ / ‚frozen‘ (und eher ‚people‘ als ‚humans‘).
+
+## lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit – Note 1,3
+
+[lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) · [Texte](geschichten/en/gemma-4-26B-A4B-it-QAT-MLX-4bit.md)
+
+Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler
+
+Einzelnoten der Läufe: 1,0 / 1,5 / 1,5
+
+**Weiche Fehler (Auswahl)**
+
+- „began to glow with a soft, blue luminescence“ – Wortwiederholung: ‚soft‘ steht bereits im direkt vorangehenden Satz (‚A soft click echoed …‘); eines ersetzen, z. B. ‚a faint click‘.
+- „a sky filled with two moons“ – Schiefe Wortwahl: Zwei Monde ‚füllen‘ keinen Himmel; besser ‚a sky that held two moons‘ / ‚under a sky with two moons‘.
+- „the dusty floor became a floor of polished obsidian“ – Störende Wortwiederholung ‚floor … floor‘ im selben Teilsatz (zudem ‚floorboards‘ im Satz davor); besser ‚the dusty boards became polished obsidian‘.
+- „the voice said again“ – ‚said again‘ bedeutet, dass dasselbe wiederholt wird; die Stimme sagt aber etwas Neues. Gemeint: ‚the voice spoke again‘ / ‚the voice said‘.
+
+*Texte wortgleich mit gemma-4-26B-A4B-it-qat-4bit (gleiche Gewichte); Bewertung übernommen.*
+
+## mlx-community/gemma-4-26B-A4B-it-qat-4bit – Note 1,3
+
+[mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) · [Texte](geschichten/en/gemma-4-26B-A4B-it-qat-4bit.md)
+
+Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler
+
+Einzelnoten der Läufe: 1,0 / 1,5 / 1,5
+
+**Weiche Fehler (Auswahl)**
+
+- „began to glow with a soft, blue luminescence“ – Wortwiederholung: ‚soft‘ steht bereits im direkt vorangehenden Satz (‚A soft click echoed …‘); eines ersetzen, z. B. ‚a faint click‘.
+- „a sky filled with two moons“ – Schiefe Wortwahl: Zwei Monde ‚füllen‘ keinen Himmel; besser ‚a sky that held two moons‘ / ‚under a sky with two moons‘.
+- „the dusty floor became a floor of polished obsidian“ – Störende Wortwiederholung ‚floor … floor‘ im selben Teilsatz (zudem ‚floorboards‘ im Satz davor); besser ‚the dusty boards became polished obsidian‘.
+- „the voice said again“ – ‚said again‘ bedeutet, dass dasselbe wiederholt wird; die Stimme sagt aber etwas Neues. Gemeint: ‚the voice spoke again‘ / ‚the voice said‘.
+
+## mlx-community/gemma-4-26b-a4b-it-4bit – Note 1,7
+
+[mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) · [Texte](geschichten/en/gemma-4-26b-a4b-it-4bit.md)
+
+Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler
+
+Einzelnoten der Läufe: 2,0 / 1,5 / 1,5
+
+**Harte Fehler (Auswahl)**
+
+- „couldn's hold onto“ – Tippfehler: ‚couldn's‘ statt ‚couldn't‘.
+- „catching the dim light of the attic own“ – Überzähliges bzw. verstümmeltes Wort ‚own‘; der Satz ist so ungrammatisch. Korrektur: ‚the dim light of the attic‘ oder ‚of the attic window‘.
+
+**Weiche Fehler (Auswahl)**
+
+- „surrounded by trunks of his grandfather’s legacy“ – Schiefe Kollokation: ‚trunks of … legacy‘ ist unidiomatisch; besser ‚trunks holding his grandfather’s legacy‘ / ‚trunks of his grandfather’s belongings‘.
+- „As he stared at the clock face“ – Falscher Begriff für eine Taschenuhr: ‚clock face‘ gehört zu einer (Wand-/Stand-)Uhr; richtig ‚watch face‘ oder ‚dial‘.
+- „The silent ticking of the grandfather clock“ – Sinnfehler/Oxymoron: Ein Ticken, das die stille Uhr ‚verspottet‘, kann nicht ‚silent‘ sein; gemeint ‚steady ticking‘ / ‚relentless ticking‘.
+- „while cleaning the dust from the attic“ – Unidiomatisch (‚dusting the attic‘) und sinnwidrig: Uhr, Schreibtisch und Lampe befinden sich laut Text im Arbeitszimmer (‚study‘), nicht auf dem Dachboden.
+- „The scent of ozone and old parchment filled the air.“ – Wortwiederholung: ‚air‘ steht bereits im direkt vorangehenden Satz (‚the air in the room began to thicken‘); z. B. ‚filled the room‘ bzw. den vorherigen Satz umstellen.
+- „a microscopic, translucent sliver of glass“ – Falsche Wortwahl: ‚microscopic‘ heißt mit bloßem Auge nicht sichtbar; Elias hält die Linse aber ans Auge. Gemeint: ‚tiny‘ / ‚minute‘.
+
+## mlx-community/gemma-4-26b-a4b-it-mxfp4 – Note 2,0
+
+[mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) · [Texte](geschichten/en/gemma-4-26b-a4b-it-mxfp4.md)
+
+Je Geschichte im Schnitt 0,3 harte und 3,3 weiche Fehler
+
+Einzelnoten der Läufe: 2,0 / 2,0 / 2,0
+
+**Harte Fehler (Auswahl)**
+
+- „a soft, melodic hum eman out of the silver casing“ – ‚eman‘ ist kein englisches Wort (verstümmelte Verbform); richtig ‚emanated from the silver casing‘.
+
+**Weiche Fehler (Auswahl)**
+
+- „A voice, thin and melodic as a flute“ – Wortwiederholung: ‚melodic‘ steht bereits im direkt vorangehenden Satz (‚a soft, melodic hum‘); z. B. ‚thin and clear as a flute‘.
+- „Tucked beneath a stack of yellowed newspapers, he found it“ – Hängendes Partizip: ‚Tucked‘ bezieht sich grammatisch auf ‚he‘ statt auf die Uhr; besser ‚Tucked beneath a stack of yellowed newspapers lay a silver pocket watch‘ oder ‚He found it tucked beneath …‘.
+- „A sensation of rushing wind whipped through the room“ – Schiefe Konstruktion: Eine ‚sensation‘ kann nicht durch den Raum peitschen; besser ‚A rushing wind seemed to whip through the room‘.
+- „The old man reached out“ – Sinnfehler: Der Großvater wird in dieser Szene ausdrücklich als ‚young and vigorous‘ bzw. ‚the young version‘ beschrieben; ‚The old man‘ widerspricht dem. Besser ‚The young man‘ / ‚He‘.
+- „the grandfather whispered“ – Unidiomatischer Artikel bei der Verwandtschaftsbezeichnung aus Sicht der Figur; richtig ‚his grandfather whispered‘.
+- „The light in the reflection flickered and died, leaving Elias staring at his own wide-eyed reflection“ – Störende Wortwiederholung ‚reflection … reflection‘ im selben Satz; z. B. ‚The light in the mirror image flickered and died …‘.
 

@@ -1,0 +1,168 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "un pezzo di argentezza pura", "problem": "«argentezza» existiert nicht; korrekt: «un pezzo d'argento puro»."},
+      {"zitat": "da un zio mai conosciuto", "problem": "Falscher Artikel vor z-: «da uno zio»."},
+      {"zitat": "un guscio vuoto di argenteo opaco", "problem": "Adjektiv «argenteo» fälschlich als Substantiv gebraucht; korrekt: «di argento opaco»."}
+    ],
+    "weich": [
+      {"zitat": "Proprio mentre il battito dell'orologio raggiunse il culmine", "problem": "«mentre» mit passato remoto für punktuelles Ereignis schief; besser «Proprio quando … raggiunse» oder «mentre … raggiungeva»."},
+      {"zitat": "l'orologio del battito del cuore di sua moglie", "problem": "Sinnfehler: Der Satz («Guardò l'orologio da parete: l'orologio del battito del cuore …») ist logisch und syntaktisch unverständlich."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Überwiegend flüssiges Italienisch, aber mit einem erfundenen Wort, einem Artikelfehler und einem völlig entgleisten Satz am Schluss."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "mentre la luna cresceva alta nel cielo terso", "problem": "Schiefe Kollokation: Der Mond «wächst» nicht hoch am Himmel; gemeint «saliva alta» / «splendeva alta»."},
+      {"zitat": "acceso solo da una singola candela", "problem": "Falsche Wortwahl: «acceso» (angezündet) statt «illuminato/illuminata»; Bezug auf Elias bzw. die scrivania schief."},
+      {"zitat": "Fu allora che lo vide: nel riflesso del vetro", "problem": "«lo» ohne Bezugswort und störende Wiederholung «lo vide … non vide … Vide … lo vide … vide» in direkter Folge."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch sauberes, idiomatisches Italienisch mit nur wenigen schiefen Formulierungen."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [
+      {"zitat": "un taschino d’argento massiccio", "problem": "Falsche Wortwahl: «taschino» bedeutet (Westen-)Tasche, nicht Taschenuhr; korrekt «un orologio da taschino d'argento massiccio»."},
+      {"zitat": "lo aveva scosso con una strana urgenza", "problem": "Schiefe Wortwahl als Redeeinleitung: «scosso» (geschüttelt) statt «ammonito/avvertito»."},
+      {"zitat": "Cercò il piccolo pulsante laterale, ma non accadde nulla", "problem": "Sinnfehler: «Cercò» (suchte) passt nicht zu «non accadde nulla»; gemeint «Premette il piccolo pulsante»."},
+      {"zitat": "secco come lo schiocco di un ramo secco", "problem": "Störende Wortwiederholung «secco … secco» im selben Satz."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch korrekt, aber mit mehreren Wortwahl-Ungenauigkeiten, vor allem «taschino» für die Uhr selbst."
+  },
+  "T04": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Sullo schermo di vetro", "problem": "Falsche Wortwahl: «schermo» (Bildschirm) für das Uhrglas; korrekt «Sul vetro del quadrante»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, natürlich klingendes Italienisch mit nur einer unpassenden Wortwahl."
+  },
+  "T05": {
+    "hart": [
+      {"zitat": "si illuminamente", "problem": "Nicht existierende Verbform; korrekt «si illuminarono»."},
+      {"zitat": "opportunazione", "problem": "Nicht existierendes Wort; korrekt «un'opportunità»."}
+    ],
+    "weich": [
+      {"zitat": "fino a diventare una sfocatura", "problem": "Calque von engl. «a blur of silver»; idiomatisch etwa «una macchia/scia d'argento indistinta»."},
+      {"zitat": "Se era affrettato e ansioso", "problem": "«affrettato» wird nicht auf Personen bezogen; idiomatisch «Se andava di fretta ed era ansioso» / «Se era frettoloso»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Im Ganzen gut lesbar, jedoch mit zwei groben Wortbildungsfehlern (erfundene Formen) in einem einzigen Absatz."
+  },
+  "T06": {
+    "hart": [
+      {"zitat": "inconnito", "problem": "Nicht existierendes Wort (Französismus «inconnu»); korrekt «lo sconosciuto»."}
+    ],
+    "weich": [
+      {"zitat": "aprì il quadrante", "problem": "Sinnfehler: Ein Zifferblatt öffnet man nicht; gemeint «aprì la cassa / il coperchio»."},
+      {"zitat": "nei momenti che l'hanno definita", "problem": "Tempusbruch in der Vergangenheitserzählung; korrekt «che l'avevano definita» (zudem Calque von «defined»)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilistisch flüssig und weitgehend korrekt, mit einem erfundenen Wort und kleineren Unschärfen."
+  },
+  "T07": {
+    "hart": [
+      {"zitat": "Elias non era un uomo avo", "problem": "«avo» (Ahn) ist kein Adjektiv und ergibt hier keinen Sinn; gemeint offenbar «ricco»."}
+    ],
+    "weich": [
+      {"zitat": "che, si diceva, avesse riparato", "problem": "Nach eingeschobenem «si diceva» steht im Relativsatz der Indikativ: «che, si diceva, aveva riparato» (oder «che si diceva avesse riparato» ohne Kommas)."},
+      {"zitat": "potrebbe essere stato", "problem": "Calque von «might have been» und Tempusbruch; korrekt «il tempo che avrebbe potuto essere»."},
+      {"zitat": "utente veniva trasportato", "problem": "Unpassende Wortwahl: «utente» (Nutzer, technisch) für den Besitzer einer Uhr; besser «chi lo possedeva»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Gutes Erzählitalienisch, aber gleich im ersten Satz ein sinnloses Wort und einige anglisierende Wendungen."
+  },
+  "T08": {
+    "hart": [
+      {"zitat": "una strana magnetismo", "problem": "Genusfehler: «magnetismo» ist maskulin; korrekt «uno strano magnetismo»."},
+      {"zitat": "Eppiamo che il tempo sembrava accelerare", "problem": "«Eppiamo» existiert nicht; korrekt «Eppure il tempo sembrava accelerare»."}
+    ],
+    "weich": [
+      {"zitat": "non chiese il prezzo", "problem": "Sinnfehler: Der Verkäufer «fragt» nicht nach dem Preis; gemeint «non disse il prezzo» / «non chiese denaro»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Solide erzählt, jedoch mit einem klaren Kongruenzfehler und einem erfundenen Wort."
+  },
+  "T09": {
+    "hart": [
+      {"zitat": "un capolavoro di argentistica", "problem": "«argentistica» existiert nicht; korrekt «di argenteria» / «d'arte argentiera»."}
+    ],
+    "weich": [
+      {"zitat": "da lasciargli il fiato sospeso", "problem": "Schiefe Redewendung: «col fiato sospeso» bezeichnet Spannung; gemeint «da lasciarlo senza fiato» / «da togliergli il fiato»."},
+      {"zitat": "fino a rendere i rami degli alberi fuori dalla finestra dei frenetici movimenti di danza", "problem": "Schiefe Konstruktion («rendere i rami … dei movimenti»); besser «fino a trasformare il movimento dei rami … in una danza frenetica»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Überwiegend korrektes, gut lesbares Italienisch mit einem erfundenen Fachwort und zwei verunglückten Formulierungen."
+  },
+  "T10": {
+    "hart": [],
+    "weich": [
+      {"zitat": "aveva mai lasciato sognare", "problem": "Sinn unklar/schief: Ein Gegenstand, der ihn «nie träumen ließ»; gemeint wohl «che non l'aveva mai lasciato dormire / in pace»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches Italienisch ohne Normverstöße; nur eine semantisch unklare Stelle."
+  },
+  "T11": {
+    "hart": [],
+    "weich": [
+      {"zitat": "scosse la testa, cercando di scuotere via", "problem": "Wortwiederholung «scosse … scuotere» und Calque von «shake off»; idiomatisch «cercando di scacciare l'allucinazione»."},
+      {"zitat": "Vide una luce dorata del pomeriggio", "problem": "Schiefe Artikelsetzung; idiomatisch «Vide la luce dorata di un pomeriggio di cinquant'anni prima»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfreies, flüssiges Italienisch mit nur kleinen idiomatischen Schwächen."
+  },
+  "T12": {
+    "hart": [],
+    "weich": [
+      {"zitat": "ultimazione del nonno", "problem": "Falsche Wortwahl: «ultimazione» heißt Fertigstellung; gemeint «il divieto / l'ammonimento / l'ultimatum del nonno»."},
+      {"zitat": "il lucchetto si sciolse", "problem": "Schiefe Kollokation: Ein Schloss «schmilzt/löst sich» nicht; idiomatisch «il lucchetto si aprì / scattò»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Korrektes, natürliches Italienisch mit einer auffälligen Wortverwechslung («ultimazione»)."
+  },
+  "T13": {
+    "hart": [],
+    "weich": [
+      {"zitat": "rimasta sospesa", "problem": "Störende Wiederholung direkt nach «era semplicemente... sospeso» im Vorsatz (sospeso/sospesa unmittelbar benachbart)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich sehr sicheres, idiomatisches Italienisch praktisch ohne Beanstandungen."
+  },
+  "T14": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, flüssiges und idiomatisches Italienisch auf muttersprachlichem Niveau."
+  },
+  "T15": {
+    "hart": [
+      {"zitat": "un lince", "problem": "Genusfehler: «lince» ist feminin; korrekt «una lince»."},
+      {"zitat": "Vi c'era scritto", "problem": "Doppeltes Ortspronomen (vi + ci); korrekt «C'era scritto» oder «Vi era scritto»."}
+    ],
+    "weich": [
+      {"zitat": "anidride", "problem": "Sinnfehler/falsche Wortwahl: «anidride» (Anhydrid) ist kein Reinigungsmittel für Uhrwerke; gemeint etwa «benzina rettificata» / «alcol»."},
+      {"zitat": "ago dei secondi", "problem": "Falsche Wortwahl: Uhrzeiger heißt «lancetta», nicht «ago»; korrekt «la lancetta dei secondi»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssig erzählt, aber mit einem Genusfehler, einer fehlerhaften Pronomendopplung und zwei falschen Fachwörtern."
+  }
+}
