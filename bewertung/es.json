@@ -496,6 +496,42 @@
       "weich": 1
     }
   },
+  "mlx-community--Qwen4-35B-A3B-8bit": {
+    "note": 2.8,
+    "noten_laeufe": [
+      3.0,
+      2.5,
+      3.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 2,3 harte und 4,3 weiche Fehler",
+    "fehler": [
+      "„con el工具 fino de apuntar“ – Chinesische Schriftzeichen mitten im Satz («工具» = Werkzeug); korrekt etwa «con la herramienta fina de relojero» bzw. «con el punzón fino».",
+      "„le daba cuerda a los relojes del pueblo entero“ – Fehlende Numeruskongruenz des Pronomens mit dem pluralischen Objekt: «les daba cuerda a los relojes».",
+      "„por qué lo hacía tanto cuidado“ – Fehlende Präposition: «por qué lo hacía con tanto cuidado».",
+      "„sin excuses“ – Fremdsprachiges Wort (englisch/französisch): korrekt «sin excusas».",
+      "„cuando lo hacían el ataúd“ – Falsches Pronomen bzw. zerbrochene Konstruktion: «cuando le hacían el ataúd» oder «cuando lo metían en el ataúd».",
+      "„miedo de romperlo“ – Fehlende Präposition: «con miedo de romperlo».",
+      "„Yo lo doy cuerda“ – Falsches Pronomen (Loísmo): «dar cuerda a algo» verlangt das indirekte Objekt: «Yo le doy cuerda»."
+    ],
+    "weiche_fehler": [
+      "„contra la almohada de su silla“ – Falsche Wortwahl: ein Stuhl hat ein «cojín», kein «almohada»; gemeint etwa «contra el cojín de su silla».",
+      "„el taller de su nombre“ – Schiefe Fügung; gemeint «el taller que llevaba su nombre».",
+      "„El otro lo parecía menos“ – Bezugsfehler: «lo» hat kein Bezugswort (weniger was?); gemeint etwa «El otro parecía menos minero».",
+      "„Nunca ponía hora en sus propios regalos“ – Unverständliche Formulierung; der Satz ergibt keinen klaren Sinn (gemeint evtl. «Nunca ponía en hora sus propios relojes»).",
+      "„Pasé las tres y veinte de aquella tarde“ – Sinnfehler: eine Uhrzeit kann man nicht «verbringen»; gemeint etwa «Pasé tres horas y veinte minutos de aquella tarde» oder «Pasé hasta las tres y veinte».",
+      "„Pierde siete minutos cada día“ – Lehnübersetzung von engl. «loses seven minutes»; idiomatisch «Atrasa siete minutos cada día»."
+    ],
+    "kommentare": [
+      "Literarisch ambitioniertes, überwiegend idiomatisches Spanisch, aber mit chinesischen Schriftzeichen im Text und mehreren semantisch schiefen oder dunklen Stellen.",
+      "Stilistisch eigenständiges, meist idiomatisches Spanisch, aber mit einem fremdsprachigen Wort, einer fehlenden Präposition und mehreren Anglizismen.",
+      "Erzählerisch lebendiges, weitgehend idiomatisches Spanisch, jedoch mit drei klaren Grammatikfehlern (Pronomen, fehlende Präposition) und einigen kleineren Unsauberkeiten."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 7,
+      "weich": 13
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.3,
     "noten_laeufe": [

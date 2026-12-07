@@ -2,7 +2,7 @@
 
 Hugging Face: [mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) · Größe: 59,90 GB · Name auf dem Server: `mlx-community--Qwen4-35B-A3B-8bit`
 
-Note Französisch: **–**
+Note Französisch: **3,2**
 
 ## Lauf 1
 

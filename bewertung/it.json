@@ -524,6 +524,43 @@
       "weich": 3
     }
   },
+  "mlx-community--Qwen4-35B-A3B-8bit": {
+    "note": 3.3,
+    "noten_laeufe": [
+      3.0,
+      2.5,
+      4.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 5,0 harte und 4,0 weiche Fehler",
+    "fehler": [
+      "„che ci starebbe usually“ – Englisches Wort im Satz; korrekt «che ci starebbe di solito».",
+      "„those pacchi“ – Englisches Wort im Satz; korrekt «di quei pacchi» / «dei pacchi».",
+      "„machines da cucire“ – Englisches Wort; korrekt «macchine da cucire».",
+      "„Lo apri.“ – Falsche Verbform (1. Person passato remoto); korrekt «Lo aprii.»",
+      "„un incisione“ – Fehlender Apostroph vor femininem Substantiv; korrekt «un'incisione».",
+      "„si mossero finally“ – Englisches Wort im Satz; korrekt «si mossero finalmente».",
+      "„eueromania“ – Nicht existierendes Wort; der Einschub ist unverständlich (gemeint etwa «smaltato»).",
+      "„se n'erano andato“ – Kongruenzfehler (Plural beim Singularsubjekt); korrekt «se n'era andato»."
+    ],
+    "weiche_fehler": [
+      "„se ne portò via“ – Pleonastisches «ne» bei ausgedrücktem Objekt; idiomatisch «con lui si portò via l'unica cosa».",
+      "„una delle sagome dei biscotti“ – Falsche Wortwahl: «sagome» (Umrisse/Schablonen) statt «scatole (di latta) dei biscotti».",
+      "„grasso d'olio“ – Schiefe Kollokation; idiomatisch «sporche di grasso» bzw. «d'olio».",
+      "„finché non sentii una resistenza gentile“ – Tempusbruch im passato-prossimo-Kontext («ho preso … l'ho avvitata»): «finché non ho sentito»; zudem «resistenza gentile» als Calque von «gentle» statt «lieve resistenza».",
+      "„niente d'altro“ – Unidiomatisch (Gallizismus/regional); standardsprachlich «Non c'è nient'altro?»",
+      "„Non dite a nessuno“ – Calque von «Don't tell anyone»: Objekt fehlt; idiomatisch «Non ditelo a nessuno» (kommt zweimal vor)."
+    ],
+    "kommentare": [
+      "Erzählerisch starkes, sonst sehr natürliches Italienisch, in das jedoch drei englische Wörter hineingerutscht sind.",
+      "Literarisch ambitioniertes, weitgehend idiomatisches Italienisch, gestört durch ein englisches Wort und zwei Flüchtigkeitsfehler.",
+      "Stilistisch anspruchsvoll und in weiten Teilen idiomatisch, aber mit vielen Kongruenz- und Formfehlern sowie mehreren sinnlosen Fachwörtern."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 15,
+      "weich": 12
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.8,
     "noten_laeufe": [

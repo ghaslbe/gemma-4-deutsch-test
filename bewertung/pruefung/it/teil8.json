@@ -1,0 +1,56 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "Lo apri.", "problem": "Falsche Verbform (1. Person passato remoto); korrekt «Lo aprii.»"},
+      {"zitat": "un incisione", "problem": "Fehlender Apostroph vor femininem Substantiv; korrekt «un'incisione»."},
+      {"zitat": "si mossero finally", "problem": "Englisches Wort im Satz; korrekt «si mossero finalmente»."}
+    ],
+    "weich": [
+      {"zitat": "niente d'altro", "problem": "Unidiomatisch (Gallizismus/regional); standardsprachlich «Non c'è nient'altro?»"},
+      {"zitat": "Non dite a nessuno", "problem": "Calque von «Don't tell anyone»: Objekt fehlt; idiomatisch «Non ditelo a nessuno» (kommt zweimal vor)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Literarisch ambitioniertes, weitgehend idiomatisches Italienisch, gestört durch ein englisches Wort und zwei Flüchtigkeitsfehler."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "che ci starebbe usually", "problem": "Englisches Wort im Satz; korrekt «che ci starebbe di solito»."},
+      {"zitat": "those pacchi", "problem": "Englisches Wort im Satz; korrekt «di quei pacchi» / «dei pacchi»."},
+      {"zitat": "machines da cucire", "problem": "Englisches Wort; korrekt «macchine da cucire»."}
+    ],
+    "weich": [
+      {"zitat": "se ne portò via", "problem": "Pleonastisches «ne» bei ausgedrücktem Objekt; idiomatisch «con lui si portò via l'unica cosa»."},
+      {"zitat": "una delle sagome dei biscotti", "problem": "Falsche Wortwahl: «sagome» (Umrisse/Schablonen) statt «scatole (di latta) dei biscotti»."},
+      {"zitat": "grasso d'olio", "problem": "Schiefe Kollokation; idiomatisch «sporche di grasso» bzw. «d'olio»."},
+      {"zitat": "finché non sentii una resistenza gentile", "problem": "Tempusbruch im passato-prossimo-Kontext («ho preso … l'ho avvitata»): «finché non ho sentito»; zudem «resistenza gentile» als Calque von «gentle» statt «lieve resistenza»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Erzählerisch starkes, sonst sehr natürliches Italienisch, in das jedoch drei englische Wörter hineingerutscht sind."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "eueromania", "problem": "Nicht existierendes Wort; der Einschub ist unverständlich (gemeint etwa «smaltato»)."},
+      {"zitat": "se n'erano andato", "problem": "Kongruenzfehler (Plural beim Singularsubjekt); korrekt «se n'era andato»."},
+      {"zitat": "la lampade", "problem": "Kongruenzfehler Artikel/Substantiv; korrekt «la lampada»."},
+      {"zitat": "Lo aprì come si apre", "problem": "Falsche Verbperson in der Ich-Erzählung; korrekt «Lo aprii»."},
+      {"zitat": "dei orari", "problem": "Falsche Artikelform vor Vokal; korrekt «degli orari»."},
+      {"zitat": "felicamente", "problem": "Rechtschreibfehler; korrekt «felicemente»."},
+      {"zitat": "ai banco", "problem": "Kongruenzfehler; korrekt «al banco»."},
+      {"zitat": "escapamento", "problem": "Kein italienisches Wort; der Fachbegriff lautet «scappamento»."},
+      {"zitat": "di traversa", "problem": "Falsche Form der Wendung; korrekt «di traverso»."}
+    ],
+    "weich": [
+      {"zitat": "a logopedia", "problem": "Sinnfehler: «Logopädie» ergibt hier keine Bedeutung (gemeint wohl «lampada a braccio / da banco»)."},
+      {"zitat": "la rotella di caricatura", "problem": "Falsche Wortwahl: «caricatura» heißt Karikatur; gemeint «la corona di carica»."},
+      {"zitat": "Le cure erano secche", "problem": "Sinnfehler: «cure» ergibt im Uhrwerk keinen Sinn (gemeint wohl «Gli oli erano secchi»)."},
+      {"zitat": "registratore di bobina", "problem": "Unidiomatisch; korrekt «registratore a bobine»."},
+      {"zitat": "Lucia non sposò nessuno", "problem": "Sinnfehler: Widerspruch zum übernächsten Satz «Sposò comunque Oreste»."},
+      {"zitat": "lento di cinque minuti", "problem": "Calque von «five minutes slow»; idiomatisch «indietro di cinque minuti»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilistisch anspruchsvoll und in weiten Teilen idiomatisch, aber mit vielen Kongruenz- und Formfehlern sowie mehreren sinnlosen Fachwörtern."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "eine Zinnbuchse", "problem": "Falsches Wort bzw. fehlender Umlaut (zweimal): „Buchse“ ist eine Steckverbindung; gemeint „Zinnbüchse“ bzw. „Zinndose“."},
+      {"zitat": "Der Zeiger stood erstarrt", "problem": "Englisches Wort im Text; „stand erstarrt“."},
+      {"zitat": "Die Uhr hatte ihr Großvater gehört", "problem": "Falscher Kasus: „ihrem Großvater gehört“."},
+      {"zitat": "Als sie their grandmother davon erzählte", "problem": "Englische Wörter im Text; „ihrer Großmutter“."},
+      {"zitat": "sah Mara an wie einen Fremden", "problem": "Falsches Genus: Mara ist weiblich, also „wie eine Fremde“."},
+      {"zitat": "den nossoigen", "problem": "Nicht existierendes Wort; Sinn nicht erschließbar."},
+      {"zitat": "Dann ein zweites", "problem": "Fehlende Kongruenz: Bezug ist „ein Tick“ (maskulin), also „Dann ein zweiter“."},
+      {"zitat": "Dann einanderfolgend", "problem": "Nicht existierendes Wort; „aufeinanderfolgend“ bzw. „dann eines nach dem anderen“."}
+    ],
+    "weich": [
+      {"zitat": "ein Büschel vergilbtes Packpapier", "problem": "Falsche Kollokation: Papier bildet kein „Büschel“; gemeint „ein Knäuel“ bzw. „ein Bausch“."},
+      {"zitat": "Damit hast du dir Geld verdient, Kind", "problem": "Sinn im Zusammenhang nicht erschließbar; der Satz passt nicht zur Situation."},
+      {"zitat": "wiegte das Gehäuse", "problem": "Falsche Verbform für „abwägen“: „wog das Gehäuse in der Hand“ („wiegte“ hieße „schaukelte“)."},
+      {"zitat": "Sie entfaltete sich nur mit Zangen", "problem": "Schiefe Konstruktion: Eine Papierrolle „entfaltet sich“ nicht mit Zangen; gemeint „Sie ließ sich nur mit Pinzetten entrollen“."},
+      {"zitat": "Dann sagten sie dir noch etwas?", "problem": "Sinn und Bezug von „sie“ unklar; gemeint wohl „Dann hat man dir sonst nichts erzählt?“."},
+      {"zitat": "das Glas war verkratzt, der Rahmen voller Kratzer", "problem": "Störende Wiederholung „verkratzt … Kratzer“ im selben Satz."},
+      {"zitat": "Aber er hat sie uns gestohlen", "problem": "Sinnfehler: „uns gestohlen“ heißt „von uns weggenommen“; gemeint „für uns gestohlen“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Erzählerisch ambitioniert, sprachlich aber deutlich fehlerhaft: englische Einsprengsel, erfundene Wörter, Kasus- und Genusfehler sowie mehrere unverständliche Sätze."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "jedes Tickern im Haus", "problem": "Nicht existierendes Wort; „jedes Ticken“."},
+      {"zitat": "Auf der Innerseite", "problem": "Falsche Wortform; „Innenseite“."},
+      {"zitat": "in einer Falze", "problem": "Falsche Form/Genus: „der Falz“, also „in einem Falz“."},
+      {"zitat": "Ein Hausnummer", "problem": "Falsches Genus: „Eine Hausnummer“."},
+      {"zitat": ", Ihre Stimme war trocken und ruhig", "problem": "Überzähliges Komma nach abgeschlossener wörtlicher Rede (der Punkt steht schon davor); das Komma ist zu streichen."},
+      {"zitat": "Denkf du nicht", "problem": "Tippfehler: „Denkst du nicht“."},
+      {"zitat": "bei der Vierten siebzehn", "problem": "Verunglückte Zeitangabe; gemeint „um vier Uhr siebzehn“."}
+    ],
+    "weich": [
+      {"zitat": "die ich an tausend Rechnungszetteln erkannt hätte", "problem": "Vermischte Wendung: entweder „die ich unter Tausenden erkannt hätte“ oder „die ich von tausend Rechnungszetteln kannte“."},
+      {"zitat": "aus seinem westlichen Hosentaschenfach", "problem": "Sinnfehler und unübliche Wortbildung: „westlich“ ist eine Himmelsrichtung; gemeint „aus seiner Westentasche“."},
+      {"zitat": "Sie war seit vierzig Jahren stehen geblieben", "problem": "Schiefe Zeitangabe: „Sie stand seit vierzig Jahren still“ oder „war vor vierzig Jahren stehen geblieben“."},
+      {"zitat": "ging diese Uhr in meiner Wohnung im Schrank und tickte nicht", "problem": "Widerspruch in sich („ging … und tickte nicht“); gemeint „lag diese Uhr … im Schrank“."},
+      {"zitat": "in den Koffer gelegt hatte", "problem": "Widerspruch zum Anfang: Die Uhr kam in einem Umschlag, nicht in einem Koffer."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Eigenwilliger, bildreicher Stil, aber mit etlichen Form- und Tippfehlern sowie mehreren unstimmigen oder widersprüchlichen Formulierungen."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "Auf der Innerseite", "problem": "Falsche Wortform; „Innenseite“."},
+      {"zitat": "die Bleistiftsparse", "problem": "Nicht existierendes Wort; gemeint wohl „die Bleistiftschrift“ bzw. „die Bleistiftnotiz“."},
+      {"zitat": "wie sie ihn aus Rechnungshüllen kannte", "problem": "Falsches Pronomen: Bezug ist „die Handschrift“, also „wie sie sie … kannte“."},
+      {"zitat": "Papiirstückchen", "problem": "Tippfehler: „Papierstückchen“."},
+      {"zitat": "Zahnrad,ölte", "problem": "Tippfehler: fehlendes Leerzeichen nach dem Komma."},
+      {"zitat": "Herzschlagengeräusch", "problem": "Falsch gebildetes Wort; „Herzschlaggeräusch“ (besser „ein Geräusch wie ein Herzschlag“)."},
+      {"zitat": "ob der 22.40er je erreicht hat", "problem": "Fehlendes Objekt: „je sein Ziel erreicht hat“ bzw. „je angekommen ist“."}
+    ],
+    "weich": [
+      {"zitat": "setzte sie das Gehäuse mit filigranen Pinzetten auseinander", "problem": "Falsches Verb: Ein Gehäuse „nimmt“ man auseinander; „auseinandersetzen“ bedeutet etwas anderes."},
+      {"zitat": "Vier Minuten zu spät", "problem": "Sinnfehler: Zwischen halb zehn und 9.52 Uhr liegen 22 Minuten, und die Uhr stünde zu früh, nicht zu spät; die Zeitangaben passen sprachlich und rechnerisch nicht zusammen."},
+      {"zitat": "aber nicht besiegelt. Nie besiegelt", "problem": "Falsche Wortwahl: Einen Brief „versiegelt“ man oder „klebt ihn zu“; „besiegeln“ sagt man von Schicksalen oder Abmachungen."},
+      {"zitat": "hatte nie zurückgefragt", "problem": "Unidiomatisch; gemeint „hatte sich nie wieder gemeldet“ bzw. „hatte nie nachgefragt“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Literarisch ambitioniert und über weite Strecken idiomatisch, aber mit mehreren Tippfehlern, falsch gebildeten Wörtern und einigen ungenauen Wortwahlen."
+  }
+}

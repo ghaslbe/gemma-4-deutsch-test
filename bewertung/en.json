@@ -459,6 +459,30 @@
       "weich": 5
     }
   },
+  "mlx-community--Qwen4-35B-A3B-8bit": {
+    "note": 1.2,
+    "noten_laeufe": [
+      1.0,
+      1.5,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 0,7 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„his wristwatch disagreed with the watch on the stove“ – Falsche Begriffe/Sinnfehler: Gemeint ist die Taschenuhr des Großvaters, nicht eine ‚wristwatch‘, und auf dem Herd steht eine ‚clock‘, keine ‚watch‘; richtig etwa ‚his pocket watch disagreed with the clock on the stove‘.",
+      "„I never had the paper opened by anyone.“ – Unidiomatisch und sinnschief: Die Kausativkonstruktion ‚had the paper opened by anyone‘ passt nicht (der Erzähler hat den Zettel selbst gelesen); gemeint ‚I never showed the paper to anyone.‘"
+    ],
+    "kommentare": [
+      "Sprachlich einwandfreies, sehr idiomatisches und literarisch sicheres Englisch ohne anzustreichende Stellen.",
+      "Sehr idiomatisches, eigenständiges Englisch auf hohem Niveau; nur zwei Stellen mit unpassender Wortwahl.",
+      "Fehlerfreies, stilsicheres und sehr natürliches Englisch ohne anzustreichende Stellen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 2
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.3,
     "noten_laeufe": [

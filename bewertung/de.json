@@ -571,6 +571,43 @@
       "weich": 5
     }
   },
+  "mlx-community--Qwen4-35B-A3B-8bit": {
+    "note": 4.2,
+    "noten_laeufe": [
+      4.5,
+      4.0,
+      4.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 7,3 harte und 5,3 weiche Fehler",
+    "fehler": [
+      "„eine Zinnbuchse“ – Falsches Wort bzw. fehlender Umlaut (zweimal): „Buchse“ ist eine Steckverbindung; gemeint „Zinnbüchse“ bzw. „Zinndose“.",
+      "„Der Zeiger stood erstarrt“ – Englisches Wort im Text; „stand erstarrt“.",
+      "„Die Uhr hatte ihr Großvater gehört“ – Falscher Kasus: „ihrem Großvater gehört“.",
+      "„Als sie their grandmother davon erzählte“ – Englische Wörter im Text; „ihrer Großmutter“.",
+      "„sah Mara an wie einen Fremden“ – Falsches Genus: Mara ist weiblich, also „wie eine Fremde“.",
+      "„den nossoigen“ – Nicht existierendes Wort; Sinn nicht erschließbar.",
+      "„Dann ein zweites“ – Fehlende Kongruenz: Bezug ist „ein Tick“ (maskulin), also „Dann ein zweiter“.",
+      "„Dann einanderfolgend“ – Nicht existierendes Wort; „aufeinanderfolgend“ bzw. „dann eines nach dem anderen“."
+    ],
+    "weiche_fehler": [
+      "„ein Büschel vergilbtes Packpapier“ – Falsche Kollokation: Papier bildet kein „Büschel“; gemeint „ein Knäuel“ bzw. „ein Bausch“.",
+      "„Damit hast du dir Geld verdient, Kind“ – Sinn im Zusammenhang nicht erschließbar; der Satz passt nicht zur Situation.",
+      "„wiegte das Gehäuse“ – Falsche Verbform für „abwägen“: „wog das Gehäuse in der Hand“ („wiegte“ hieße „schaukelte“).",
+      "„Sie entfaltete sich nur mit Zangen“ – Schiefe Konstruktion: Eine Papierrolle „entfaltet sich“ nicht mit Zangen; gemeint „Sie ließ sich nur mit Pinzetten entrollen“.",
+      "„Dann sagten sie dir noch etwas?“ – Sinn und Bezug von „sie“ unklar; gemeint wohl „Dann hat man dir sonst nichts erzählt?“.",
+      "„das Glas war verkratzt, der Rahmen voller Kratzer“ – Störende Wiederholung „verkratzt … Kratzer“ im selben Satz."
+    ],
+    "kommentare": [
+      "Erzählerisch ambitioniert, sprachlich aber deutlich fehlerhaft: englische Einsprengsel, erfundene Wörter, Kasus- und Genusfehler sowie mehrere unverständliche Sätze.",
+      "Literarisch ambitioniert und über weite Strecken idiomatisch, aber mit mehreren Tippfehlern, falsch gebildeten Wörtern und einigen ungenauen Wortwahlen.",
+      "Eigenwilliger, bildreicher Stil, aber mit etlichen Form- und Tippfehlern sowie mehreren unstimmigen oder widersprüchlichen Formulierungen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 22,
+      "weich": 16
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 2.3,
     "noten_laeufe": [

@@ -19,11 +19,11 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 13 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 2,2 | Je Geschichte im Schnitt 1,3 harte und 3,0 weiche Fehler | 53,5 | [Texte](geschichten/es/lmstudio-community--gpt-oss-20b.md) |
 | 14 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 1,7 harte und 3,3 weiche Fehler | 95,1 | [Texte](geschichten/es/gemma-4-26b-a4b-it-mxfp4.md) |
 | 15 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 2,8 | Je Geschichte im Schnitt 3,0 harte und 3,0 weiche Fehler | 61,3 | [Texte](geschichten/es/unsloth--gpt-oss-20b.md) |
-| 16 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 2,8 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,5 harte und 1,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 4,0 | [Texte](geschichten/es/Phi-4-reasoning-plus-MLX-4bit.md) |
-| 17 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 3,7 | Je Geschichte im Schnitt 5,0 harte und 5,3 weiche Fehler | 53,5 | [Texte](geschichten/es/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
-| 18 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,0 | Je Geschichte im Schnitt 24,3 harte und 8,7 weiche Fehler | 3,6 | [Texte](geschichten/es/flung-8b-MLX-8bit.md) |
-| 19 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen | 6,1 | [Texte](geschichten/es/gemma-4-31b.md) |
-| 20 | [mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) | – |  | 30,7 | [Texte](geschichten/es/mlx-community--Qwen4-35B-A3B-8bit.md) |
+| 16 | [mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) | 2,8 | Je Geschichte im Schnitt 2,3 harte und 4,3 weiche Fehler | 30,7 | [Texte](geschichten/es/mlx-community--Qwen4-35B-A3B-8bit.md) |
+| 17 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 2,8 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,5 harte und 1,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 4,0 | [Texte](geschichten/es/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 18 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 3,7 | Je Geschichte im Schnitt 5,0 harte und 5,3 weiche Fehler | 53,5 | [Texte](geschichten/es/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 19 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,0 | Je Geschichte im Schnitt 24,3 harte und 8,7 weiche Fehler | 3,6 | [Texte](geschichten/es/flung-8b-MLX-8bit.md) |
+| 20 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen | 6,1 | [Texte](geschichten/es/gemma-4-31b.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -310,6 +310,33 @@ Einzelnoten der Läufe: 3,0 / 3,0 / 2,5
 - „un filigranado finísimo“ – Unübliche Bildung; idiomatisch «una filigrana finísima» oder «un afiligranado finísimo».
 - „No tardaba en notar que“ – Tempus-/Aspektbruch: nach «siempre había sentido» passt «No había tardado en notar» bzw. «No tardó en notar».
 - „el mundo estaba cambiado“ – Unidiomatisch; üblich «el mundo había cambiado».
+
+## mlx-community/Qwen4-35B-A3B-8bit – Note 2,8
+
+[mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) · [Texte](geschichten/es/mlx-community--Qwen4-35B-A3B-8bit.md)
+
+Je Geschichte im Schnitt 2,3 harte und 4,3 weiche Fehler
+
+Einzelnoten der Läufe: 3,0 / 2,5 / 3,0
+
+**Harte Fehler (Auswahl)**
+
+- „con el工具 fino de apuntar“ – Chinesische Schriftzeichen mitten im Satz («工具» = Werkzeug); korrekt etwa «con la herramienta fina de relojero» bzw. «con el punzón fino».
+- „le daba cuerda a los relojes del pueblo entero“ – Fehlende Numeruskongruenz des Pronomens mit dem pluralischen Objekt: «les daba cuerda a los relojes».
+- „por qué lo hacía tanto cuidado“ – Fehlende Präposition: «por qué lo hacía con tanto cuidado».
+- „sin excuses“ – Fremdsprachiges Wort (englisch/französisch): korrekt «sin excusas».
+- „cuando lo hacían el ataúd“ – Falsches Pronomen bzw. zerbrochene Konstruktion: «cuando le hacían el ataúd» oder «cuando lo metían en el ataúd».
+- „miedo de romperlo“ – Fehlende Präposition: «con miedo de romperlo».
+- „Yo lo doy cuerda“ – Falsches Pronomen (Loísmo): «dar cuerda a algo» verlangt das indirekte Objekt: «Yo le doy cuerda».
+
+**Weiche Fehler (Auswahl)**
+
+- „contra la almohada de su silla“ – Falsche Wortwahl: ein Stuhl hat ein «cojín», kein «almohada»; gemeint etwa «contra el cojín de su silla».
+- „el taller de su nombre“ – Schiefe Fügung; gemeint «el taller que llevaba su nombre».
+- „El otro lo parecía menos“ – Bezugsfehler: «lo» hat kein Bezugswort (weniger was?); gemeint etwa «El otro parecía menos minero».
+- „Nunca ponía hora en sus propios regalos“ – Unverständliche Formulierung; der Satz ergibt keinen klaren Sinn (gemeint evtl. «Nunca ponía en hora sus propios relojes»).
+- „Pasé las tres y veinte de aquella tarde“ – Sinnfehler: eine Uhrzeit kann man nicht «verbringen»; gemeint etwa «Pasé tres horas y veinte minutos de aquella tarde» oder «Pasé hasta las tres y veinte».
+- „Pierde siete minutos cada día“ – Lehnübersetzung von engl. «loses seven minutes»; idiomatisch «Atrasa siete minutos cada día».
 
 ## lmstudio-community/Phi-4-reasoning-plus-MLX-4bit – Note 2,8
 

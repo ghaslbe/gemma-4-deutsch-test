@@ -20,11 +20,11 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 14 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 2,8 | Je Geschichte im Schnitt 2,0 harte und 5,0 weiche Fehler | 86,6 | [Texte](geschichten/de/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
 | 15 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 3,0 | Je Geschichte im Schnitt 2,7 harte und 4,7 weiche Fehler; 1 von 3 Texten abgeschnitten | 56,2 | [Texte](geschichten/de/lmstudio-community--gpt-oss-20b.md) |
 | 16 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 4,0 | Je Geschichte im Schnitt 5,0 harte und 8,7 weiche Fehler | 59,8 | [Texte](geschichten/de/unsloth--gpt-oss-20b.md) |
-| 17 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,8 | Je Geschichte im Schnitt 13,7 harte und 7,0 weiche Fehler | 37,4 | [Texte](geschichten/de/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
-| 18 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat | 25,8 | [Texte](geschichten/de/gemma-4-26b-a4b-mxfp4.md) |
-| 19 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen | 9,5 | [Texte](geschichten/de/gemma-4-31b.md) |
-| 20 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,2 | [Texte](geschichten/de/flung-8b-MLX-8bit.md) |
-| 21 | [mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) | – |  | 25,5 | [Texte](geschichten/de/mlx-community--Qwen4-35B-A3B-8bit.md) |
+| 17 | [mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) | 4,2 | Je Geschichte im Schnitt 7,3 harte und 5,3 weiche Fehler | 25,5 | [Texte](geschichten/de/mlx-community--Qwen4-35B-A3B-8bit.md) |
+| 18 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,8 | Je Geschichte im Schnitt 13,7 harte und 7,0 weiche Fehler | 37,4 | [Texte](geschichten/de/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 19 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat | 25,8 | [Texte](geschichten/de/gemma-4-26b-a4b-mxfp4.md) |
+| 20 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen | 9,5 | [Texte](geschichten/de/gemma-4-31b.md) |
+| 21 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,2 | [Texte](geschichten/de/flung-8b-MLX-8bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -413,6 +413,34 @@ Einzelnoten der Läufe: 4,0 / 4,0 / 4,0
 - „Plötzlich öffnete sich ein winziger Schalter“ – Schiefe Wortwahl: Ein Schalter öffnet sich nicht; gemeint „eine winzige Klappe/Öffnung“.
 - „ließ die Tür hinter sich schließen“ – Unidiomatisch; „schloss die Tür hinter sich“ oder „ließ die Tür hinter sich zufallen“.
 - „Dort drang die Uhr an“ – Sinnloses Verb an dieser Stelle; gemeint wohl „Dort begann die Uhr zu leuchten/zu reagieren“.
+
+## mlx-community/Qwen4-35B-A3B-8bit – Note 4,2
+
+[mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) · [Texte](geschichten/de/mlx-community--Qwen4-35B-A3B-8bit.md)
+
+Je Geschichte im Schnitt 7,3 harte und 5,3 weiche Fehler
+
+Einzelnoten der Läufe: 4,5 / 4,0 / 4,0
+
+**Harte Fehler (Auswahl)**
+
+- „eine Zinnbuchse“ – Falsches Wort bzw. fehlender Umlaut (zweimal): „Buchse“ ist eine Steckverbindung; gemeint „Zinnbüchse“ bzw. „Zinndose“.
+- „Der Zeiger stood erstarrt“ – Englisches Wort im Text; „stand erstarrt“.
+- „Die Uhr hatte ihr Großvater gehört“ – Falscher Kasus: „ihrem Großvater gehört“.
+- „Als sie their grandmother davon erzählte“ – Englische Wörter im Text; „ihrer Großmutter“.
+- „sah Mara an wie einen Fremden“ – Falsches Genus: Mara ist weiblich, also „wie eine Fremde“.
+- „den nossoigen“ – Nicht existierendes Wort; Sinn nicht erschließbar.
+- „Dann ein zweites“ – Fehlende Kongruenz: Bezug ist „ein Tick“ (maskulin), also „Dann ein zweiter“.
+- „Dann einanderfolgend“ – Nicht existierendes Wort; „aufeinanderfolgend“ bzw. „dann eines nach dem anderen“.
+
+**Weiche Fehler (Auswahl)**
+
+- „ein Büschel vergilbtes Packpapier“ – Falsche Kollokation: Papier bildet kein „Büschel“; gemeint „ein Knäuel“ bzw. „ein Bausch“.
+- „Damit hast du dir Geld verdient, Kind“ – Sinn im Zusammenhang nicht erschließbar; der Satz passt nicht zur Situation.
+- „wiegte das Gehäuse“ – Falsche Verbform für „abwägen“: „wog das Gehäuse in der Hand“ („wiegte“ hieße „schaukelte“).
+- „Sie entfaltete sich nur mit Zangen“ – Schiefe Konstruktion: Eine Papierrolle „entfaltet sich“ nicht mit Zangen; gemeint „Sie ließ sich nur mit Pinzetten entrollen“.
+- „Dann sagten sie dir noch etwas?“ – Sinn und Bezug von „sie“ unklar; gemeint wohl „Dann hat man dir sonst nichts erzählt?“.
+- „das Glas war verkratzt, der Rahmen voller Kratzer“ – Störende Wiederholung „verkratzt … Kratzer“ im selben Satz.
 
 ## DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) – Note 4,8
 

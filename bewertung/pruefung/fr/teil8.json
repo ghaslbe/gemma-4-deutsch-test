@@ -1,0 +1,50 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "habitue encore la rue", "problem": "Falsches Verb/falsche Form («habituer» statt «habiter»); richtig: «Madame Vasseur habite encore (dans) la rue des Trois-Fontaines»."},
+      {"zitat": "il voulais", "problem": "Falsche Personalendung; richtig: «il voulait»."},
+      {"zitat": "Elle a passée le pouce", "problem": "Falscher accord du participe passé (mit «avoir», Objekt nachgestellt); richtig: «Elle a passé le pouce»."},
+      {"zitat": "et qu'il avait passé quarante-huit ans", "problem": "Satzbruch, überzähliges «qu’»: Der Satz hat kein regierendes «que» mehr; richtig: «…, et il avait passé quarante-huit ans à croire …» (oder beide Sätze unter «j’ai compris que» zusammenziehen)."}
+    ],
+    "weich": [
+      {"zitat": "un canon de chaise roulante", "problem": "Unverständliche Fügung («canon» ergibt hier keinen Sinn); gemeint etwa «un vieux fauteuil roulant»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilistisch eigenständiges, überwiegend natürliches Französisch, aber mit mehreren klaren Verbform- und Kongruenzfehlern und einem Satzbruch am Schluss."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "Je relisai la phrase", "problem": "Falsche Form des passé simple von «relire»; richtig: «Je relus la phrase»."},
+      {"zitat": "somewhere", "problem": "Englisches Wort; richtig: «quelque part»."},
+      {"zitat": "L'est-elle restée", "problem": "Falsches Pronomen (Ortsangabe verlangt «y»); richtig: «Y est-elle restée jusqu’à trois heures quarante-deux ?»"},
+      {"zitat": "y a-t-elle monté", "problem": "Falsches Hilfsverb: «monter» (in einen Zug) wird mit «être» konjugiert; richtig: «y est-elle montée»."}
+    ],
+    "weich": [
+      {"zitat": "La platine arrière céda", "problem": "Tempusbruch: Die Erzählung wechselt unmotiviert vom passé composé («Quand elle est morte, j’ai pris la boîte») ins passé simple («céda», «Je mis», «Je passai») und am Ende wieder zurück."},
+      {"zitat": "Dans les photographies", "problem": "Unidiomatische Präposition; üblich: «Sur les photographies, elle a l’air timide»."},
+      {"zitat": "à mon métier", "problem": "Unidiomatische Präposition; gemeint: «dans mon métier» / «pour quelqu’un du métier»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Literarisch ambitioniertes, weitgehend idiomatisches Französisch, jedoch mit einem englischen Wort, drei klaren Grammatikfehlern und uneinheitlichem Erzähltempus."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "des loupes cernés de cuir", "problem": "Fehlende Kongruenz («loupe» ist feminin); richtig: «des loupes cernées de cuir»."},
+      {"zitat": "de la taille d un timbre", "problem": "Fehlender Apostroph; richtig: «d’un timbre»."},
+      {"zitat": "un sourire retenue", "problem": "Fehlende Kongruenz («sourire» ist maskulin); richtig: «un sourire retenu»."},
+      {"zitat": "mont-de-piètre", "problem": "Falsch geschriebenes Wort; richtig: «mont-de-piété»."},
+      {"zitat": "Je l'ai aimée jusqu'à la fin", "problem": "Falscher accord du participe passé (Bezug ist der Mann, «il»); richtig: «Je l’ai aimé jusqu’à la fin»."}
+    ],
+    "weich": [
+      {"zitat": "Je le trouvai seul", "problem": "Schiefer Bezug: «le … seul» nimmt «une montre» (feminin) vorweg und liest sich, als sei der Onkel gemeint; besser: «Je la trouvai, seule, dans une boîte de conserve»."},
+      {"zitat": "quarante-deux après trois", "problem": "Calque aus dem Englischen («forty-two past three»); französisch: «à trois heures quarante-deux»."},
+      {"zitat": "Je l'ai mariée sans lui", "problem": "Sinnfehler: «marier qqn» = jemanden verheiraten; gemeint: «Je me suis mariée sans lui»."},
+      {"zitat": "je remis l'heure à Vasseur", "problem": "Sinnfehler: Man kann jemandem nicht «die Uhrzeit» übergeben; gemeint: «je remis la montre à Vasseur»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Im Ton literarisch und überwiegend natürlich, aber mit mehreren Kongruenz- und Schreibfehlern sowie einigen sinnentstellenden Formulierungen."
+  }
+}

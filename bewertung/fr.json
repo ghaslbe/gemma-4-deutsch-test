@@ -538,6 +538,43 @@
       "weich": 4
     }
   },
+  "mlx-community--Qwen4-35B-A3B-8bit": {
+    "note": 3.2,
+    "noten_laeufe": [
+      3.0,
+      3.5,
+      3.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 4,3 harte und 2,7 weiche Fehler",
+    "fehler": [
+      "„Je relisai la phrase“ – Falsche Form des passé simple von «relire»; richtig: «Je relus la phrase».",
+      "„somewhere“ – Englisches Wort; richtig: «quelque part».",
+      "„L'est-elle restée“ – Falsches Pronomen (Ortsangabe verlangt «y»); richtig: «Y est-elle restée jusqu’à trois heures quarante-deux ?»",
+      "„y a-t-elle monté“ – Falsches Hilfsverb: «monter» (in einen Zug) wird mit «être» konjugiert; richtig: «y est-elle montée».",
+      "„des loupes cernés de cuir“ – Fehlende Kongruenz («loupe» ist feminin); richtig: «des loupes cernées de cuir».",
+      "„de la taille d un timbre“ – Fehlender Apostroph; richtig: «d’un timbre».",
+      "„un sourire retenue“ – Fehlende Kongruenz («sourire» ist maskulin); richtig: «un sourire retenu».",
+      "„mont-de-piètre“ – Falsch geschriebenes Wort; richtig: «mont-de-piété»."
+    ],
+    "weiche_fehler": [
+      "„La platine arrière céda“ – Tempusbruch: Die Erzählung wechselt unmotiviert vom passé composé («Quand elle est morte, j’ai pris la boîte») ins passé simple («céda», «Je mis», «Je passai») und am Ende wieder zurück.",
+      "„Dans les photographies“ – Unidiomatische Präposition; üblich: «Sur les photographies, elle a l’air timide».",
+      "„à mon métier“ – Unidiomatische Präposition; gemeint: «dans mon métier» / «pour quelqu’un du métier».",
+      "„Je le trouvai seul“ – Schiefer Bezug: «le … seul» nimmt «une montre» (feminin) vorweg und liest sich, als sei der Onkel gemeint; besser: «Je la trouvai, seule, dans une boîte de conserve».",
+      "„quarante-deux après trois“ – Calque aus dem Englischen («forty-two past three»); französisch: «à trois heures quarante-deux».",
+      "„Je l'ai mariée sans lui“ – Sinnfehler: «marier qqn» = jemanden verheiraten; gemeint: «Je me suis mariée sans lui»."
+    ],
+    "kommentare": [
+      "Literarisch ambitioniertes, weitgehend idiomatisches Französisch, jedoch mit einem englischen Wort, drei klaren Grammatikfehlern und uneinheitlichem Erzähltempus.",
+      "Im Ton literarisch und überwiegend natürlich, aber mit mehreren Kongruenz- und Schreibfehlern sowie einigen sinnentstellenden Formulierungen.",
+      "Stilistisch eigenständiges, überwiegend natürliches Französisch, aber mit mehreren klaren Verbform- und Kongruenzfehlern und einem Satzbruch am Schluss."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 13,
+      "weich": 8
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.7,
     "noten_laeufe": [

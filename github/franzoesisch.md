@@ -17,13 +17,13 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 11 | [lmstudio-community/gemma-4-31B-it-MLX-6bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-6bit) | 1,8 | Je Geschichte im Schnitt 0,7 harte und 2,3 weiche Fehler | 10,4 | [Texte](geschichten/fr/gemma-4-31b-it-mlx@6bit.md) |
 | 12 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | 2,0 | Je Geschichte im Schnitt 2,0 harte und 1,3 weiche Fehler | 30,4 | [Texte](geschichten/fr/lmstudio-community--gemma-4-26b-a4b-it.md) |
 | 13 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 2,7 harte und 1,7 weiche Fehler | 82,7 | [Texte](geschichten/fr/gemma-4-26b-a4b-it-mxfp4.md) |
-| 14 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 3,5 | Je Geschichte im Schnitt 4,7 harte und 4,7 weiche Fehler | 58,5 | [Texte](geschichten/fr/lmstudio-community--gpt-oss-20b.md) |
-| 15 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,0 weiche Fehler | 31,3 | [Texte](geschichten/fr/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
-| 16 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 4,2 | Je Geschichte im Schnitt 7,7 harte und 7,0 weiche Fehler | 58,9 | [Texte](geschichten/fr/unsloth--gpt-oss-20b.md) |
-| 17 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 4,8 | 2 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 1,0 harte und 5,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 0,0 | [Texte](geschichten/fr/Phi-4-reasoning-plus-MLX-4bit.md) |
-| 18 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,0 | Je Geschichte im Schnitt 23,0 harte und 4,7 weiche Fehler | 3,1 | [Texte](geschichten/fr/flung-8b-MLX-8bit.md) |
-| 19 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen | 4,4 | [Texte](geschichten/fr/gemma-4-31b.md) |
-| 20 | [mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) | – |  | 31,0 | [Texte](geschichten/fr/mlx-community--Qwen4-35B-A3B-8bit.md) |
+| 14 | [mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) | 3,2 | Je Geschichte im Schnitt 4,3 harte und 2,7 weiche Fehler | 31,0 | [Texte](geschichten/fr/mlx-community--Qwen4-35B-A3B-8bit.md) |
+| 15 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 3,5 | Je Geschichte im Schnitt 4,7 harte und 4,7 weiche Fehler | 58,5 | [Texte](geschichten/fr/lmstudio-community--gpt-oss-20b.md) |
+| 16 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,0 weiche Fehler | 31,3 | [Texte](geschichten/fr/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 17 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 4,2 | Je Geschichte im Schnitt 7,7 harte und 7,0 weiche Fehler | 58,9 | [Texte](geschichten/fr/unsloth--gpt-oss-20b.md) |
+| 18 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 4,8 | 2 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 1,0 harte und 5,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 0,0 | [Texte](geschichten/fr/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 19 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,0 | Je Geschichte im Schnitt 23,0 harte und 4,7 weiche Fehler | 3,1 | [Texte](geschichten/fr/flung-8b-MLX-8bit.md) |
+| 20 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen | 4,4 | [Texte](geschichten/fr/gemma-4-31b.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -297,6 +297,34 @@ Einzelnoten der Läufe: 3,0 / 2,5 / 1,5
 - „révélant un petit carnet de cuir“ – Störende Wiederholung von «petit» im selben Satz («Un petit tiroir … un petit carnet»).
 - „En l'ouvrant, les mots de son grand-père apparurent“ – Falsch bezogenes Gérondif: Subjekt des Hauptsatzes («les mots») ist nicht das von «ouvrant». Besser: «Lorsqu’il l’ouvrit, les mots … apparurent».
 - „un battement de cœur sourd et menaçant“ – Störende Wiederholung im selben Satz («Les ombres s’étiraient, menaçantes … sourd et menaçant»); eines der beiden ersetzen, z. B. «sourd et oppressant».
+
+## mlx-community/Qwen4-35B-A3B-8bit – Note 3,2
+
+[mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) · [Texte](geschichten/fr/mlx-community--Qwen4-35B-A3B-8bit.md)
+
+Je Geschichte im Schnitt 4,3 harte und 2,7 weiche Fehler
+
+Einzelnoten der Läufe: 3,0 / 3,5 / 3,0
+
+**Harte Fehler (Auswahl)**
+
+- „Je relisai la phrase“ – Falsche Form des passé simple von «relire»; richtig: «Je relus la phrase».
+- „somewhere“ – Englisches Wort; richtig: «quelque part».
+- „L'est-elle restée“ – Falsches Pronomen (Ortsangabe verlangt «y»); richtig: «Y est-elle restée jusqu’à trois heures quarante-deux ?»
+- „y a-t-elle monté“ – Falsches Hilfsverb: «monter» (in einen Zug) wird mit «être» konjugiert; richtig: «y est-elle montée».
+- „des loupes cernés de cuir“ – Fehlende Kongruenz («loupe» ist feminin); richtig: «des loupes cernées de cuir».
+- „de la taille d un timbre“ – Fehlender Apostroph; richtig: «d’un timbre».
+- „un sourire retenue“ – Fehlende Kongruenz («sourire» ist maskulin); richtig: «un sourire retenu».
+- „mont-de-piètre“ – Falsch geschriebenes Wort; richtig: «mont-de-piété».
+
+**Weiche Fehler (Auswahl)**
+
+- „La platine arrière céda“ – Tempusbruch: Die Erzählung wechselt unmotiviert vom passé composé («Quand elle est morte, j’ai pris la boîte») ins passé simple («céda», «Je mis», «Je passai») und am Ende wieder zurück.
+- „Dans les photographies“ – Unidiomatische Präposition; üblich: «Sur les photographies, elle a l’air timide».
+- „à mon métier“ – Unidiomatische Präposition; gemeint: «dans mon métier» / «pour quelqu’un du métier».
+- „Je le trouvai seul“ – Schiefer Bezug: «le … seul» nimmt «une montre» (feminin) vorweg und liest sich, als sei der Onkel gemeint; besser: «Je la trouvai, seule, dans une boîte de conserve».
+- „quarante-deux après trois“ – Calque aus dem Englischen («forty-two past three»); französisch: «à trois heures quarante-deux».
+- „Je l'ai mariée sans lui“ – Sinnfehler: «marier qqn» = jemanden verheiraten; gemeint: «Je me suis mariée sans lui».
 
 ## lmstudio-community/gpt-oss-20b-GGUF (MXFP4) – Note 3,5
 

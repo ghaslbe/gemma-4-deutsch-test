@@ -19,10 +19,10 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 13 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | 1,8 | Je Geschichte im Schnitt 1,3 harte und 1,3 weiche Fehler | 31,6 | [Texte](geschichten/it/lmstudio-community--gemma-4-26b-a4b-it.md) |
 | 14 | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 2,0 | Je Geschichte im Schnitt 1,3 harte und 1,7 weiche Fehler | 80,6 | [Texte](geschichten/it/gemma-4-26b-a4b-it-4bit.md) |
 | 15 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 2,8 | Je Geschichte im Schnitt 2,3 harte und 5,3 weiche Fehler | 60,5 | [Texte](geschichten/it/unsloth--gpt-oss-20b.md) |
-| 16 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,7 weiche Fehler | 27,0 | [Texte](geschichten/it/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
-| 17 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 4,3 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 5,5 harte und 4,5 weiche Fehler | 50,7 | [Texte](geschichten/it/lmstudio-community--gpt-oss-20b.md) |
-| 18 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,1 | [Texte](geschichten/it/flung-8b-MLX-8bit.md) |
-| 19 | [mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) | – |  | 25,7 | [Texte](geschichten/it/mlx-community--Qwen4-35B-A3B-8bit.md) |
+| 16 | [mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) | 3,3 | Je Geschichte im Schnitt 5,0 harte und 4,0 weiche Fehler | 25,7 | [Texte](geschichten/it/mlx-community--Qwen4-35B-A3B-8bit.md) |
+| 17 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,7 weiche Fehler | 27,0 | [Texte](geschichten/it/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 18 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 4,3 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 5,5 harte und 4,5 weiche Fehler | 50,7 | [Texte](geschichten/it/lmstudio-community--gpt-oss-20b.md) |
+| 19 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,1 | [Texte](geschichten/it/flung-8b-MLX-8bit.md) |
 | 20 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | – | Nicht benotet: Basismodell ohne „-it“, nur 1 von 3 Läufen ergab eine Geschichte | 0,0 | [Texte](geschichten/it/gemma-4-31b.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
@@ -331,6 +331,34 @@ Einzelnoten der Läufe: 3,5 / 2,5 / 2,5
 - „un piccolo bozzolo nascosto nella base“ – Falsche Wortwahl: «bozzolo» (Kokon) ergibt hier keinen Sinn; gemeint «vano / scomparto».
 - „significa che il tempo è arrivato“ – Calque von «the time has come»; idiomatisch «è giunto il momento».
 - „inscrizione“ – Veraltete/unübliche Form; heute «iscrizione».
+
+## mlx-community/Qwen4-35B-A3B-8bit – Note 3,3
+
+[mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) · [Texte](geschichten/it/mlx-community--Qwen4-35B-A3B-8bit.md)
+
+Je Geschichte im Schnitt 5,0 harte und 4,0 weiche Fehler
+
+Einzelnoten der Läufe: 3,0 / 2,5 / 4,5
+
+**Harte Fehler (Auswahl)**
+
+- „che ci starebbe usually“ – Englisches Wort im Satz; korrekt «che ci starebbe di solito».
+- „those pacchi“ – Englisches Wort im Satz; korrekt «di quei pacchi» / «dei pacchi».
+- „machines da cucire“ – Englisches Wort; korrekt «macchine da cucire».
+- „Lo apri.“ – Falsche Verbform (1. Person passato remoto); korrekt «Lo aprii.»
+- „un incisione“ – Fehlender Apostroph vor femininem Substantiv; korrekt «un'incisione».
+- „si mossero finally“ – Englisches Wort im Satz; korrekt «si mossero finalmente».
+- „eueromania“ – Nicht existierendes Wort; der Einschub ist unverständlich (gemeint etwa «smaltato»).
+- „se n'erano andato“ – Kongruenzfehler (Plural beim Singularsubjekt); korrekt «se n'era andato».
+
+**Weiche Fehler (Auswahl)**
+
+- „se ne portò via“ – Pleonastisches «ne» bei ausgedrücktem Objekt; idiomatisch «con lui si portò via l'unica cosa».
+- „una delle sagome dei biscotti“ – Falsche Wortwahl: «sagome» (Umrisse/Schablonen) statt «scatole (di latta) dei biscotti».
+- „grasso d'olio“ – Schiefe Kollokation; idiomatisch «sporche di grasso» bzw. «d'olio».
+- „finché non sentii una resistenza gentile“ – Tempusbruch im passato-prossimo-Kontext («ho preso … l'ho avvitata»): «finché non ho sentito»; zudem «resistenza gentile» als Calque von «gentle» statt «lieve resistenza».
+- „niente d'altro“ – Unidiomatisch (Gallizismus/regional); standardsprachlich «Non c'è nient'altro?»
+- „Non dite a nessuno“ – Calque von «Don't tell anyone»: Objekt fehlt; idiomatisch «Non ditelo a nessuno» (kommt zweimal vor).
 
 ## DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) – Note 4,0
 

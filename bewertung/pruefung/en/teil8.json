@@ -1,0 +1,26 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich einwandfreies, sehr idiomatisches und literarisch sicheres Englisch ohne anzustreichende Stellen."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "his wristwatch disagreed with the watch on the stove", "problem": "Falsche Begriffe/Sinnfehler: Gemeint ist die Taschenuhr des Großvaters, nicht eine ‚wristwatch‘, und auf dem Herd steht eine ‚clock‘, keine ‚watch‘; richtig etwa ‚his pocket watch disagreed with the clock on the stove‘."},
+      {"zitat": "I never had the paper opened by anyone.", "problem": "Unidiomatisch und sinnschief: Die Kausativkonstruktion ‚had the paper opened by anyone‘ passt nicht (der Erzähler hat den Zettel selbst gelesen); gemeint ‚I never showed the paper to anyone.‘"}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr idiomatisches, eigenständiges Englisch auf hohem Niveau; nur zwei Stellen mit unpassender Wortwahl."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, stilsicheres und sehr natürliches Englisch ohne anzustreichende Stellen."
+  }
+}

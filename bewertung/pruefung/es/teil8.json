@@ -1,0 +1,49 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "con el工具 fino de apuntar", "problem": "Chinesische Schriftzeichen mitten im Satz («工具» = Werkzeug); korrekt etwa «con la herramienta fina de relojero» bzw. «con el punzón fino»."},
+      {"zitat": "le daba cuerda a los relojes del pueblo entero", "problem": "Fehlende Numeruskongruenz des Pronomens mit dem pluralischen Objekt: «les daba cuerda a los relojes»."}
+    ],
+    "weich": [
+      {"zitat": "contra la almohada de su silla", "problem": "Falsche Wortwahl: ein Stuhl hat ein «cojín», kein «almohada»; gemeint etwa «contra el cojín de su silla»."},
+      {"zitat": "el taller de su nombre", "problem": "Schiefe Fügung; gemeint «el taller que llevaba su nombre»."},
+      {"zitat": "El otro lo parecía menos", "problem": "Bezugsfehler: «lo» hat kein Bezugswort (weniger was?); gemeint etwa «El otro parecía menos minero»."},
+      {"zitat": "Nunca ponía hora en sus propios regalos", "problem": "Unverständliche Formulierung; der Satz ergibt keinen klaren Sinn (gemeint evtl. «Nunca ponía en hora sus propios relojes»)."},
+      {"zitat": "Pasé las tres y veinte de aquella tarde", "problem": "Sinnfehler: eine Uhrzeit kann man nicht «verbringen»; gemeint etwa «Pasé tres horas y veinte minutos de aquella tarde» oder «Pasé hasta las tres y veinte»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Literarisch ambitioniertes, überwiegend idiomatisches Spanisch, aber mit chinesischen Schriftzeichen im Text und mehreren semantisch schiefen oder dunklen Stellen."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "cuando lo hacían el ataúd", "problem": "Falsches Pronomen bzw. zerbrochene Konstruktion: «cuando le hacían el ataúd» oder «cuando lo metían en el ataúd»."},
+      {"zitat": "miedo de romperlo", "problem": "Fehlende Präposition: «con miedo de romperlo»."},
+      {"zitat": "Yo lo doy cuerda", "problem": "Falsches Pronomen (Loísmo): «dar cuerda a algo» verlangt das indirekte Objekt: «Yo le doy cuerda»."}
+    ],
+    "weich": [
+      {"zitat": "por ningún motivo", "problem": "Lehnübersetzung von engl. «for no reason»; idiomatisch «sin ningún motivo»."},
+      {"zitat": "con ese calor que derrite las tardes", "problem": "Störende Wiederholung im selben Satz («una tarde de agosto … las tardes»)."},
+      {"zitat": "tan pequeño que pareció una semilla", "problem": "Tempusbruch in der Beschreibung: «tan pequeño que parecía una semilla»."},
+      {"zitat": "y sigue atrasando cuatro minutos", "problem": "Verrutschtes Subjekt: grammatisch geht Don Nicolás vier Minuten nach; korrekt «y el reloj sigue atrasando cuatro minutos»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Erzählerisch lebendiges, weitgehend idiomatisches Spanisch, jedoch mit drei klaren Grammatikfehlern (Pronomen, fehlende Präposition) und einigen kleineren Unsauberkeiten."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "por qué lo hacía tanto cuidado", "problem": "Fehlende Präposition: «por qué lo hacía con tanto cuidado»."},
+      {"zitat": "sin excuses", "problem": "Fremdsprachiges Wort (englisch/französisch): korrekt «sin excusas»."}
+    ],
+    "weich": [
+      {"zitat": "Pierde siete minutos cada día", "problem": "Lehnübersetzung von engl. «loses seven minutes»; idiomatisch «Atrasa siete minutos cada día»."},
+      {"zitat": "el reloj estaba enrollado sobre la mesa", "problem": "Falsche Wortwahl: eine Uhr kann nicht «aufgerollt» sein; gemeint etwa «con la cadena enrollada» oder «envuelto en el pañuelo»."},
+      {"zitat": "Corría todavía", "problem": "Lehnübersetzung von engl. «was still running»; von einer Uhr sagt man «Andaba todavía» oder «Seguía funcionando»."},
+      {"zitat": "Comprender, entonces, que el amor", "problem": "Satzfragment mit Infinitiv statt finiter Verbform, wirkt wie ein Versehen; gemeint «Comprendí, entonces, que el amor …»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilistisch eigenständiges, meist idiomatisches Spanisch, aber mit einem fremdsprachigen Wort, einer fehlenden Präposition und mehreren Anglizismen."
+  }
+}
