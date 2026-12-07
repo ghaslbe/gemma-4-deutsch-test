@@ -1,6 +1,6 @@
 # Lokale Modelle im Sprachtest: „Das Geheimnis der silbernen Taschenuhr“
 
-## Fazit: zwei Modelle
+## Fazit: zwei Modelle, dazu ein unzensiertes
 
 Kein Modell im Test ist zugleich das sprachlich beste und das schnellste. Für Deutsch auf einem Apple M5 Max (128 GB) empfehlen sich deshalb zwei gemma-4-Modelle, je eines pro Aufgabe:
 
@@ -8,9 +8,11 @@ Kein Modell im Test ist zugleich das sprachlich beste und das schnellste. Für D
 |---|---|:---:|:---:|---:|---:|---:|
 | Bestes Deutsch | [lmstudio-community/gemma-4-31B-it-MLX-6bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-6bit) | 1,5 | 1,46 | 20 | 45 s | 26,1 GB |
 | Bester Mix aus Note und Tempo | [mlx-community/gemma-4-26b-a4b-it-4bit](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-4bit) | 1,8 | 1,70 | 139 | 5,8 s | 15,0 GB |
+| Bestes unzensiertes | [zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine](https://huggingface.co/zecanard/gemma-4-31b-it-uncensored-heretic-ara-MLX-6bit-int6-affine) | 1,7 | 1,24 | 15 | 102 s | 27,4 GB |
 
 - **Bestes Deutsch: das dichte 31B.** Die 6-Bit-Fassung von lmstudio-community hat die beste Deutsch-Note des Tests und blieb in allen drei deutschen Texten ohne harten Fehler (das gelang sonst nur dem 31B heretic, das aber mehr als doppelt so lange braucht). Die fünf 31B-Varianten liegen in Deutsch aber nur zwischen 1,5 und 1,8, und das ist bei drei Texten nicht belastbar. Wer Platz und Zeit sparen will, nimmt gleichwertig [lmstudio-community/gemma-4-31B-it-MLX-5bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-5bit) (22 Token/s, 39 Sekunden, 22,3 GB).
 - **Bester Mix: das 26B-A4B mit 4 Bit.** Es ist das schnellste Modell im Feld, rund 7-mal schneller als das 31B, und hat unter den 26B-Varianten die beste Deutsch-Note.
+- **Bestes unzensiertes: das 31B heretic.** Es hat die beste Schnittnote des ganzen Tests (1,24) und blieb in Deutsch ebenfalls ohne harten Fehler. Es denkt aber vor jeder Antwort kurz nach und braucht deshalb 102 Sekunden je Geschichte. Die schnelle unzensierte Alternative ist [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) (139 Token/s, 6,5 Sekunden, Schnitt 1,76), in Deutsch mit 2,8 aber die schwächste gemma-4-Variante. Geprüft wurde nur die Sprache, nicht, wie weit die Modelle tatsächlich unzensiert antworten.
 - **Der Unterschied in Deutsch:** Die Noten liegen nur drei Zehntel auseinander. Deutlicher ist es bei den harten Fehlern: Die 31B-Modelle machen im Schnitt 0,5 je deutscher Geschichte, das 26B-4-Bit 1,3.
 - **Warum das 31B so viel langsamer ist:** Es ist ein dichtes Modell und rechnet für jedes Token alle 31 Milliarden Parameter durch. Das 26B-A4B ist ein Mixture-of-Experts-Modell (MoE) und nutzt je Token nur 3,8 seiner 26 Milliarden Parameter („A4B“ steht für 4 Milliarden aktive Parameter). Die Grenze setzt der Arbeitsspeicher: Beim 31B ergibt Modellgröße mal Token/s bei 5, 6 und 8 Bit jeweils rund 500 GB/s, also etwa die Speicherbandbreite des Rechners. Ein anderer Server ändert daran nichts; ein Nachtest über oMLX lief genauso schnell wie über LM Studio.
 - **Ein größeres gemma-4 als MoE gibt es nicht** (Stand Dezember 2026): Das 26B-A4B ist das einzige MoE von Google. Auf Hugging Face finden sich nur wenig genutzte Community-Umbauten mit 6 oder 8 Milliarden aktiven Parametern.
