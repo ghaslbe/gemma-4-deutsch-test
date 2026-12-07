@@ -1,6 +1,6 @@
 # Französisch
 
-Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0). Ein Lauf ohne sichtbaren Text zählt als 6,0; ein abgeschnittener Text wird nur nach der vorhandenen Sprache benotet. Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar. Ob ein Text als unbrauchbar gilt (Note 6,0), entscheidet der Lektor der jeweiligen Sprache; bei FLUNG 8B haben die Lektoren für Deutsch und Italienisch so entschieden, die für Französisch und Spanisch bei ähnlich vielen Fehlern knapp nicht (Note 5,0). Der Schlüssel zählt Fehler je Text, nicht je Wort: Kurze Texte wie die von FLUNG kommen dabei eher zu gut weg.
+Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lektor (Claude) hat je Text harte Fehler (Grammatik, Rechtschreibung, erfundene Wörter, fremde Schriftzeichen) und weiche Fehler (schiefe Wortwahl, Sinnfehler, Wortwiederholung, Tempusbruch) mit wörtlichem Zitat erfasst. Handlung und Stil zählen nicht. Aus der Fehlerzahl errechnet `noten.py` nach festem Schlüssel die Note je Text (Punkte = harte + 0,5 × weiche Fehler; bis 0,5 Punkte Note 1,0, bis 1,5 → 1,5, bis 2,5 → 2,0, bis 4 → 2,5, bis 5,5 → 3,0, bis 7,5 → 3,5, bis 10 → 4,0, bis 13 → 4,5, darüber 5,0). Ein Lauf ohne sichtbaren Text zählt als 6,0; ein abgeschnittener Text wird nur nach der vorhandenen Sprache benotet. Die Modellnote ist der Mittelwert der drei Läufe. Drei Texte sind eine kleine Stichprobe, und kein Mensch hat die Befunde gegengelesen: Unterschiede von wenigen Zehnteln sind nicht belastbar. Ob ein Text als unbrauchbar gilt (Note 6,0), entscheidet der Lektor der jeweiligen Sprache; bei FLUNG 8B haben die Lektoren für Deutsch und Italienisch so entschieden, die für Französisch und Spanisch bei ähnlich vielen Fehlern knapp nicht (Note 5,0). Der Schlüssel zählt Fehler je Text, nicht je Wort: Kurze Texte wie die von FLUNG kommen dabei eher zu gut weg. Die Texte wurden in sieben Chargen geprüft. In der letzten Charge (die vier zuletzt über LM Studio gemessenen gemma-4-Modelle) hat der Französisch-Lektor nach eigener Angabe Wortwiederholungen etwas konsequenter angestrichen als zuvor und den fehlenden Bindestrich in „fer blanc“ als harten Fehler gezählt; das kann die Französisch-Noten dieser vier Modelle um einige Zehntel verschlechtert haben.
 
 | # | Modell (Hugging Face) | Note | Kurzurteil | Wörter/s | Geschichten |
 |---|---|:---:|---|---:|---|
@@ -11,18 +11,18 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 5 | [lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-QAT-MLX-4bit) | 1,7 | Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler | 77,5 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-QAT-MLX-4bit.md) |
 | 6 | [mlx-community/gemma-4-26B-A4B-it-qat-4bit](https://huggingface.co/mlx-community/gemma-4-26B-A4B-it-qat-4bit) | 1,7 | Je Geschichte im Schnitt 0,0 harte und 3,0 weiche Fehler | 77,5 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-4bit.md) |
 | 7 | [lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-MLX-8bit) | 1,7 | Je Geschichte im Schnitt 0,3 harte und 2,7 weiche Fehler | 60,3 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-MLX-8bit.md) |
-| 8 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 1,8 | Je Geschichte im Schnitt 0,7 harte und 2,7 weiche Fehler | 85,2 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
-| 9 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 2,7 harte und 1,7 weiche Fehler | 82,7 | [Texte](geschichten/fr/gemma-4-26b-a4b-it-mxfp4.md) |
-| 10 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 3,5 | Je Geschichte im Schnitt 4,7 harte und 4,7 weiche Fehler | 58,5 | [Texte](geschichten/fr/lmstudio-community--gpt-oss-20b.md) |
-| 11 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,0 weiche Fehler | 31,3 | [Texte](geschichten/fr/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
-| 12 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 4,2 | Je Geschichte im Schnitt 7,7 harte und 7,0 weiche Fehler | 58,9 | [Texte](geschichten/fr/unsloth--gpt-oss-20b.md) |
-| 13 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 4,8 | 2 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 1,0 harte und 5,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 0,0 | [Texte](geschichten/fr/Phi-4-reasoning-plus-MLX-4bit.md) |
-| 14 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,0 | Je Geschichte im Schnitt 23,0 harte und 4,7 weiche Fehler | 3,1 | [Texte](geschichten/fr/flung-8b-MLX-8bit.md) |
-| 15 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen | 4,4 | [Texte](geschichten/fr/gemma-4-31b.md) |
-| 16 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | 30,4 | [Texte](geschichten/fr/lmstudio-community--gemma-4-26b-a4b-it.md) |
-| 17 | [lmstudio-community/gemma-4-31B-it-MLX-5bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-5bit) | – |  | 13,4 | [Texte](geschichten/fr/gemma-4-31b-it-mlx@5bit.md) |
-| 18 | [mlx-community/gemma-4-31b-it-6bit](https://huggingface.co/mlx-community/gemma-4-31b-it-6bit) | – |  | 12,0 | [Texte](geschichten/fr/gemma-4-31b-it.md) |
-| 19 | [lmstudio-community/gemma-4-31B-it-MLX-6bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-6bit) | – |  | 10,4 | [Texte](geschichten/fr/gemma-4-31b-it-mlx@6bit.md) |
+| 8 | [lmstudio-community/gemma-4-31B-it-MLX-5bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-5bit) | 1,7 | Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler | 13,4 | [Texte](geschichten/fr/gemma-4-31b-it-mlx@5bit.md) |
+| 9 | [mlx-community/gemma-4-31b-it-6bit](https://huggingface.co/mlx-community/gemma-4-31b-it-6bit) | 1,7 | Je Geschichte im Schnitt 1,0 harte und 1,3 weiche Fehler | 12,0 | [Texte](geschichten/fr/gemma-4-31b-it.md) |
+| 10 | [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) | 1,8 | Je Geschichte im Schnitt 0,7 harte und 2,7 weiche Fehler | 85,2 | [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md) |
+| 11 | [lmstudio-community/gemma-4-31B-it-MLX-6bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-6bit) | 1,8 | Je Geschichte im Schnitt 0,7 harte und 2,3 weiche Fehler | 10,4 | [Texte](geschichten/fr/gemma-4-31b-it-mlx@6bit.md) |
+| 12 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | 2,0 | Je Geschichte im Schnitt 2,0 harte und 1,3 weiche Fehler | 30,4 | [Texte](geschichten/fr/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 13 | [mlx-community/gemma-4-26b-a4b-it-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-it-mxfp4) | 2,3 | Je Geschichte im Schnitt 2,7 harte und 1,7 weiche Fehler | 82,7 | [Texte](geschichten/fr/gemma-4-26b-a4b-it-mxfp4.md) |
+| 14 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 3,5 | Je Geschichte im Schnitt 4,7 harte und 4,7 weiche Fehler | 58,5 | [Texte](geschichten/fr/lmstudio-community--gpt-oss-20b.md) |
+| 15 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,0 weiche Fehler | 31,3 | [Texte](geschichten/fr/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
+| 16 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 4,2 | Je Geschichte im Schnitt 7,7 harte und 7,0 weiche Fehler | 58,9 | [Texte](geschichten/fr/unsloth--gpt-oss-20b.md) |
+| 17 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 4,8 | 2 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 1,0 harte und 5,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 0,0 | [Texte](geschichten/fr/Phi-4-reasoning-plus-MLX-4bit.md) |
+| 18 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,0 | Je Geschichte im Schnitt 23,0 harte und 4,7 weiche Fehler | 3,1 | [Texte](geschichten/fr/flung-8b-MLX-8bit.md) |
+| 19 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen | 4,4 | [Texte](geschichten/fr/gemma-4-31b.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -159,6 +159,49 @@ Einzelnoten der Läufe: 2,0 / 1,5 / 1,5
 - „le silence devint assourdissant“ – Störende Wiederholung von «devint» im selben Satz («devint d’un bleu électrique, et le silence devint assourdissant»); besser: «se fit assourdissant».
 - „En tournant la couronne de quelques millimètres vers la gauche, le monde autour de lui changea“ – Falsch bezogenes Gérondif (nicht «le monde» dreht die Krone). Besser: «Lorsqu’il tourna la couronne …, le monde autour de lui changea».
 
+## lmstudio-community/gemma-4-31B-it-MLX-5bit – Note 1,7
+
+[lmstudio-community/gemma-4-31B-it-MLX-5bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-5bit) · [Texte](geschichten/fr/gemma-4-31b-it-mlx@5bit.md)
+
+Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler
+
+Einzelnoten der Läufe: 2,0 / 1,5 / 1,5
+
+**Harte Fehler (Auswahl)**
+
+- „boîte en fer blanc“ – Fehlender Bindestrich: «fer-blanc» (Weißblech) wird mit Bindestrich geschrieben.
+- „Julien remarut que“ – Nicht existierende Verbform; richtig: «Julien remarqua que».
+
+**Weiche Fehler (Auswahl)**
+
+- „était pour un détail troublant“ – Calque aus dem Englischen («if it weren’t for»): «si ce n’était pour un détail»; idiomatisch: «si ce n’est un détail troublant» / «n’eût été un détail troublant».
+- „En pressant ce bouton avec“ – Falsch bezogenes Gérondif (Subjekt des Hauptsatzes ist «un double fond»); zudem wird die zuvor genannte «encoche» plötzlich «ce bouton». Besser: «Lorsqu’il la pressa avec l’ongle, un double fond s’ouvrit».
+- „pointait vers un bosquet“ – Anglizismus («pointed to»); idiomatisch: «désignait/indiquait un bosquet».
+- „venait enfin de se transformer“ – Wiederholung von «enfin» in direkt benachbarten Sätzen («Le temps, enfin, pouvait … venait enfin de …», zuvor schon «Le secret était enfin révélé»); eines streichen.
+- „interrupteur, un déclic métallique résonna“ – Falsch bezogenes Gérondif («En pressant l’interrupteur, un déclic … résonna»); zudem ist «interrupteur» (elektrischer Schalter) das falsche Wort für den Knopf einer Uhr. Besser: «Lorsqu’il pressa le bouton, un déclic métallique résonna».
+- „en tournant le bouton vers la gauche, les murs de sa boutique“ – Erneut falsch bezogenes Gérondif (Subjekt «les murs»); besser: «lorsqu’il tourna le bouton vers la gauche, les murs … s’effacèrent».
+
+## mlx-community/gemma-4-31b-it-6bit – Note 1,7
+
+[mlx-community/gemma-4-31b-it-6bit](https://huggingface.co/mlx-community/gemma-4-31b-it-6bit) · [Texte](geschichten/fr/gemma-4-31b-it.md)
+
+Je Geschichte im Schnitt 1,0 harte und 1,3 weiche Fehler
+
+Einzelnoten der Läufe: 2,0 / 1,5 / 1,5
+
+**Harte Fehler (Auswahl)**
+
+- „Élias remarut un minuscule bouton“ – Nicht existierende Verbform; richtig: «Élias remarqua un minuscule bouton».
+- „un double fond secretos“ – Fremdsprachiges Wort (spanisch); richtig: «un double fond secret».
+- „il remarut une inscription minuscule“ – Nicht existierende Verbform; richtig: «il remarqua une inscription minuscule».
+
+**Weiche Fehler (Auswahl)**
+
+- „En pressant délicatement le mécanisme, un déclic sec retentit“ – Falsch bezogenes Gérondif (Subjekt «un déclic»); besser: «Lorsqu’il pressa délicatement le mécanisme, un déclic sec retentit».
+- „En pressant délicatement un minuscule levier avec sa pince, un déclic sec retentit“ – Falsch bezogenes Gérondif (Subjekt «un déclic»); besser: «Lorsqu’il pressa délicatement un levier avec sa pince, un déclic sec retentit».
+- „une minuscule encoche invisible“ – Wiederholung von «minuscule» in direkt benachbarten Sätzen («une minuscule encoche … un minuscule levier», gleich darauf «une minuscule clé»); variieren.
+- „écrit d’une écriture élégante“ – Störende Dopplung desselben Wortstamms («écrit d’une écriture»); besser: «tracé d’une écriture élégante».
+
 ## ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit – Note 1,8
 
 [ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit](https://huggingface.co/ailexleon/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit) · [Texte](geschichten/fr/gemma-4-26B-A4B-it-qat-uncensored-heretic-mlx-vlm-4Bit.md)
@@ -180,6 +223,52 @@ Einzelnoten der Läufe: 1,5 / 1,5 / 2,5
 - „le ciel de la vieille demeure“ – Sinnfehler: Ein Haus hat keinen Himmel; gemeint: «le ciel au-dessus de la vieille demeure».
 - „fatigué par les larmes et la fatigue“ – Tautologische Wiederholung («fatigué par … la fatigue»); besser: «marqué par les larmes et la fatigue».
 - „Il ne se voyait plus lui.“ – Schiefe Konstruktion; korrekt wäre «Il ne se voyait plus lui-même» oder «Ce n’était plus lui qu’il voyait».
+
+## lmstudio-community/gemma-4-31B-it-MLX-6bit – Note 1,8
+
+[lmstudio-community/gemma-4-31B-it-MLX-6bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-6bit) · [Texte](geschichten/fr/gemma-4-31b-it-mlx@6bit.md)
+
+Je Geschichte im Schnitt 0,7 harte und 2,3 weiche Fehler
+
+Einzelnoten der Läufe: 1,5 / 2,0 / 2,0
+
+**Harte Fehler (Auswahl)**
+
+- „une pétale de lys gravée“ – Falsches Genus: «pétale» ist maskulin – «un pétale de lys gravé».
+- „boîte en fer blanc“ – Fehlender Bindestrich: «fer-blanc» (Weißblech) wird mit Bindestrich geschrieben.
+
+**Weiche Fehler (Auswahl)**
+
+- „prononcer à la femme“ – Schiefe Konstruktion: «prononcer» hat kein indirektes Objekt; richtig: «les mots qu’il n’avait jamais osé dire à la femme …».
+- „une larme solitaire“ – Wiederholung von «solitaire» in direkt benachbarten Sätzen («sa vie solitaire … une larme solitaire»); eines ersetzen oder streichen.
+- „En pressant délicatement ce point, un double fond“ – Falsch bezogenes Gérondif (Subjekt «un double fond»); besser: «Lorsqu’il pressa délicatement ce point, un double fond s’ouvrit».
+- „drapés de draps blancs“ – Störende Dopplung desselben Wortstamms («drapés de draps»); besser: «recouverts de draps blancs».
+- „aiguille à reculons“ – Unidiomatisch: «à reculons» sagt man von Lebewesen, die rückwärts gehen; für einen Zeiger: «Tourne l’aiguille à rebours / en arrière».
+- „un vertige violent le saisit“ – Wiederholung von «saisit» in direkt benachbarten Sätzen («il saisit l’aiguille … un vertige violent le saisit»); besser: «un vertige violent s’empara de lui».
+
+## lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M) – Note 2,0
+
+[lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) · [Texte](geschichten/fr/lmstudio-community--gemma-4-26b-a4b-it.md)
+
+Je Geschichte im Schnitt 2,0 harte und 1,3 weiche Fehler
+
+Einzelnoten der Läufe: 2,0 / 2,5 / 1,5
+
+**Harte Fehler (Auswahl)**
+
+- „lui-un-même“ – Verstümmeltes Wort; richtig: «lui-même».
+- „peutiment“ – Nicht existierendes Wort; richtig: «peut-être».
+- „sur le toit de vieux manoir“ – Fehlender Artikel: «sur le toit du vieux manoir».
+- „montre à goupette“ – Nicht existierendes Wort; richtig: «montre à gousset».
+- „glaciale et oppressante“ – Fehlende Kongruenz: Die Adjektive beziehen sich auf «le silence» (maskulin): «glacial et oppressant».
+- „grand-uncles“ – Englisches Wort; richtig: «grand-oncle».
+
+**Weiche Fehler (Auswahl)**
+
+- „oubliés par la morsure du temps“ – Schiefe Fügung: Eine «morsure» vergisst nicht; gemeint: «effacés par la morsure du temps».
+- „des lèvres du vieil homme“ – Sinnfehler: In der Vision ist der Großvater ausdrücklich «jeune et vigoureux»; «du vieil homme» widerspricht dem. Besser: «des lèvres du jeune homme».
+- „Elias referma la lettre contre son cœur“ – Vermischte Kollokation: man «serre» etwas «contre son cœur»; richtig: «Elias replia la lettre et la serra contre son cœur».
+- „un minuscule rouleau de parchemin“ – Wiederholung von «minuscule» in direkt benachbarten Sätzen («cette cavité minuscule … un minuscule rouleau»); eines ersetzen, z. B. «un fin rouleau».
 
 ## mlx-community/gemma-4-26b-a4b-it-mxfp4 – Note 2,3
 

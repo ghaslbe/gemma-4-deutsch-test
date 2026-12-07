@@ -1,0 +1,137 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Ein Regentropfen, der gerade am Fenster herabgeglitten war, blieb mitten in der Luft hängen", "problem": "Sinnfehler: Ein Tropfen, der an der Scheibe herabgleitet, hängt nicht „mitten in der Luft“; gemeint entweder „erstarrte auf der Scheibe“ oder „ein fallender Regentropfen“."},
+      {"zitat": "die wie Wachsfiguren in ihren Regenschirmen erstarrt waren", "problem": "Falsche Präposition: „unter ihren Regenschirmen“."},
+      {"zitat": "und schloss sie fest verschlossen", "problem": "Doppelung „schloss … verschlossen“; richtig „und verschloss sie fest“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfreies, flüssiges Deutsch mit drei kleinen schiefen Stellen."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "als das Licht der Gaslaternen draußen die Scheiben in ein goldenes Licht tauchte", "problem": "Störende Wiederholung von „Licht“ im selben Satz; besser „in einen goldenen Schein tauchte“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches Deutsch; lediglich eine Wortwiederholung."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich einwandfrei: fehlerfreies, natürliches und flüssiges Deutsch."
+  },
+  "T04": {
+    "hart": [],
+    "weich": [
+      {"zitat": "ein kleiner, geheimer Fachboden sprang auf", "problem": "Falsche Wortwahl: Ein „Fachboden“ ist ein Regalbrett; gemeint „ein kleines Geheimfach“ bzw. „ein doppelter Boden“."},
+      {"zitat": "Du bist spät", "problem": "Anglizismus („You're late“); deutsch „Du bist spät dran“ bzw. „Du kommst spät“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr gutes, flüssiges Deutsch mit nur zwei kleinen Wortwahl-Schwächen."
+  },
+  "T05": {
+    "hart": [
+      {"zitat": "ein einzelner Tropfen heißem Teelichtwachs", "problem": "Falscher Kasus: „ein einzelner Tropfen heißen Teelichtwachses“ bzw. „heißes Teelichtwachs“."},
+      {"zitat": "als die Uhr langsam wieder auf drei Minuten vor Mitternacht zusteuerten", "problem": "Fehlende Kongruenz: „die Uhr … zusteuerte“ (oder „die Zeiger … zusteuerten“)."}
+    ],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Idiomatisch und flüssig erzählt, aber mit zwei eindeutigen Grammatikfehlern (Kasus, Kongruenz)."
+  },
+  "T06": {
+    "hart": [
+      {"zitat": "den gewohtes Takt", "problem": "Tippfehler und falsche Endung: „den gewohnten Takt“."},
+      {"zitat": "das moderne elektrisches Licht", "problem": "Falsche Adjektivendung: „das moderne elektrische Licht“."}
+    ],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilistisch gelungenes, idiomatisches Deutsch, getrübt durch zwei Endungs- bzw. Tippfehler."
+  },
+  "T07": {
+    "hart": [
+      {"zitat": "Das Geheimnis der silberlichen Taschenuhr", "problem": "Nicht existierendes Wort im Titel; „silbernen“."},
+      {"zitat": "sie mit Bedacht zu vergehen zu lassen", "problem": "Überzähliges „zu“: „sie mit Bedacht vergehen zu lassen“."}
+    ],
+    "weich": [
+      {"zitat": "Die Lichtstrahlen, die eben noch tanzten", "problem": "Tempus: Vorzeitigkeit („eben noch“) verlangt Plusquamperfekt, „getanzt hatten“."},
+      {"zitat": "eine Welt vollkommener Perfektion", "problem": "Pleonasmus: „vollkommen“ und „Perfektion“ sagen dasselbe; besser „eine Welt der Vollkommenheit“."},
+      {"zitat": "mit einem lauten Klirren fiel der Wassertropfen auf den Boden", "problem": "Falsche Wortwahl: Ein Wassertropfen „klirrt“ nicht; gemeint etwa „mit einem leisen Platschen“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Insgesamt gutes, flüssiges Deutsch, aber mit einem erfundenen Wort im Titel, einem überzähligen „zu“ und einigen schiefen Wortwahlen."
+  },
+  "T08": {
+    "hart": [
+      {"zitat": "gegen den harten Kopfsteinpflaster", "problem": "Falsches Genus: „gegen das harte Kopfsteinpflaster“."}
+    ],
+    "weich": [
+      {"zitat": "ihre Gesichter gefroren in Momenten der Eile", "problem": "Anglizismus („frozen“); deutsch „erstarrt in Momenten der Eile“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, lebendiges Deutsch mit einem Genusfehler und einem Anglizismus."
+  },
+  "T09": {
+    "hart": [
+      {"zitat": "die Kopfsteinpflaster glänzen ließ", "problem": "Falscher Numerus/Artikel: „das Kopfsteinpflaster glänzen ließ“."},
+      {"zitat": "Das Sekundenzeiger zuckte", "problem": "Falsches Genus: „Der Sekundenzeiger“."}
+    ],
+    "weich": [
+      {"zitat": "Mit einer vorsichtigen Pinzette drückte er", "problem": "Schiefer Bezug: Nicht die Pinzette ist vorsichtig; „Vorsichtig drückte er mit einer Pinzette“."},
+      {"zitat": "Doch je länger er die Uhr hielt, desto mehr bemerkte er, dass die silberne Oberfläche der Uhr dunkler wurde", "problem": "Störende Wiederholung von „Uhr“ im selben Satz; „ihre silberne Oberfläche“."},
+      {"zitat": "schloss sie mit einem schweren Schloss", "problem": "Störende Wiederholung „schloss … Schloss“; besser „sicherte sie mit einem schweren Schloss“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssiges, überwiegend idiomatisches Deutsch mit zwei Artikel-/Genusfehlern und einigen kleineren Unsauberkeiten."
+  },
+  "T10": {
+    "hart": [
+      {"zitat": "ein Paar, das sich in den Augen sah", "problem": "Falscher Kasus in fester Wendung: „sich in die Augen sah“."}
+    ],
+    "weich": [
+      {"zitat": "erinnerte sich Elias an die Worte", "problem": "Falsche Wortwahl: Er hat die Worte eben erst gelesen; gemeint „dachte Elias über die Worte nach“."},
+      {"zitat": "dass die gesamte Welt stillgestanden war", "problem": "Tempus/Form schief: gemeint „stillstand“ bzw. „zum Stillstand gekommen war“."},
+      {"zitat": "ein Moment vollkommener Friedfertigkeit", "problem": "Falsche Wortwahl: „Friedfertigkeit“ ist eine Charaktereigenschaft; gemeint „vollkommenen Friedens“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Gut lesbares, weitgehend korrektes Deutsch mit einem Kasusfehler und einigen ungenauen Wortwahlen."
+  },
+  "T11": {
+    "hart": [
+      {"zitat": "Das Geheimnis der silberlichen Taschenuhr", "problem": "Nicht existierendes Wort im Titel; „silbernen“."},
+      {"zitat": "Seit seinem Großvater verstorben war", "problem": "Falscher Kasus: „Seit“ ist hier Konjunktion, also „Seit sein Großvater verstorben war“."},
+      {"zitat": "das Erbe seines Großvorgängers", "problem": "Nicht existierendes Wort; gemeint „seines Großvaters“ bzw. „seines Vorgängers“."}
+    ],
+    "weich": [
+      {"zitat": "Sie war schwerer, als er sich erinnert hatte", "problem": "Englisch gefärbt („heavier than he remembered“); idiomatisch „als er sie in Erinnerung hatte“."},
+      {"zitat": "dass er nicht nur ein Handwerk erbt", "problem": "Tempusbruch ins Präsens; „geerbt hatte“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Atmosphärisch und meist idiomatisch, aber mit zwei erfundenen Wörtern, einem Kasusfehler und einem Tempusbruch."
+  },
+  "T12": {
+    "hart": [],
+    "weich": [
+      {"zitat": "In der gegenüberliegenden Straße", "problem": "Schiefe Ortsangabe; gemeint „Auf der gegenüberliegenden Straßenseite“."},
+      {"zitat": "spürte er eine starke Vibration in seiner Handfläche. Die Uhr in seiner Tasche", "problem": "Widerspruch: Die Vibration ist in der Handfläche, die Uhr aber angeblich in der Tasche."},
+      {"zitat": "die Stille des Regens war zurückgekehrt", "problem": "Sinnfehler: Regen ist ein Geräusch, keine Stille; gemeint „das Rauschen des Regens war zurückgekehrt“."},
+      {"zitat": "Sie liefen nicht mehr auf fünf vor zwölf", "problem": "Falsches Verb: Zeiger „stehen“ auf einer Uhrzeit; „Sie standen nicht mehr auf fünf vor zwölf“."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfrei und flüssig, gegen Ende jedoch mit mehreren ungenauen bzw. widersprüchlichen Formulierungen."
+  }
+}

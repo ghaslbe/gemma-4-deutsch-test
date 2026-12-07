@@ -2,7 +2,7 @@
 
 Hugging Face: [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) · Größe: 16,76 GB · Name auf dem Server: `lmstudio-community--gemma-4-26b-a4b-it`
 
-Note Italienisch: **–**
+Note Italienisch: **1,8**
 
 ## Lauf 1
 

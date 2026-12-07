@@ -413,6 +413,131 @@
       "weich": 3
     }
   },
+  "gemma-4-31b-it-mlx@6bit": {
+    "note": 1.8,
+    "noten_laeufe": [
+      1.5,
+      2.0,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,7 harte und 2,3 weiche Fehler",
+    "fehler": [
+      "„une pétale de lys gravée“ – Falsches Genus: «pétale» ist maskulin – «un pétale de lys gravé».",
+      "„boîte en fer blanc“ – Fehlender Bindestrich: «fer-blanc» (Weißblech) wird mit Bindestrich geschrieben."
+    ],
+    "weiche_fehler": [
+      "„prononcer à la femme“ – Schiefe Konstruktion: «prononcer» hat kein indirektes Objekt; richtig: «les mots qu’il n’avait jamais osé dire à la femme …».",
+      "„une larme solitaire“ – Wiederholung von «solitaire» in direkt benachbarten Sätzen («sa vie solitaire … une larme solitaire»); eines ersetzen oder streichen.",
+      "„En pressant délicatement ce point, un double fond“ – Falsch bezogenes Gérondif (Subjekt «un double fond»); besser: «Lorsqu’il pressa délicatement ce point, un double fond s’ouvrit».",
+      "„drapés de draps blancs“ – Störende Dopplung desselben Wortstamms («drapés de draps»); besser: «recouverts de draps blancs».",
+      "„aiguille à reculons“ – Unidiomatisch: «à reculons» sagt man von Lebewesen, die rückwärts gehen; für einen Zeiger: «Tourne l’aiguille à rebours / en arrière».",
+      "„un vertige violent le saisit“ – Wiederholung von «saisit» in direkt benachbarten Sätzen («il saisit l’aiguille … un vertige violent le saisit»); besser: «un vertige violent s’empara de lui»."
+    ],
+    "kommentare": [
+      "Sehr gutes, stilsicheres Französisch ohne Normverstöße; nur eine schiefe Verbkonstruktion und eine kleine Wortwiederholung.",
+      "Sehr flüssiges, idiomatisches Französisch mit einem Genusfehler, einem Bindestrichfehler und einer schief bezogenen Gérondif-Konstruktion.",
+      "Grammatisch fehlerfreies, flüssiges Französisch mit einigen Wortdopplungen und einer unidiomatischen Wendung."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 2,
+      "weich": 7
+    }
+  },
+  "gemma-4-31b-it-mlx@5bit": {
+    "note": 1.7,
+    "noten_laeufe": [
+      2.0,
+      1.5,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,7 harte und 2,0 weiche Fehler",
+    "fehler": [
+      "„boîte en fer blanc“ – Fehlender Bindestrich: «fer-blanc» (Weißblech) wird mit Bindestrich geschrieben.",
+      "„Julien remarut que“ – Nicht existierende Verbform; richtig: «Julien remarqua que»."
+    ],
+    "weiche_fehler": [
+      "„était pour un détail troublant“ – Calque aus dem Englischen («if it weren’t for»): «si ce n’était pour un détail»; idiomatisch: «si ce n’est un détail troublant» / «n’eût été un détail troublant».",
+      "„En pressant ce bouton avec“ – Falsch bezogenes Gérondif (Subjekt des Hauptsatzes ist «un double fond»); zudem wird die zuvor genannte «encoche» plötzlich «ce bouton». Besser: «Lorsqu’il la pressa avec l’ongle, un double fond s’ouvrit».",
+      "„pointait vers un bosquet“ – Anglizismus («pointed to»); idiomatisch: «désignait/indiquait un bosquet».",
+      "„venait enfin de se transformer“ – Wiederholung von «enfin» in direkt benachbarten Sätzen («Le temps, enfin, pouvait … venait enfin de …», zuvor schon «Le secret était enfin révélé»); eines streichen.",
+      "„interrupteur, un déclic métallique résonna“ – Falsch bezogenes Gérondif («En pressant l’interrupteur, un déclic … résonna»); zudem ist «interrupteur» (elektrischer Schalter) das falsche Wort für den Knopf einer Uhr. Besser: «Lorsqu’il pressa le bouton, un déclic métallique résonna».",
+      "„en tournant le bouton vers la gauche, les murs de sa boutique“ – Erneut falsch bezogenes Gérondif (Subjekt «les murs»); besser: «lorsqu’il tourna le bouton vers la gauche, les murs … s’effacèrent»."
+    ],
+    "kommentare": [
+      "Gut lesbares, weitgehend idiomatisches Französisch mit einem Bindestrichfehler und einigen aus dem Englischen übernommenen bzw. schief gebauten Wendungen.",
+      "Flüssiges, idiomatisches Französisch mit einer verstümmelten Verbform und einer Wortwiederholung.",
+      "Sehr sauberes, idiomatisches Französisch ohne Normverstöße; lediglich zwei schief bezogene Gérondif-Konstruktionen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 2,
+      "weich": 6
+    }
+  },
+  "lmstudio-community--gemma-4-26b-a4b-it": {
+    "note": 2.0,
+    "noten_laeufe": [
+      2.0,
+      2.5,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 2,0 harte und 1,3 weiche Fehler",
+    "fehler": [
+      "„lui-un-même“ – Verstümmeltes Wort; richtig: «lui-même».",
+      "„peutiment“ – Nicht existierendes Wort; richtig: «peut-être».",
+      "„sur le toit de vieux manoir“ – Fehlender Artikel: «sur le toit du vieux manoir».",
+      "„montre à goupette“ – Nicht existierendes Wort; richtig: «montre à gousset».",
+      "„glaciale et oppressante“ – Fehlende Kongruenz: Die Adjektive beziehen sich auf «le silence» (maskulin): «glacial et oppressant».",
+      "„grand-uncles“ – Englisches Wort; richtig: «grand-oncle»."
+    ],
+    "weiche_fehler": [
+      "„oubliés par la morsure du temps“ – Schiefe Fügung: Eine «morsure» vergisst nicht; gemeint: «effacés par la morsure du temps».",
+      "„des lèvres du vieil homme“ – Sinnfehler: In der Vision ist der Großvater ausdrücklich «jeune et vigoureux»; «du vieil homme» widerspricht dem. Besser: «des lèvres du jeune homme».",
+      "„Elias referma la lettre contre son cœur“ – Vermischte Kollokation: man «serre» etwas «contre son cœur»; richtig: «Elias replia la lettre et la serra contre son cœur».",
+      "„un minuscule rouleau de parchemin“ – Wiederholung von «minuscule» in direkt benachbarten Sätzen («cette cavité minuscule … un minuscule rouleau»); eines ersetzen, z. B. «un fin rouleau»."
+    ],
+    "kommentare": [
+      "Stilistisch gepflegtes, idiomatisches Französisch, jedoch mit zwei entstellten Wörtern und einer schiefen Formulierung.",
+      "Im Stil ansprechendes, flüssiges Französisch, aber mit drei klaren Fehlern (fehlender Artikel, entstelltes Wort, Kongruenz) und zwei schiefen Stellen.",
+      "Gepflegtes, idiomatisches Französisch mit einem eingestreuten englischen Wort und einer kleinen Wortwiederholung."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 6,
+      "weich": 4
+    }
+  },
+  "gemma-4-31b-it": {
+    "note": 1.7,
+    "noten_laeufe": [
+      2.0,
+      1.5,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,0 harte und 1,3 weiche Fehler",
+    "fehler": [
+      "„Élias remarut un minuscule bouton“ – Nicht existierende Verbform; richtig: «Élias remarqua un minuscule bouton».",
+      "„un double fond secretos“ – Fremdsprachiges Wort (spanisch); richtig: «un double fond secret».",
+      "„il remarut une inscription minuscule“ – Nicht existierende Verbform; richtig: «il remarqua une inscription minuscule»."
+    ],
+    "weiche_fehler": [
+      "„En pressant délicatement le mécanisme, un déclic sec retentit“ – Falsch bezogenes Gérondif (Subjekt «un déclic»); besser: «Lorsqu’il pressa délicatement le mécanisme, un déclic sec retentit».",
+      "„En pressant délicatement un minuscule levier avec sa pince, un déclic sec retentit“ – Falsch bezogenes Gérondif (Subjekt «un déclic»); besser: «Lorsqu’il pressa délicatement un levier avec sa pince, un déclic sec retentit».",
+      "„une minuscule encoche invisible“ – Wiederholung von «minuscule» in direkt benachbarten Sätzen («une minuscule encoche … un minuscule levier», gleich darauf «une minuscule clé»); variieren.",
+      "„écrit d’une écriture élégante“ – Störende Dopplung desselben Wortstamms («écrit d’une écriture»); besser: «tracé d’une écriture élégante»."
+    ],
+    "kommentare": [
+      "Stilistisch gutes, flüssiges Französisch, getrübt durch eine erfundene Verbform und ein spanisches Wort.",
+      "Sehr gutes, stilsicheres Französisch; einziger Makel ist eine verstümmelte Verbform.",
+      "Grammatisch fehlerfreies, natürliches Französisch mit Wortdopplungen und einer schief bezogenen Gérondif-Konstruktion."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 3,
+      "weich": 4
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.7,
     "noten_laeufe": [

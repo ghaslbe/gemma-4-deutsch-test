@@ -390,6 +390,112 @@
       "weich": 1
     }
   },
+  "gemma-4-31b-it": {
+    "note": 1.3,
+    "noten_laeufe": [
+      1.5,
+      1.0,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler",
+    "fehler": [
+      "„no debía ser dado cuerda“ – Ungrammatisches Passiv (das indirekte Objekt kann nicht Subjekt werden): «no se le debía dar cuerda a aquel objeto»."
+    ],
+    "weiche_fehler": [
+      "„veía quién se había sentado allí hace una hora“ – Tempusbruch in der Vergangenheitserzählung: «hacía una hora» bzw. «una hora antes» statt «hace una hora».",
+      "„una dirección que el mecanismo resistía“ – Unidiomatisch transitiv gebrauchtes «resistir» (nach engl. «resisted»); besser «una dirección a la que el mecanismo se resistía».",
+      "„como un diamante suspendido en el vacío“ – Störende Wiederholung im selben Satz («quedó suspendida … suspendido»); besser «como un diamante flotando en el vacío».",
+      "„no permitía retroceder la existencia“ – «retroceder» ist intransitiv; idiomatisch «no permitía hacer retroceder la existencia» oder «rebobinar la existencia»."
+    ],
+    "kommentare": [
+      "Sehr sauberes, flüssiges Spanisch ohne Normverstöße; nur ein kleiner Tempusbruch und eine leicht unidiomatische Verbkonstruktion.",
+      "Sauberes, natürlich klingendes Spanisch ohne Normverstöße; nur eine Wortwiederholung.",
+      "Überwiegend sauberes, flüssiges Spanisch mit einer ungrammatischen Passivkonstruktion und einem unidiomatisch gebrauchten Verb."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 1,
+      "weich": 4
+    }
+  },
+  "gemma-4-31b-it-mlx@5bit": {
+    "note": 1.3,
+    "noten_laeufe": [
+      1.5,
+      1.5,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 1,3 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„grabado con runas que no pertenecían a ningún idioma conocido y una esfera sin agujas“ – Schiefe Koordination: grammatisch wäre die Uhr auch «mit einem Zifferblatt graviert»; korrekt «… y con una esfera sin agujas».",
+      "„un mundo de estatua“ – Schiefer Singular, wirkt wie ein Versehen; gemeint «un mundo de estatuas».",
+      "„impulsado por una curiosidad impulsiva“ – Störende Wiederholung desselben Wortstamms; besser «movido por una curiosidad impulsiva».",
+      "„susurró el anciano“ – Sinnfehler: der Großvater erscheint in dieser Szene ausdrücklich «joven y vigoroso»; gemeint «susurró el abuelo»."
+    ],
+    "kommentare": [
+      "Sprachlich sehr gutes, idiomatisches Spanisch mit nur zwei kleinen Unsauberkeiten.",
+      "Sehr gutes, idiomatisches Spanisch ohne Normverstöße; nur eine Stammwiederholung und eine unpassende Bezeichnung.",
+      "Fehlerfreies, natürlich klingendes Spanisch auf muttersprachlichem Niveau."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 4
+    }
+  },
+  "gemma-4-31b-it-mlx@6bit": {
+    "note": 1.2,
+    "noten_laeufe": [
+      1.0,
+      1.5,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,3 harte und 0,3 weiche Fehler",
+    "fehler": [
+      "„la estructura de quien somos“ – Fehlende Numeruskongruenz zwischen Relativpronomen und Verb: «la estructura de quienes somos»."
+    ],
+    "weiche_fehler": [
+      "„El mundo giró violentamente y volvió a despertar“ – Bezugsfehler: grammatisch «erwacht» die Welt, gemeint ist Julián; besser «El mundo giró violentamente y Julián despertó en el silencio de su taller»."
+    ],
+    "kommentare": [
+      "Fehlerfreies, idiomatisches und stilistisch sicheres Spanisch.",
+      "Flüssiges, stilistisch sicheres Spanisch mit einem Kongruenzfehler und einem verrutschten Satzsubjekt.",
+      "Fehlerfreies, flüssiges Spanisch auf muttersprachlichem Niveau."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 1,
+      "weich": 1
+    }
+  },
+  "lmstudio-community--gemma-4-26b-a4b-it": {
+    "note": 1.5,
+    "noten_laeufe": [
+      2.0,
+      1.0,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,0 harte und 0,3 weiche Fehler",
+    "fehler": [
+      "„un latido que no seguían las leyes“ – Fehlende Numeruskongruenz: Subjekt ist «un latido», also «que no seguía las leyes».",
+      "„la memoria es su dueño“ – Fehlende Genuskongruenz des Prädikatsnomens mit dem femininen Subjekt: «la memoria es su dueña».",
+      "„cualquier otra reliquidad“ – Nicht existierendes Wort: korrekt «cualquier otra reliquia»."
+    ],
+    "weiche_fehler": [
+      "„bajo el manto de la negligencia“ – Falscher Freund zu engl. «neglect»: gemeint ist Vernachlässigung, also «bajo el manto del abandono» oder «del descuido»."
+    ],
+    "kommentare": [
+      "Stilistisch gelungenes, idiomatisches Spanisch, getrübt nur durch zwei Kongruenzfehler.",
+      "Fehlerfreies, flüssiges und stilistisch sicheres Spanisch ohne beanstandbare Stellen.",
+      "Stilistisch elegantes, idiomatisches Spanisch mit einem erfundenen Wort und einem Anglizismus."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 3,
+      "weich": 1
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.3,
     "noten_laeufe": [

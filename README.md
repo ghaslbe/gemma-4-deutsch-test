@@ -1,7 +1,7 @@
 # gemma-4-deutsch-test
 
 Welches lokale Modell schreibt am besten Deutsch (und Englisch, Italienisch, Französisch, Spanisch), und welches ist am schnellsten?
-Getestet wurden acht gemma-4-Varianten und Phi-4 (über oMLX) sowie drei gpt-oss-20b-Varianten (über LM Studio) auf einem Apple M5 Max (128 GB), dazu FLUNG 8B von Black Forest Labs (MLX-Skript auf einem M1 Max).
+Getestet wurden acht gemma-4-Varianten und Phi-4 (über oMLX) sowie fünf weitere gemma-4-Varianten und drei gpt-oss-20b-Varianten (über LM Studio) auf einem Apple M5 Max (128 GB), dazu FLUNG 8B von Black Forest Labs (MLX-Skript auf einem M1 Max).
 Aufgabe: eine Kurzgeschichte zu „Das Geheimnis der silbernen Taschenuhr“, in fünf Sprachen, je drei Läufe.
 
 **Ergebnisse: [github/README.md](github/README.md)**

@@ -1,0 +1,112 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "veía quién se había sentado allí hace una hora", "problem": "Tempusbruch in der Vergangenheitserzählung: «hacía una hora» bzw. «una hora antes» statt «hace una hora»."},
+      {"zitat": "una dirección que el mecanismo resistía", "problem": "Unidiomatisch transitiv gebrauchtes «resistir» (nach engl. «resisted»); besser «una dirección a la que el mecanismo se resistía»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, flüssiges Spanisch ohne Normverstöße; nur ein kleiner Tempusbruch und eine leicht unidiomatische Verbkonstruktion."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "grabado con runas que no pertenecían a ningún idioma conocido y una esfera sin agujas", "problem": "Schiefe Koordination: grammatisch wäre die Uhr auch «mit einem Zifferblatt graviert»; korrekt «… y con una esfera sin agujas»."},
+      {"zitat": "un mundo de estatua", "problem": "Schiefer Singular, wirkt wie ein Versehen; gemeint «un mundo de estatuas»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich sehr gutes, idiomatisches Spanisch mit nur zwei kleinen Unsauberkeiten."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "la estructura de quien somos", "problem": "Fehlende Numeruskongruenz zwischen Relativpronomen und Verb: «la estructura de quienes somos»."}
+    ],
+    "weich": [
+      {"zitat": "El mundo giró violentamente y volvió a despertar", "problem": "Bezugsfehler: grammatisch «erwacht» die Welt, gemeint ist Julián; besser «El mundo giró violentamente y Julián despertó en el silencio de su taller»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssiges, stilistisch sicheres Spanisch mit einem Kongruenzfehler und einem verrutschten Satzsubjekt."
+  },
+  "T04": {
+    "hart": [
+      {"zitat": "un latido que no seguían las leyes", "problem": "Fehlende Numeruskongruenz: Subjekt ist «un latido», also «que no seguía las leyes»."},
+      {"zitat": "la memoria es su dueño", "problem": "Fehlende Genuskongruenz des Prädikatsnomens mit dem femininen Subjekt: «la memoria es su dueña»."}
+    ],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilistisch gelungenes, idiomatisches Spanisch, getrübt nur durch zwei Kongruenzfehler."
+  },
+  "T05": {
+    "hart": [],
+    "weich": [
+      {"zitat": "como un diamante suspendido en el vacío", "problem": "Störende Wiederholung im selben Satz («quedó suspendida … suspendido»); besser «como un diamante flotando en el vacío»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sauberes, natürlich klingendes Spanisch ohne Normverstöße; nur eine Wortwiederholung."
+  },
+  "T06": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, flüssiges Spanisch auf muttersprachlichem Niveau."
+  },
+  "T07": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, idiomatisches und stilistisch sicheres Spanisch."
+  },
+  "T08": {
+    "hart": [
+      {"zitat": "no debía ser dado cuerda", "problem": "Ungrammatisches Passiv (das indirekte Objekt kann nicht Subjekt werden): «no se le debía dar cuerda a aquel objeto»."}
+    ],
+    "weich": [
+      {"zitat": "no permitía retroceder la existencia", "problem": "«retroceder» ist intransitiv; idiomatisch «no permitía hacer retroceder la existencia» oder «rebobinar la existencia»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Überwiegend sauberes, flüssiges Spanisch mit einer ungrammatischen Passivkonstruktion und einem unidiomatisch gebrauchten Verb."
+  },
+  "T09": {
+    "hart": [],
+    "weich": [
+      {"zitat": "impulsado por una curiosidad impulsiva", "problem": "Störende Wiederholung desselben Wortstamms; besser «movido por una curiosidad impulsiva»."},
+      {"zitat": "susurró el anciano", "problem": "Sinnfehler: der Großvater erscheint in dieser Szene ausdrücklich «joven y vigoroso»; gemeint «susurró el abuelo»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr gutes, idiomatisches Spanisch ohne Normverstöße; nur eine Stammwiederholung und eine unpassende Bezeichnung."
+  },
+  "T10": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, natürlich klingendes Spanisch auf muttersprachlichem Niveau."
+  },
+  "T11": {
+    "hart": [
+      {"zitat": "cualquier otra reliquidad", "problem": "Nicht existierendes Wort: korrekt «cualquier otra reliquia»."}
+    ],
+    "weich": [
+      {"zitat": "bajo el manto de la negligencia", "problem": "Falscher Freund zu engl. «neglect»: gemeint ist Vernachlässigung, also «bajo el manto del abandono» oder «del descuido»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilistisch elegantes, idiomatisches Spanisch mit einem erfundenen Wort und einem Anglizismus."
+  },
+  "T12": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, flüssiges und stilistisch sicheres Spanisch ohne beanstandbare Stellen."
+  }
+}

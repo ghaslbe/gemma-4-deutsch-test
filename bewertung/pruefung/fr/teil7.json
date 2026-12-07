@@ -1,0 +1,139 @@
+{
+  "T01": {
+    "hart": [],
+    "weich": [
+      {"zitat": "drapés de draps blancs", "problem": "Störende Dopplung desselben Wortstamms («drapés de draps»); besser: «recouverts de draps blancs»."},
+      {"zitat": "aiguille à reculons", "problem": "Unidiomatisch: «à reculons» sagt man von Lebewesen, die rückwärts gehen; für einen Zeiger: «Tourne l’aiguille à rebours / en arrière»."},
+      {"zitat": "un vertige violent le saisit", "problem": "Wiederholung von «saisit» in direkt benachbarten Sätzen («il saisit l’aiguille … un vertige violent le saisit»); besser: «un vertige violent s’empara de lui»."},
+      {"zitat": "passée dans le passé", "problem": "Störende Dopplung («passée dans le passé»); besser: «Chaque seconde vécue dans le passé»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfreies, flüssiges Französisch mit einigen Wortdopplungen und einer unidiomatischen Wendung."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "interrupteur, un déclic métallique résonna", "problem": "Falsch bezogenes Gérondif («En pressant l’interrupteur, un déclic … résonna»); zudem ist «interrupteur» (elektrischer Schalter) das falsche Wort für den Knopf einer Uhr. Besser: «Lorsqu’il pressa le bouton, un déclic métallique résonna»."},
+      {"zitat": "en tournant le bouton vers la gauche, les murs de sa boutique", "problem": "Erneut falsch bezogenes Gérondif (Subjekt «les murs»); besser: «lorsqu’il tourna le bouton vers la gauche, les murs … s’effacèrent»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, idiomatisches Französisch ohne Normverstöße; lediglich zwei schief bezogene Gérondif-Konstruktionen."
+  },
+  "T03": {
+    "hart": [],
+    "weich": [
+      {"zitat": "prononcer à la femme", "problem": "Schiefe Konstruktion: «prononcer» hat kein indirektes Objekt; richtig: «les mots qu’il n’avait jamais osé dire à la femme …»."},
+      {"zitat": "une larme solitaire", "problem": "Wiederholung von «solitaire» in direkt benachbarten Sätzen («sa vie solitaire … une larme solitaire»); eines ersetzen oder streichen."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr gutes, stilsicheres Französisch ohne Normverstöße; nur eine schiefe Verbkonstruktion und eine kleine Wortwiederholung."
+  },
+  "T04": {
+    "hart": [
+      {"zitat": "grand-uncles", "problem": "Englisches Wort; richtig: «grand-oncle»."}
+    ],
+    "weich": [
+      {"zitat": "un minuscule rouleau de parchemin", "problem": "Wiederholung von «minuscule» in direkt benachbarten Sätzen («cette cavité minuscule … un minuscule rouleau»); eines ersetzen, z. B. «un fin rouleau»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Gepflegtes, idiomatisches Französisch mit einem eingestreuten englischen Wort und einer kleinen Wortwiederholung."
+  },
+  "T05": {
+    "hart": [
+      {"zitat": "Julien remarut que", "problem": "Nicht existierende Verbform; richtig: «Julien remarqua que»."}
+    ],
+    "weich": [
+      {"zitat": "venait enfin de se transformer", "problem": "Wiederholung von «enfin» in direkt benachbarten Sätzen («Le temps, enfin, pouvait … venait enfin de …», zuvor schon «Le secret était enfin révélé»); eines streichen."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssiges, idiomatisches Französisch mit einer verstümmelten Verbform und einer Wortwiederholung."
+  },
+  "T06": {
+    "hart": [
+      {"zitat": "boîte en fer blanc", "problem": "Fehlender Bindestrich: «fer-blanc» (Weißblech) wird mit Bindestrich geschrieben."}
+    ],
+    "weich": [
+      {"zitat": "était pour un détail troublant", "problem": "Calque aus dem Englischen («if it weren’t for»): «si ce n’était pour un détail»; idiomatisch: «si ce n’est un détail troublant» / «n’eût été un détail troublant»."},
+      {"zitat": "En pressant ce bouton avec", "problem": "Falsch bezogenes Gérondif (Subjekt des Hauptsatzes ist «un double fond»); zudem wird die zuvor genannte «encoche» plötzlich «ce bouton». Besser: «Lorsqu’il la pressa avec l’ongle, un double fond s’ouvrit»."},
+      {"zitat": "pointait vers un bosquet", "problem": "Anglizismus («pointed to»); idiomatisch: «désignait/indiquait un bosquet»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Gut lesbares, weitgehend idiomatisches Französisch mit einem Bindestrichfehler und einigen aus dem Englischen übernommenen bzw. schief gebauten Wendungen."
+  },
+  "T07": {
+    "hart": [
+      {"zitat": "Élias remarut un minuscule bouton", "problem": "Nicht existierende Verbform; richtig: «Élias remarqua un minuscule bouton»."},
+      {"zitat": "un double fond secretos", "problem": "Fremdsprachiges Wort (spanisch); richtig: «un double fond secret»."}
+    ],
+    "weich": [
+      {"zitat": "En pressant délicatement le mécanisme, un déclic sec retentit", "problem": "Falsch bezogenes Gérondif (Subjekt «un déclic»); besser: «Lorsqu’il pressa délicatement le mécanisme, un déclic sec retentit»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilistisch gutes, flüssiges Französisch, getrübt durch eine erfundene Verbform und ein spanisches Wort."
+  },
+  "T08": {
+    "hart": [],
+    "weich": [
+      {"zitat": "En pressant délicatement un minuscule levier avec sa pince, un déclic sec retentit", "problem": "Falsch bezogenes Gérondif (Subjekt «un déclic»); besser: «Lorsqu’il pressa délicatement un levier avec sa pince, un déclic sec retentit»."},
+      {"zitat": "une minuscule encoche invisible", "problem": "Wiederholung von «minuscule» in direkt benachbarten Sätzen («une minuscule encoche … un minuscule levier», gleich darauf «une minuscule clé»); variieren."},
+      {"zitat": "écrit d’une écriture élégante", "problem": "Störende Dopplung desselben Wortstamms («écrit d’une écriture»); besser: «tracé d’une écriture élégante»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfreies, natürliches Französisch mit Wortdopplungen und einer schief bezogenen Gérondif-Konstruktion."
+  },
+  "T09": {
+    "hart": [
+      {"zitat": "sur le toit de vieux manoir", "problem": "Fehlender Artikel: «sur le toit du vieux manoir»."},
+      {"zitat": "montre à goupette", "problem": "Nicht existierendes Wort; richtig: «montre à gousset»."},
+      {"zitat": "glaciale et oppressante", "problem": "Fehlende Kongruenz: Die Adjektive beziehen sich auf «le silence» (maskulin): «glacial et oppressant»."}
+    ],
+    "weich": [
+      {"zitat": "des lèvres du vieil homme", "problem": "Sinnfehler: In der Vision ist der Großvater ausdrücklich «jeune et vigoureux»; «du vieil homme» widerspricht dem. Besser: «des lèvres du jeune homme»."},
+      {"zitat": "Elias referma la lettre contre son cœur", "problem": "Vermischte Kollokation: man «serre» etwas «contre son cœur»; richtig: «Elias replia la lettre et la serra contre son cœur»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Im Stil ansprechendes, flüssiges Französisch, aber mit drei klaren Fehlern (fehlender Artikel, entstelltes Wort, Kongruenz) und zwei schiefen Stellen."
+  },
+  "T10": {
+    "hart": [
+      {"zitat": "une pétale de lys gravée", "problem": "Falsches Genus: «pétale» ist maskulin – «un pétale de lys gravé»."},
+      {"zitat": "boîte en fer blanc", "problem": "Fehlender Bindestrich: «fer-blanc» (Weißblech) wird mit Bindestrich geschrieben."}
+    ],
+    "weich": [
+      {"zitat": "En pressant délicatement ce point, un double fond", "problem": "Falsch bezogenes Gérondif (Subjekt «un double fond»); besser: «Lorsqu’il pressa délicatement ce point, un double fond s’ouvrit»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr flüssiges, idiomatisches Französisch mit einem Genusfehler, einem Bindestrichfehler und einer schief bezogenen Gérondif-Konstruktion."
+  },
+  "T11": {
+    "hart": [
+      {"zitat": "il remarut une inscription minuscule", "problem": "Nicht existierende Verbform; richtig: «il remarqua une inscription minuscule»."}
+    ],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr gutes, stilsicheres Französisch; einziger Makel ist eine verstümmelte Verbform."
+  },
+  "T12": {
+    "hart": [
+      {"zitat": "lui-un-même", "problem": "Verstümmeltes Wort; richtig: «lui-même»."},
+      {"zitat": "peutiment", "problem": "Nicht existierendes Wort; richtig: «peut-être»."}
+    ],
+    "weich": [
+      {"zitat": "oubliés par la morsure du temps", "problem": "Schiefe Fügung: Eine «morsure» vergisst nicht; gemeint: «effacés par la morsure du temps»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilistisch gepflegtes, idiomatisches Französisch, jedoch mit zwei entstellten Wörtern und einer schiefen Formulierung."
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "ritmode", "problem": "Nicht existierendes Wort; korrekt «ritmico» («quel battito ritmico»)."}
+    ],
+    "weich": [
+      {"zitat": "come un piccolo cuore d'argento", "problem": "Störende Wiederholung von «d'argento» im selben Satz (direkt nach «l'orologio da taschino d'argento»)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr gutes, stilsicheres Italienisch; ein einzelnes verunglücktes Wort und eine kleine Wiederholung."
+  },
+  "T02": {
+    "hart": [
+      {"zitat": "per quello che sembrarono ore", "problem": "Kongruenzfehler; korrekt «per quelle che sembrarono ore»."}
+    ],
+    "weich": [
+      {"zitat": "un minuscolo slot quadrato", "problem": "Unpassender Anglizismus und schiefer Vergleich («simile a quello di una vecchia pellicola»); idiomatisch «un minuscolo vano / alloggiamento quadrato»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssiges, idiomatisches Italienisch mit einem Kongruenzfehler und einem deplatzierten Anglizismus."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "dodici e un quarto di un pomeriggio", "problem": "Fehlender Artikel bei der Uhrzeit; korrekt «le dodici e un quarto di un pomeriggio di luglio»."}
+    ],
+    "weich": [
+      {"zitat": "angolo giusto", "problem": "Calque von «at the right angle»; idiomatisch «se osservati dall'angolazione giusta»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sauberes, natürlich klingendes Italienisch mit nur zwei kleinen Beanstandungen."
+  },
+  "T04": {
+    "hart": [
+      {"zitat": "legno massiccia", "problem": "Kongruenzfehler; korrekt «legno massiccio»."}
+    ],
+    "weich": [
+      {"zitat": "Elia gelò", "problem": "Calque von «froze»; idiomatisch «Elia raggelò / si irrigidì»."},
+      {"zitat": "inattaccabile striatura", "problem": "Falsche Wortwahl: «inattaccabile» (unangreifbar) passt nicht zu einer Haarsträhne; gemeint etwa «indelebile»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Gutes Erzählitalienisch mit einem Kongruenzfehler und zwei schiefen Wortwahlen."
+  },
+  "T05": {
+    "hart": [
+      {"zitat": "Il segata", "problem": "Falsches Wort im Titel; korrekt «Il segreto»."},
+      {"zitat": "sembraramente", "problem": "Nicht existierendes Wort; korrekt «sembrarono dissolversi» bzw. «apparentemente si dissolsero»."}
+    ],
+    "weich": [
+      {"zitat": "iniziò a sbiadire", "problem": "Wortwiederholung im selben Satz nach «Le lancette iniziarono a scivolare»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Im Fließtext sehr gutes Italienisch, aber mit zwei auffälligen Wortentstellungen, eine davon im Titel."
+  },
+  "T06": {
+    "hart": [
+      {"zitat": "un’impulso irrazionale", "problem": "Falscher Apostroph vor maskulinem Substantiv; korrekt «un impulso irrazionale»."}
+    ],
+    "weich": [
+      {"zitat": "congelata in un sorriso mentre guardava", "problem": "Störende Wiederholung «mentre … mentre» im selben Satz; besser «congelata in un sorriso rivolto al suo amato»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich sicher und idiomatisch; nur ein Apostrophfehler und eine kleine stilistische Dopplung."
+  },
+  "T07": {
+    "hart": [
+      {"zitat": "siCincinino", "problem": "Entstelltes, nicht existierendes Wort; gemeint etwa «che le cose si compiano / maturino»."}
+    ],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Durchweg sauberes, idiomatisches Italienisch mit einem einzigen entstellten Wort."
+  },
+  "T08": {
+    "hart": [],
+    "weich": [
+      {"zitat": "combattevano spazio", "problem": "Unidiomatische Konstruktion; korrekt «si contendevano lo spazio con le prime automobili»."},
+      {"zitat": "passato nel passato", "problem": "Störende Wortwiederholung; besser «ogni minuto trascorso nel passato»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfreies, flüssiges Italienisch mit zwei kleinen stilistischen Schwächen."
+  },
+  "T09": {
+    "hart": [],
+    "weich": [
+      {"zitat": "sfocando in un cerchio", "problem": "Calque von «blurring into»: «sfocare» ist transitiv; idiomatisch «confondendosi in un cerchio d'argento»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, natürlich klingendes Italienisch praktisch ohne Beanstandungen."
+  },
+  "T10": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, flüssiges und idiomatisches Italienisch auf muttersprachlichem Niveau."
+  },
+  "T11": {
+    "hart": [],
+    "weich": [
+      {"zitat": "angolo giusto", "problem": "Calque von «at the right angle»; idiomatisch «se osservati dall'angolazione giusta»."},
+      {"zitat": "una chiave d'oro minuscola", "problem": "Wortwiederholung im selben Satz nach «un minuscolo scomparto»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sauberes, idiomatisches Italienisch ohne Normverstöße; nur zwei kleine stilistische Unschärfen."
+  },
+  "T12": {
+    "hart": [],
+    "weich": [
+      {"zitat": "stava concentrato su", "problem": "Unüblicher (regionaler) Gebrauch von «stare»; standardsprachlich «era concentrato su»."},
+      {"zitat": "io sono nel futuro", "problem": "Sinnfehler: Er befindet sich in der Vergangenheit; gemeint «io vengo dal futuro»."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssiges, korrektes Italienisch mit einer leicht regionalen Wendung und einem kleinen Sinnfehler in der Figurenrede."
+  }
+}

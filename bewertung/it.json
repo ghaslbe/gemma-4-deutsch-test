@@ -411,6 +411,119 @@
       "weich": 4
     }
   },
+  "lmstudio-community--gemma-4-26b-a4b-it": {
+    "note": 1.8,
+    "noten_laeufe": [
+      2.0,
+      2.0,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,3 harte und 1,3 weiche Fehler",
+    "fehler": [
+      "„legno massiccia“ – Kongruenzfehler; korrekt «legno massiccio».",
+      "„Il segata“ – Falsches Wort im Titel; korrekt «Il segreto».",
+      "„sembraramente“ – Nicht existierendes Wort; korrekt «sembrarono dissolversi» bzw. «apparentemente si dissolsero».",
+      "„ritmode“ – Nicht existierendes Wort; korrekt «ritmico» («quel battito ritmico»)."
+    ],
+    "weiche_fehler": [
+      "„Elia gelò“ – Calque von «froze»; idiomatisch «Elia raggelò / si irrigidì».",
+      "„inattaccabile striatura“ – Falsche Wortwahl: «inattaccabile» (unangreifbar) passt nicht zu einer Haarsträhne; gemeint etwa «indelebile».",
+      "„iniziò a sbiadire“ – Wortwiederholung im selben Satz nach «Le lancette iniziarono a scivolare».",
+      "„come un piccolo cuore d'argento“ – Störende Wiederholung von «d'argento» im selben Satz (direkt nach «l'orologio da taschino d'argento»)."
+    ],
+    "kommentare": [
+      "Gutes Erzählitalienisch mit einem Kongruenzfehler und zwei schiefen Wortwahlen.",
+      "Im Fließtext sehr gutes Italienisch, aber mit zwei auffälligen Wortentstellungen, eine davon im Titel.",
+      "Sehr gutes, stilsicheres Italienisch; ein einzelnes verunglücktes Wort und eine kleine Wiederholung."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 4,
+      "weich": 4
+    }
+  },
+  "gemma-4-31b-it-mlx@6bit": {
+    "note": 1.5,
+    "noten_laeufe": [
+      1.5,
+      1.5,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,0 harte und 1,0 weiche Fehler",
+    "fehler": [
+      "„dodici e un quarto di un pomeriggio“ – Fehlender Artikel bei der Uhrzeit; korrekt «le dodici e un quarto di un pomeriggio di luglio».",
+      "„per quello che sembrarono ore“ – Kongruenzfehler; korrekt «per quelle che sembrarono ore».",
+      "„un’impulso irrazionale“ – Falscher Apostroph vor maskulinem Substantiv; korrekt «un impulso irrazionale»."
+    ],
+    "weiche_fehler": [
+      "„angolo giusto“ – Calque von «at the right angle»; idiomatisch «se osservati dall'angolazione giusta».",
+      "„un minuscolo slot quadrato“ – Unpassender Anglizismus und schiefer Vergleich («simile a quello di una vecchia pellicola»); idiomatisch «un minuscolo vano / alloggiamento quadrato».",
+      "„congelata in un sorriso mentre guardava“ – Störende Wiederholung «mentre … mentre» im selben Satz; besser «congelata in un sorriso rivolto al suo amato»."
+    ],
+    "kommentare": [
+      "Sauberes, natürlich klingendes Italienisch mit nur zwei kleinen Beanstandungen.",
+      "Flüssiges, idiomatisches Italienisch mit einem Kongruenzfehler und einem deplatzierten Anglizismus.",
+      "Sprachlich sicher und idiomatisch; nur ein Apostrophfehler und eine kleine stilistische Dopplung."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 3,
+      "weich": 3
+    }
+  },
+  "gemma-4-31b-it-mlx@5bit": {
+    "note": 1.5,
+    "noten_laeufe": [
+      1.5,
+      1.5,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,3 harte und 1,3 weiche Fehler",
+    "fehler": [
+      "„siCincinino“ – Entstelltes, nicht existierendes Wort; gemeint etwa «che le cose si compiano / maturino»."
+    ],
+    "weiche_fehler": [
+      "„angolo giusto“ – Calque von «at the right angle»; idiomatisch «se osservati dall'angolazione giusta».",
+      "„una chiave d'oro minuscola“ – Wortwiederholung im selben Satz nach «un minuscolo scomparto».",
+      "„combattevano spazio“ – Unidiomatische Konstruktion; korrekt «si contendevano lo spazio con le prime automobili».",
+      "„passato nel passato“ – Störende Wortwiederholung; besser «ogni minuto trascorso nel passato»."
+    ],
+    "kommentare": [
+      "Sauberes, idiomatisches Italienisch ohne Normverstöße; nur zwei kleine stilistische Unschärfen.",
+      "Durchweg sauberes, idiomatisches Italienisch mit einem einzigen entstellten Wort.",
+      "Grammatisch fehlerfreies, flüssiges Italienisch mit zwei kleinen stilistischen Schwächen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 1,
+      "weich": 4
+    }
+  },
+  "gemma-4-31b-it": {
+    "note": 1.2,
+    "noten_laeufe": [
+      1.0,
+      1.5,
+      1.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 1,0 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„sfocando in un cerchio“ – Calque von «blurring into»: «sfocare» ist transitiv; idiomatisch «confondendosi in un cerchio d'argento».",
+      "„stava concentrato su“ – Unüblicher (regionaler) Gebrauch von «stare»; standardsprachlich «era concentrato su».",
+      "„io sono nel futuro“ – Sinnfehler: Er befindet sich in der Vergangenheit; gemeint «io vengo dal futuro»."
+    ],
+    "kommentare": [
+      "Sehr sauberes, natürlich klingendes Italienisch praktisch ohne Beanstandungen.",
+      "Flüssiges, korrektes Italienisch mit einer leicht regionalen Wendung und einem kleinen Sinnfehler in der Figurenrede.",
+      "Fehlerfreies, flüssiges und idiomatisches Italienisch auf muttersprachlichem Niveau."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 3
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 1.8,
     "noten_laeufe": [

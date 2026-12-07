@@ -2,7 +2,7 @@
 
 Hugging Face: [lmstudio-community/gemma-4-31B-it-MLX-5bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-5bit) · Größe: 22,28 GB · Name auf dem Server: `gemma-4-31b-it-mlx@5bit`
 
-Note Deutsch: **–**
+Note Deutsch: **1,8**
 
 ## Lauf 1
 

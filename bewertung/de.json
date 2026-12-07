@@ -446,6 +446,131 @@
       "weich": 9
     }
   },
+  "gemma-4-31b-it-mlx@5bit": {
+    "note": 1.8,
+    "noten_laeufe": [
+      1.5,
+      2.0,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,0 harte und 2,0 weiche Fehler",
+    "fehler": [
+      "„ein einzelner Tropfen heißem Teelichtwachs“ – Falscher Kasus: „ein einzelner Tropfen heißen Teelichtwachses“ bzw. „heißes Teelichtwachs“.",
+      "„als die Uhr langsam wieder auf drei Minuten vor Mitternacht zusteuerten“ – Fehlende Kongruenz: „die Uhr … zusteuerte“ (oder „die Zeiger … zusteuerten“).",
+      "„ein Paar, das sich in den Augen sah“ – Falscher Kasus in fester Wendung: „sich in die Augen sah“."
+    ],
+    "weiche_fehler": [
+      "„Ein Regentropfen, der gerade am Fenster herabgeglitten war, blieb mitten in der Luft hängen“ – Sinnfehler: Ein Tropfen, der an der Scheibe herabgleitet, hängt nicht „mitten in der Luft“; gemeint entweder „erstarrte auf der Scheibe“ oder „ein fallender Regentropfen“.",
+      "„die wie Wachsfiguren in ihren Regenschirmen erstarrt waren“ – Falsche Präposition: „unter ihren Regenschirmen“.",
+      "„und schloss sie fest verschlossen“ – Doppelung „schloss … verschlossen“; richtig „und verschloss sie fest“.",
+      "„erinnerte sich Elias an die Worte“ – Falsche Wortwahl: Er hat die Worte eben erst gelesen; gemeint „dachte Elias über die Worte nach“.",
+      "„dass die gesamte Welt stillgestanden war“ – Tempus/Form schief: gemeint „stillstand“ bzw. „zum Stillstand gekommen war“.",
+      "„ein Moment vollkommener Friedfertigkeit“ – Falsche Wortwahl: „Friedfertigkeit“ ist eine Charaktereigenschaft; gemeint „vollkommenen Friedens“."
+    ],
+    "kommentare": [
+      "Grammatisch fehlerfreies, flüssiges Deutsch mit drei kleinen schiefen Stellen.",
+      "Idiomatisch und flüssig erzählt, aber mit zwei eindeutigen Grammatikfehlern (Kasus, Kongruenz).",
+      "Gut lesbares, weitgehend korrektes Deutsch mit einem Kasusfehler und einigen ungenauen Wortwahlen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 3,
+      "weich": 6
+    }
+  },
+  "gemma-4-31b-it-mlx@6bit": {
+    "note": 1.5,
+    "noten_laeufe": [
+      2.0,
+      1.0,
+      1.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 0,0 harte und 2,3 weiche Fehler",
+    "fehler": [],
+    "weiche_fehler": [
+      "„In der gegenüberliegenden Straße“ – Schiefe Ortsangabe; gemeint „Auf der gegenüberliegenden Straßenseite“.",
+      "„spürte er eine starke Vibration in seiner Handfläche. Die Uhr in seiner Tasche“ – Widerspruch: Die Vibration ist in der Handfläche, die Uhr aber angeblich in der Tasche.",
+      "„die Stille des Regens war zurückgekehrt“ – Sinnfehler: Regen ist ein Geräusch, keine Stille; gemeint „das Rauschen des Regens war zurückgekehrt“.",
+      "„Sie liefen nicht mehr auf fünf vor zwölf“ – Falsches Verb: Zeiger „stehen“ auf einer Uhrzeit; „Sie standen nicht mehr auf fünf vor zwölf“.",
+      "„als das Licht der Gaslaternen draußen die Scheiben in ein goldenes Licht tauchte“ – Störende Wiederholung von „Licht“ im selben Satz; besser „in einen goldenen Schein tauchte“.",
+      "„ein kleiner, geheimer Fachboden sprang auf“ – Falsche Wortwahl: Ein „Fachboden“ ist ein Regalbrett; gemeint „ein kleines Geheimfach“ bzw. „ein doppelter Boden“."
+    ],
+    "kommentare": [
+      "Grammatisch fehlerfrei und flüssig, gegen Ende jedoch mit mehreren ungenauen bzw. widersprüchlichen Formulierungen.",
+      "Sehr sauberes, idiomatisches Deutsch; lediglich eine Wortwiederholung.",
+      "Sehr gutes, flüssiges Deutsch mit nur zwei kleinen Wortwahl-Schwächen."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 0,
+      "weich": 7
+    }
+  },
+  "gemma-4-31b-it": {
+    "note": 1.7,
+    "noten_laeufe": [
+      1.0,
+      1.5,
+      2.5
+    ],
+    "kurz": "Je Geschichte im Schnitt 1,0 harte und 1,3 weiche Fehler",
+    "fehler": [
+      "„gegen den harten Kopfsteinpflaster“ – Falsches Genus: „gegen das harte Kopfsteinpflaster“.",
+      "„die Kopfsteinpflaster glänzen ließ“ – Falscher Numerus/Artikel: „das Kopfsteinpflaster glänzen ließ“.",
+      "„Das Sekundenzeiger zuckte“ – Falsches Genus: „Der Sekundenzeiger“."
+    ],
+    "weiche_fehler": [
+      "„ihre Gesichter gefroren in Momenten der Eile“ – Anglizismus („frozen“); deutsch „erstarrt in Momenten der Eile“.",
+      "„Mit einer vorsichtigen Pinzette drückte er“ – Schiefer Bezug: Nicht die Pinzette ist vorsichtig; „Vorsichtig drückte er mit einer Pinzette“.",
+      "„Doch je länger er die Uhr hielt, desto mehr bemerkte er, dass die silberne Oberfläche der Uhr dunkler wurde“ – Störende Wiederholung von „Uhr“ im selben Satz; „ihre silberne Oberfläche“.",
+      "„schloss sie mit einem schweren Schloss“ – Störende Wiederholung „schloss … Schloss“; besser „sicherte sie mit einem schweren Schloss“."
+    ],
+    "kommentare": [
+      "Sprachlich einwandfrei: fehlerfreies, natürliches und flüssiges Deutsch.",
+      "Sehr sauberes, lebendiges Deutsch mit einem Genusfehler und einem Anglizismus.",
+      "Flüssiges, überwiegend idiomatisches Deutsch mit zwei Artikel-/Genusfehlern und einigen kleineren Unsauberkeiten."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 3,
+      "weich": 4
+    }
+  },
+  "lmstudio-community--gemma-4-26b-a4b-it": {
+    "note": 2.3,
+    "noten_laeufe": [
+      2.5,
+      2.5,
+      2.0
+    ],
+    "kurz": "Je Geschichte im Schnitt 2,3 harte und 1,7 weiche Fehler",
+    "fehler": [
+      "„Das Geheimnis der silberlichen Taschenuhr“ – Nicht existierendes Wort im Titel; „silbernen“.",
+      "„Seit seinem Großvater verstorben war“ – Falscher Kasus: „Seit“ ist hier Konjunktion, also „Seit sein Großvater verstorben war“.",
+      "„das Erbe seines Großvorgängers“ – Nicht existierendes Wort; gemeint „seines Großvaters“ bzw. „seines Vorgängers“.",
+      "„Das Geheimnis der silberlichen Taschenuhr“ – Nicht existierendes Wort im Titel; „silbernen“.",
+      "„sie mit Bedacht zu vergehen zu lassen“ – Überzähliges „zu“: „sie mit Bedacht vergehen zu lassen“.",
+      "„den gewohtes Takt“ – Tippfehler und falsche Endung: „den gewohnten Takt“.",
+      "„das moderne elektrisches Licht“ – Falsche Adjektivendung: „das moderne elektrische Licht“."
+    ],
+    "weiche_fehler": [
+      "„Sie war schwerer, als er sich erinnert hatte“ – Englisch gefärbt („heavier than he remembered“); idiomatisch „als er sie in Erinnerung hatte“.",
+      "„dass er nicht nur ein Handwerk erbt“ – Tempusbruch ins Präsens; „geerbt hatte“.",
+      "„Die Lichtstrahlen, die eben noch tanzten“ – Tempus: Vorzeitigkeit („eben noch“) verlangt Plusquamperfekt, „getanzt hatten“.",
+      "„eine Welt vollkommener Perfektion“ – Pleonasmus: „vollkommen“ und „Perfektion“ sagen dasselbe; besser „eine Welt der Vollkommenheit“.",
+      "„mit einem lauten Klirren fiel der Wassertropfen auf den Boden“ – Falsche Wortwahl: Ein Wassertropfen „klirrt“ nicht; gemeint etwa „mit einem leisen Platschen“."
+    ],
+    "kommentare": [
+      "Atmosphärisch und meist idiomatisch, aber mit zwei erfundenen Wörtern, einem Kasusfehler und einem Tempusbruch.",
+      "Insgesamt gutes, flüssiges Deutsch, aber mit einem erfundenen Wort im Titel, einem überzähligen „zu“ und einigen schiefen Wortwahlen.",
+      "Stilistisch gelungenes, idiomatisches Deutsch, getrübt durch zwei Endungs- bzw. Tippfehler."
+    ],
+    "anzahl": {
+      "texte": 3,
+      "hart": 7,
+      "weich": 5
+    }
+  },
   "gemma-4-26B-A4B-it-QAT-MLX-4bit": {
     "note": 2.3,
     "noten_laeufe": [

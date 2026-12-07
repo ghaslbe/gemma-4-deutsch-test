@@ -1,0 +1,116 @@
+{
+  "T01": {
+    "hart": [
+      {"zitat": "cacophist", "problem": "Nicht existierendes Wort (‚a cacophist’s nightmare‘); gemeint ‚a cacophonous nightmare‘ bzw. ‚a nightmare of cacophony‘."}
+    ],
+    "weich": [
+      {"zitat": "a heavy raindrop sat motionless against the glass", "problem": "Wortwiederholung: ‚motionless‘ steht bereits im direkt vorangehenden Satz (‚a frantic, motionless flutter‘); z. B. ‚a heavy raindrop clung to the glass‘."},
+      {"zitat": "a single, microscopic tear", "problem": "Falsche Wortwahl: ‚microscopic‘ heißt mit bloßem Auge nicht sichtbar, Elias bemerkt die Träne aber; gemeint ‚tiny‘ / ‚minute‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Stilistisch ambitioniertes, weitgehend sauberes Englisch, aber mit einem erfundenen Wort (‚cacophist‘) im ersten Absatz."
+  },
+  "T02": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Elias stepped out of his chair, realizing with a jolt of adrenaline that he had stepped outside of time.", "problem": "‚stepped out of his chair‘ ist unidiomatisch (richtig ‚rose from his chair‘), zudem störende Wiederholung ‚stepped … stepped‘ im selben Satz."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sauberes, flüssiges Englisch mit nur einer unidiomatischen Stelle."
+  },
+  "T03": {
+    "hart": [
+      {"zitat": "seemed to pulse with a life of their and, upon closer inspection", "problem": "Fehlendes Wort: richtig ‚a life of their own and, upon closer inspection‘."}
+    ],
+    "weich": [
+      {"zitat": "turned back into a sudden chill", "problem": "Wortwiederholung: ‚sudden‘ steht bereits im direkt vorangehenden Satz (‚with a sudden, jarring thud‘); z. B. ‚gave way to a chill‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Gutes, idiomatisches Englisch mit einem eindeutigen Auslassungsfehler (‚a life of their‘)."
+  },
+  "T04": {
+    "hart": [],
+    "weich": [
+      {"zitat": "revealing a hidden chamber", "problem": "Wortwiederholung: ‚hidden‘ steht bereits im direkt vorangehenden Satz (‚a hidden seam in the masonry‘); z. B. ‚revealing a secret chamber‘."},
+      {"zitat": "this one with hands that were frozen at exactly 12:00", "problem": "Wortwiederholung: ‚frozen‘ steht bereits im direkt vorangehenden Satz (‚a small room, frozen in time‘); z. B. ‚with hands stopped at exactly 12:00‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch fehlerfreies, gut lesbares Englisch mit zwei kleinen Wortdopplungen."
+  },
+  "T05": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sprachlich einwandfreies, idiomatisches Englisch ohne sicher anzustreichende Stellen."
+  },
+  "T06": {
+    "hart": [],
+    "weich": [
+      {"zitat": "wind the dial", "problem": "Falsche Kollokation: ‚dial‘ ist das Zifferblatt und lässt sich nicht aufziehen; richtig ‚wind the crown‘ / ‚wind the watch‘ (bzw. ‚turn the crown‘)."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sehr sauberes, stilsicheres Englisch mit einer ungenauen Kollokation."
+  },
+  "T07": {
+    "hart": [],
+    "weich": [
+      {"zitat": "Every time time reset", "problem": "Störende direkte Wortdopplung ‚time time‘; besser ‚Each time the clock reset‘ / ‚With every reset‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sicheres, idiomatisches Englisch ohne Grammatikfehler; nur eine unschöne Wortdopplung."
+  },
+  "T08": {
+    "hart": [],
+    "weich": [
+      {"zitat": "while staring at a faded photograph of his late wife, Clara, a wave of profound longing washed over him", "problem": "Hängendes Partizip: ‚while staring‘ bezieht sich grammatisch auf ‚a wave‘ statt auf Elias; richtig ‚while he was staring at …, a wave of profound longing washed over him‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Sauberes, flüssiges Englisch mit einem hängenden Partizip als einzigem Befund."
+  },
+  "T09": {
+    "hart": [],
+    "weich": [],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Fehlerfreies, idiomatisches Englisch ohne sicher anzustreichende Stellen."
+  },
+  "T10": {
+    "hart": [],
+    "weich": [
+      {"zitat": "She stopped, turned back", "problem": "Wortwiederholung: ‚turned‘ steht bereits im direkt vorangehenden Satz (‚gasped, turned, and shouted‘); z. B. ‚She stopped, looked back‘."},
+      {"zitat": "leaving behind a simple, ticking clock", "problem": "Sinnwiderspruch im selben Satz: Die Uhr ist ‚now silent‘ und zugleich ‚ticking‘; außerdem ‚clock‘ statt ‚watch‘. Gemeint etwa ‚leaving behind a simple, ordinary watch‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch sauberes Englisch mit einer Wortdopplung und einem in sich widersprüchlichen Satz."
+  },
+  "T11": {
+    "hart": [],
+    "weich": [
+      {"zitat": "and the smell of coal smoke", "problem": "Sinnfehler in der Aufzählung: Ein Geruch wird als Teil der ‚cacophony of sounds‘ genannt; den Geruch aus der Reihe lösen (z. B. ‚…; the air smelled of coal smoke‘)."},
+      {"zitat": "He looked ancient", "problem": "Wortwiederholung: ‚ancient‘ (und ‚looked‘) steht bereits im direkt vorangehenden Satz (‚an ancient library, Elias looked at his reflection‘); z. B. ‚He seemed impossibly old‘."}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Flüssiges, korrektes Englisch mit einer schiefen Aufzählung und einer Wortdopplung."
+  },
+  "T12": {
+    "hart": [],
+    "weich": [
+      {"zitat": "a tiny, microscopic indentation", "problem": "Redundant und falsch gewählt: ‚microscopic‘ heißt mit bloßem Auge nicht sichtbar, Elias bemerkt die Vertiefung aber; ‚a tiny indentation‘ genügt."},
+      {"zitat": "a midnight moon aligned perfectly with the shop’s skylight that Elias noticed a tiny, microscopic indentation in the shape of a crescent moon", "problem": "Störende Wortwiederholung ‚moon … moon‘ im selben Satz; z. B. ‚in the shape of a crescent‘."},
+      {"zitat": "With a final, lingering kiss, the watch snapped shut.", "problem": "Hängender Bezug: Grammatisch küsst die Uhr; richtig etwa ‚After a final, lingering kiss, Elias felt the watch snap shut.‘"}
+    ],
+    "unbrauchbar": false,
+    "abgeschnitten": false,
+    "kommentar": "Grammatisch korrektes, gut lesbares Englisch mit einigen stilistischen Unsauberkeiten (Redundanz, Dopplung, hängender Bezug)."
+  }
+}
