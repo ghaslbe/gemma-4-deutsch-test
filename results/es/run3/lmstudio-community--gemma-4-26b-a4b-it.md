@@ -1,0 +1,17 @@
+«El secreto del reloj de bolsillo de plata»
+
+En el rincón más polvoriento de la relojería de don Elías, donde el aroma a aceite de ballena y madera vieja parecía detener el paso de las décadas, descansaba una pieza que no pertenecía a este siglo. Era un reloj de bolsillo de plata, con grabados de hiedras que trepaban por la tapa como si buscaran alcanzar la luz de las lámparas de queroseno. No era una pieza común; su brillo, incluso bajo el manto de la negligencia, poseía una cualidad lunar, casi sobrenatural.
+
+Don Elías, un hombre cuya piel tenía la textura del pergamino, había heredado el objeto de su abuelo, un relojero que decía hablar con los segundos. Durante años, el anciano lo trató como a cualquier otra reliquidad: limpiando su superficie con un paño de seda y asegurándose de que su tictac fuera constante y rítmico. Sin embargo, una noche de tormenta, mientras la lluvia golpeaba con furia los cristales del taller, el reloj decidió revelar su verdadera naturaleza.
+
+Buscando reparar una pequeña muesca en la corona, Elías presionó un relieve casi imperceptible situado justo debajo del número doce. Un clic metálico, seco y profundo, resonó en el silencio de la tienda. En ese instante, las manecillas comenzaron a girar con una velocidad frenética, hacia atrás. El sonido del tictac se transformó en un zumbido hipnótico que pareció succionar el aire de la habitación.
+
+De repente, la oscuridad del taller se disolvió. Las paredes de madera se volvieron translúcidas y el olor a polvo fue reemplazado por una fragancia intensa de jazmines y té recién hecho. Elías parpadeó, asustado, pero no estaba en su tienda. Se encontraba en el jardín de su infancia, bajo un sol de tarde que calentaba la piel con una suavidad olvidada. Frente a él, sentada en un banco de piedra, estaba su madre, joven y radiante, leyendo un libro con esa concentración serena que él tanto recordaba.
+
+Elías intentó hablar, pero su voz era apenas un suspiro. Comprendió entonces el secreto: el reloj no medía el tiempo, sino que lo almacenaba. No permitía viajar al pasado para cambiarlo, sino para visitarlo como un espectador de una película eterna. El reloj de plata era una ventana hacia los momentos que la vida, en su cruel avance, nos había arrebatado.
+
+Con el corazón latiendo con fuerza, Elías extendió una mano temblorosa hacia la figura de su madre, pero sus dedos solo atravesaron un aire cálido y etéreo. La imagen comenzó a desvanecerse conforme la cuerda del reloj perdía tensión. El jardín se marchitó, los jazmines se convirtieron en sombras y el frío taller regresó con todo su peso.
+
+El anciano permaneció en silencio, con el reloj de plata descansando en su palma. El tictac había vuelto a su ritmo habitual, monótono y lineal. Miró la pieza con una mezcla de temor y melancolía. Ahora sabía que poseía un tesoro capaz de revivir cualquier pérdida, pero también comprendió la carga que esto conllevaba: el peligro de quedarse atrapado en los ecos de lo que ya no es, olvidando vivir el presente que, aunque fugaz, es lo único real.
+
+Desde esa noche, Elías guardó el reloj en un estuche de terciopelo azul y nunca más volvió a presionar la pequeña muesca. Prefería el valor de un segundo presente al consuelo de un pasado de plata.

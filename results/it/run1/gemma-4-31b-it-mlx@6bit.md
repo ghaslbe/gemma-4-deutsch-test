@@ -1,0 +1,15 @@
+**Il segreto dell’orologio da taschino d’argento**
+
+Enea aveva ereditato l’orologio da taschino d’argento dal nonno Alvise, un uomo di poche parole e sguardi profondi, che aveva trascorso la vita a riparare meccanismi in una bottega polverosa di Venezia. L’oggetto era un capolavoro di artigianato: la cassa era incisa con tralci di vite che sembravano muoversi se osservati con l’angolo giusto, e il quadrante, di un bianco latte, ospitava lancette sottili come capelli d'angelo.
+
+Tuttavia, l’orologio aveva una particolarità: non segnava l’ora. Le lancette erano immobili, bloccate esattamente sulle dodici e un quarto. Per anni, Enea lo aveva tenuto come un semplice cimelio, convinto che il meccanismo fosse irrimediabilmente rotto. Ma una sera di pioggia, mentre sfogliava i vecchi diari del nonno, trovò una nota scritta in un corsivo tremante: *«Il tempo non è una linea, ma un cerchio. Per aprirlo, non serve una chiave, ma un desiderio sincero di tornare indietro».*
+
+Intrigato e scettico, Enea strinse l’orologio nel palmo della mano. Chiuse gli occhi e pensò a un momento preciso della sua vita, un istante di pura felicità che credeva perduto per sempre: il pomeriggio d'estate in cui, da bambino, suo padre lo aveva portato per la prima volta a vedere il mare. Sentì un calore improvviso irradiarsi dall'argento, un ticchettio frenetico che accelerava come un cuore spaventato, e poi un silenzio assoluto.
+
+Quando riaprì gli occhi, l’odore di polvere della soffitta era stato sostituito dalla salsedine pungente e dal grido dei gabbiani. Enea si guardò intorno: era di nuovo piccolo, indossava i suoi vecchi pantaloncini blu e sentiva la mano grande e calda di suo padre stringere la sua. Il mondo intorno a lui era vibrante, i colori più accesi, l'aria più leggera. Era tornato a quel preciso istante, dodici e un quarto di un pomeriggio di luglio di vent'anni prima.
+
+Inizialmente fu travolto dall'euforia. Provò a parlare, a dire a suo padre quanto lo amasse, a avvertirlo di cose che sarebbero accadute in futuro. Ma scoprì presto il limite del dono: era un osservatore, un fantasma di se stesso. Poteva sentire l'odore del sole sulla pelle e il suono della risata del padre, ma non poteva cambiare nulla. L'orologio non era una macchina per riscrivere il destino, bensì un ponte verso la memoria.
+
+Enea passò quella che gli sembrò un'eternità a godersi ogni dettaglio: il modo in cui il vento scompigliava i capelli, il sapore di un gelato che colava sulle dita, la sensazione di sicurezza assoluta che solo un bambino prova accanto al genitore. Quando infine decise di tornare, premette nuovamente il pulsante della corona.
+
+Il mondo svanì in un turbine di argento e bianco, riportandolo nel silenzio della sua soffitta. L'orologio era tornato immobile sulle dodici e un quarto. Enea sorrise, accarezzando il metallo freddo. Aveva capito che il segreto dell'orologio non era fermare il tempo, ma insegnare a chi lo possedeva che nulla di ciò che è stato amato va mai perduto davvero; resta lì, sospeso in un istante d'argento, in attesa di essere ricordato.

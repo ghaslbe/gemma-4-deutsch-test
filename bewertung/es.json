@@ -418,5 +418,16 @@
       "weich": 4
     },
     "hinweis": "Texte wortgleich mit gemma-4-26B-A4B-it-qat-4bit (gleiche Gewichte); Bewertung übernommen."
+  },
+  "gemma-4-31b": {
+    "note": 6.0,
+    "kurz": "Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen",
+    "staerken": [],
+    "fehler": [
+      "Lauf 1 besteht aus einem einzigen Satz, der den Auftrag wiederholt („El cuento debe ser breve, de unas 500 a 600 palabras.“)",
+      "Lauf 2 gibt nur Code-Zeichen (```) aus, bis das Token-Limit erreicht ist",
+      "Lauf 3 liefert gar keinen Text"
+    ],
+    "hinweis": "Kein Fehler der Quantisierung: Dem Modell fehlt das Instruktions-Training („-it“), es ist nicht für Chat-Anfragen gedacht."
   }
 }

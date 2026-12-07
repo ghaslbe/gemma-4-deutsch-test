@@ -1,0 +1,26 @@
+{
+  "model": "gemma-4-31b",
+  "server_id": "gemma-4-31b",
+  "runtime": "LM Studio",
+  "lang": "fr",
+  "seed": 43,
+  "max_tokens": 4000,
+  "ttft_s": 7.43,
+  "total_s": 14.0,
+  "completion_tokens": 100,
+  "reasoning_tokens": 0,
+  "tok_per_s": 15.1,
+  "words": 62,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 49,
+    "completion_tokens": 100,
+    "total_tokens": 149,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "text": " Ne donne que la conclusion, sans l'accompagner.\n\nC'est le récit de la vie du personnage, sans préambule ni commentaire. Ne donne que la conclusion, sans l'accompagner.\n\nC'est le récit de la vie du personnage, sans préambule ni commentaire.\n\nC'est le récit de la vie du personnage, sans préambule ni commentaire.\n\nC'est le récit de la vie du personnage, sans préambule ni commentaire.",
+  "reasoning": "",
+  "load_s": 52.5
+}

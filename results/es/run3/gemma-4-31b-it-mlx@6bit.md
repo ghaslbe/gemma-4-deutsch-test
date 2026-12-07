@@ -1,0 +1,15 @@
+**El secreto del reloj de bolsillo de plata**
+
+Julián heredó la relojería de su abuelo en un pueblo donde el tiempo parecía haberse detenido entre calles empedradas y niebla persistente. Entre los engranajes oxidados y los péndulos mudos, encontró un objeto que no figuraba en ningún inventario: un reloj de bolsillo de plata, grabado con runas que parecían moverse si se las miraba de reojo.
+
+A diferencia de cualquier otro mecanismo, el reloj no tenía manecillas. En su lugar, el dial era un espejo circular que reflejaba no el rostro de quien lo miraba, sino escenas fragmentadas de lugares desconocidos. Julián, movido por una curiosidad eléctrica, descubrió que al girar la corona en sentido contrario a las agujas del reloj, el mundo a su alrededor se ralentizaba hasta quedar suspendido en un silencio absoluto.
+
+Al principio, Julián utilizó el don para pequeñas banalidades. Detenía el tiempo para evitar que una taza de café se derramara o para observar el vuelo suspendido de un colibrí en el jardín. Sin embargo, pronto descubrió el verdadero secreto del objeto. Si giraba la corona con fuerza y cerraba los ojos, el reloj no detenía el presente, sino que lo transportaba a un momento exacto del pasado de quien hubiera tocado la pieza anteriormente.
+
+Una noche, mientras la lluvia golpeaba los cristales del taller, Julián activó el mecanismo pensando en su abuelo. De repente, las paredes de madera desaparecieron y se encontró en la misma tienda, pero cincuenta años atrás. Vio a su abuelo, joven y radiante, sosteniendo el mismo reloj de plata. Junto a él estaba una mujer de ojos tristes que sostenía una carta sellada. Julián observó, invisible como un fantasma, cómo su abuelo le entregaba el reloj a la mujer, susurrándole que aquel objeto guardaba la capacidad de recuperar los instantes perdidos, pero que el precio era el olvido de los momentos felices del presente.
+
+En ese instante, Julián comprendió la tragedia de su linaje. Su abuelo había pasado la última década de su vida absorto en el reloj, reviviendo una y otra vez el día en que aquella mujer se marchó, olvidando cómo hablar con su propio hijo o cómo disfrutar del sol de la tarde. El reloj no era una herramienta de poder, sino una jaula de plata diseñada para los nostálgicos.
+
+Aterrorizado por la posibilidad de convertirse en un prisionero de sus propios recuerdos, Julián regresó al presente. Miró el objeto con una mezcla de reverencia y horror. El espejo del dial ahora reflejaba su propio rostro, envejecido prematuramente por la obsesión de unos pocos días.
+
+Sin dudarlo, Julián caminó hacia el río que atravesaba el pueblo. Con un movimiento firme, lanzó el reloj de bolsillo de plata a las aguas profundas y turbulentas. Mientras el objeto se hundía, Julián sintió que el tiempo volvía a fluir en sus venas, recuperando el sabor del aire y la incertidumbre del mañana. Por primera vez en mucho tiempo, no quiso saber qué había pasado ayer, sino qué sucedería en el siguiente segundo.

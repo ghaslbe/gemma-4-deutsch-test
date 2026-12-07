@@ -1,6 +1,6 @@
 # Lokale Modelle im Sprachtest: „Das Geheimnis der silbernen Taschenuhr“
 
-> **Nachtrag läuft:** Das gemma-4 26B als GGUF (Q4_K_M) wird noch über LM Studio gemessen und steht bisher ohne Noten und mit unvollständigen Läufen in den Tabellen.
+> **Nachtrag läuft:** Vier weitere gemma-4-Modelle sind über LM Studio gemessen (31B als MLX mit 5 und 6 Bit von lmstudio-community, 31B 6 Bit von mlx-community, 26B als GGUF Q4_K_M). Ihre Texte werden gerade benotet; bis dahin stehen sie ohne Noten in den Tabellen.
 
 Vierzehn lokale Modelle (neun gemma-4-Varianten, Phi-4, drei gpt-oss-20b-Varianten und FLUNG 8B) haben dieselbe Kurzgeschichte in fünf Sprachen geschrieben, je dreimal. Gemessen wurde die Geschwindigkeit, benotet wurde die Sprache.
 
@@ -37,11 +37,15 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | LM Studio | 10,82 GB | 4,0 | 2,2 | 2,8 | 4,2 | 2,8 | **3,20** | 60,9 | 147,7 | 10,0 s |
 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | LM Studio | 14,82 GB | 4,8 | 2,2 | 4,0 | 4,0 | 3,7 | **3,74** | 37,4 | 103,5 | 15,2 s |
 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | MLX-Skript (M1 Max) | 9,61 GB | 6,0 | 1,7 | 6,0 | 5,0 | 5,0 | **4,74** | 3,2 | 5,4 | 88,4 s |
-| [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | LM Studio | 16,76 GB | – | – | – | – | – | **–** | 36,6 | 116,8 | 14,8 s |
+| [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | LM Studio | 16,76 GB | – | – | – | – | – | **–** | 31,6 | 117,6 | 17,2 s |
+| [lmstudio-community/gemma-4-31B-it-MLX-5bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-5bit) | LM Studio | 22,28 GB | – | – | – | – | – | **–** | 13,1 | 22,3 | 38,8 s |
+| [mlx-community/gemma-4-31b-it-6bit](https://huggingface.co/mlx-community/gemma-4-31b-it-6bit) | LM Studio | 26,12 GB | – | – | – | – | – | **–** | 12,3 | 19,9 | 41,2 s |
+| [lmstudio-community/gemma-4-31B-it-MLX-6bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-6bit) | LM Studio | 26,12 GB | – | – | – | – | – | **–** | 11,7 | 19,9 | 44,9 s |
 
 ## Nicht gewertet
 
 - [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) (14,51 GB): Basismodell ohne Instruktions-Training („-it“ fehlt im Namen). Es lieferte in zwei deutschen Probeläufen nur Wortsalat und wurde nicht weiter getestet.
+- [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) (33,80 GB): Basismodell ohne Instruktions-Training („-it“ fehlt im Namen). In 14 von 15 Läufen kam keine Geschichte heraus: Es wiederholte den Auftrag oder einzelne Zeichen bis zum Token-Limit, schrieb nur einen Satz oder gar nichts. Nur ein italienischer Lauf ergab eine Geschichte.
 - [lmstudio-community/gpt-oss-120b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-120b-GGUF) (59,03 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Über LM Studio scheiterte das Laden auch nach mehreren Versuchen („Engine protocol startup was aborted“). Nicht getestet.
 - [lmstudio-community/phi-4-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/phi-4-GGUF) (8,43 GB): liegt als GGUF-Datei vor und lässt sich über oMLX nicht laden. Über LM Studio brach jede Antwort nach wenigen Sekunden ab (die Engine wurde mitten in der Antwort beendet). Nicht getestet.
 

@@ -1,0 +1,1 @@
+ El cuento debe ser breve, de unas 500 a 600 palabras.

@@ -1,0 +1,26 @@
+{
+  "model": "gemma-4-31b-it",
+  "server_id": "gemma-4-31b-it",
+  "runtime": "LM Studio",
+  "lang": "de",
+  "seed": 42,
+  "max_tokens": 4000,
+  "ttft_s": 0.53,
+  "total_s": 42.4,
+  "completion_tokens": 835,
+  "reasoning_tokens": 0,
+  "tok_per_s": 19.9,
+  "words": 518,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 835,
+    "total_tokens": 898,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "text": "**Das Geheimnis der silbernen Taschenuhr**\n\nElias war ein Sammler von Dingen, die die Welt vergessen hatte. In seinem kleinen Antiquariat in einer schmalen Gasse von Prag stapelten sich vergilbte Manuskripte, staubige Globen und mechanische Spielereien. Doch das kostbarste Stück seiner Sammlung war eine silberne Taschenuhr, die er vor Jahren auf einem Flohmarkt in Lyon erstanden hatte. Die Uhr war wunderschön, mit filigranen Gravuren von Sternbildern verziert, doch sie hatte einen Makel: Sie tickte nicht. Die Zeiger standen starr auf fünf vor zwölf, und kein Uhrmacher der Stadt hatte es geschafft, das Uhrwerk wieder zum Laufen zu bringen.\n\nElias liebte die Uhr dennoch. Er spürte eine seltsame Energie, wenn er sie in der Hand hielt, ein leichtes Vibrieren, das fast wie ein ferner Herzschlag wirkte. Eines regnerischen Dienstagabends, als das Licht in seinem Laden flackerte, geschah das Unerwartete. Während Elias die Uhr mit einem weichen Tuch polierte, bemerkte er eine winzige, fast unsichtbare Vertiefung im Gehäuse, direkt unter dem Sternbild Orion. Neugierig drückte er mit der Spitze einer Nadel hinein.\n\nEin leises Klicken ertönte. Plötzlich begannen die Zeiger der Uhr zu rotieren – doch sie bewegten sich nicht vorwärts, sondern rasant rückwärts. Ein blendendes, silbernes Licht flutete den Raum und hüllte Elias in einen Kokon aus Stille. Als er die Augen wieder öffnete, war sein Laden verschwunden. Er stand mitten auf einem Marktplatz, doch die Architektur war fremd, die Menschen trugen Kleidung aus einer anderen Zeit, und die Luft roch nach frisch gebackenem Brot und Pferdemist.\n\nVerwirrt blickte Elias auf die Uhr. Die Zeiger waren nun stehen geblieben, doch nicht mehr auf fünf vor zwölf, sondern auf einer Zeit, die er nicht zuordnen konnte. Er bemerkte schnell, dass er nicht einfach nur in die Vergangenheit gereist war, sondern an einen Ort, an dem die Zeit eine andere Bedeutung hatte. Die Menschen hier bewegten sich in einem sanften Rhythmus, und es gab keine Eile, keine Hektik, keinen Stress. Es war die Stadt der Verlorenen Momente, ein Refugium für all die Augenblicke, die Menschen im hektischen Alltag weggeworfen hatten: das ungeführte Gespräch, das verpasste Lächeln, die vergessene Ruhe eines Sonnenuntergangs.\n\nElias verbrachte Stunden, die sich wie Jahre anfühlten, in dieser friedlichen Welt. Er sprach mit einem alten Mann, der ihm erklärte, dass die silberne Uhr ein Schlüssel sei. Sie öffnete das Tor zu jenen Fragmenten des Lebens, die zu kostbar waren, um ganz zu verschwinden. „Die Uhr tickt nur für diejenigen, die gelernt haben, innezuhalten“, flüsterte der Alte.\n\nDoch als Elias die Uhr erneut betrachtete, sah er, dass die Zeiger langsam wieder Richtung zwölf wanderten. Er wusste, dass er zurückkehren musste, bevor das Fenster sich schloss. Mit einem tiefen Seufzer drückte er erneut auf die verborgene Stelle.\n\nDas silberne Licht kehrte zurück, und im nächsten Moment saß Elias wieder in seinem staubigen Laden in Prag. Draußen peitschte der Regen gegen die Scheiben. Er sah auf die Taschenuhr. Die Zeiger standen wieder starr auf fünf vor zwölf. Doch Elias lächelte. Er wusste nun, dass die Uhr nicht kaputt war. Sie wartete lediglich auf den Moment, in dem die Welt wieder lernte, die Zeit nicht nur zu messen, sondern sie wirklich zu erleben.",
+  "reasoning": "",
+  "load_s": 41.9
+}

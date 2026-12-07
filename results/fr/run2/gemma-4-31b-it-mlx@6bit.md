@@ -1,0 +1,15 @@
+**Le Secret de la montre à gousset en argent**
+
+Élias était un homme de silence et de poussière. Antiquaire dans une ruelle oubliée de Lyon, il passait ses journées à respirer l'odeur du vieux cuir et du bois ciré. Un mardi pluvieux, une femme élégante, drapée dans un manteau de soie noire, entra dans sa boutique. Sans un mot, elle déposa sur le comptoir une montre à gousset en argent, finement ciselée de motifs floraux, avant de disparaître aussi mystérieusement qu'elle était venue.
+
+Intrigué, Élias saisit l'objet. La montre était froide, presque glaciale, et ses aiguilles étaient figées à 11 heures et 12 minutes. Malgré ses efforts, le remontoir refusait de tourner. Ce n'est qu'en examinant le boîtier à la loupe qu'il remarqua une minuscule encoche, invisible à l'œil nu, dissimulée sous une pétale de lys gravée. En pressant délicatement ce point, un double fond s'ouvrit avec un clic métallique.
+
+À l'intérieur ne se trouvait ni mécanisme complexe, ni photo d'un être cher, mais un minuscule parchemin jauni, roulé avec précision. Élias déplia le papier avec des mains tremblantes. Quelques mots y étaient inscrits d'une calligraphie nerveuse : *« Le temps ne s'arrête jamais, il attend seulement que nous sachions où regarder. Sous le troisième pavé de la fontaine des Jacobins, le passé vous rendra votre dû. »*
+
+Hanté par cette énigme, Élias ferma boutique et se précipita vers la place. La pluie battait encore le pavé, transformant la ville en un miroir sombre. Il s'agenouilla près de la fontaine, ignorant le regard interdit des passants, et compta les pierres. Lorsqu'il souleva le troisième pavé, il découvrit une petite boîte en fer blanc, rouillée par les décennies.
+
+À l'intérieur reposait une clé en or et une lettre datée de 1942. La lettre racontait l'histoire d'un amour interdit durant l'Occupation, d'un secret familial et d'un trésor caché pour protéger l'héritage d'une lignée menacée. La femme au manteau noir était sans doute la dernière descendante de cette famille, cherchant quelqu'un d'assez curieux et honnête pour déverrouiller le passé sans le trahir.
+
+Élias comprit alors que la montre n'était pas un simple instrument de mesure, mais une clé temporelle. Elle n'indiquait pas l'heure, mais un rendez-vous avec l'histoire. Le lendemain, il attendit le retour de l'inconnue. Lorsqu'elle repassa devant sa vitrine, il sortit sur le trottoir et lui tendit la clé et la boîte.
+
+La femme sourit pour la première fois, un sourire chargé de mélancolie et de gratitude. Elle reprit la montre et, d'un geste fluide, remonta le mécanisme. Pour la première fois depuis quatre-vingts ans, le tic-tac régulier de l'argent résonna dans la rue. Elle s'éloigna dans la brume, laissant Élias avec la certitude que certains secrets ne demandent qu'à être trouvés pour que le temps puisse enfin reprendre sa course.

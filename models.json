@@ -120,5 +120,33 @@
     "estimated_size_formatted": "27.39 GB",
     "engine_type": "vlm",
     "server": "LM Studio"
+  },
+  "gemma-4-31b-it-mlx@5bit": {
+    "display_name": "lmstudio-community/gemma-4-31B-it-MLX-5bit",
+    "hf_repo": "lmstudio-community/gemma-4-31B-it-MLX-5bit",
+    "estimated_size_formatted": "22.28 GB",
+    "engine_type": "mlx",
+    "server": "LM Studio"
+  },
+  "gemma-4-31b-it-mlx@6bit": {
+    "display_name": "lmstudio-community/gemma-4-31B-it-MLX-6bit",
+    "hf_repo": "lmstudio-community/gemma-4-31B-it-MLX-6bit",
+    "estimated_size_formatted": "26.12 GB",
+    "engine_type": "mlx",
+    "server": "LM Studio"
+  },
+  "gemma-4-31b-it": {
+    "display_name": "mlx-community/gemma-4-31b-it-6bit",
+    "hf_repo": "mlx-community/gemma-4-31b-it-6bit",
+    "estimated_size_formatted": "26.12 GB",
+    "engine_type": "mlx",
+    "server": "LM Studio"
+  },
+  "gemma-4-31b": {
+    "display_name": "mlx-community/gemma-4-31b-8bit",
+    "hf_repo": "mlx-community/gemma-4-31b-8bit",
+    "estimated_size_formatted": "33.80 GB",
+    "engine_type": "mlx",
+    "server": "LM Studio"
   }
 }

@@ -1,6 +1,6 @@
 {
   "fazit": [
-    "> **Nachtrag läuft:** Das gemma-4 26B als GGUF (Q4_K_M) wird noch über LM Studio gemessen und steht bisher ohne Noten und mit unvollständigen Läufen in den Tabellen.",
+    "> **Nachtrag läuft:** Vier weitere gemma-4-Modelle sind über LM Studio gemessen (31B als MLX mit 5 und 6 Bit von lmstudio-community, 31B 6 Bit von mlx-community, 26B als GGUF Q4_K_M). Ihre Texte werden gerade benotet; bis dahin stehen sie ohne Noten in den Tabellen.",
     "",
     "Vierzehn lokale Modelle (neun gemma-4-Varianten, Phi-4, drei gpt-oss-20b-Varianten und FLUNG 8B) haben dieselbe Kurzgeschichte in fünf Sprachen geschrieben, je dreimal. Gemessen wurde die Geschwindigkeit, benotet wurde die Sprache.",
     "",
@@ -38,7 +38,8 @@
     "Das gemma-4 31B heretic wurde über LM Studio gemessen, also ohne Referenzmessung. Seine 15 Läufe lagen aber eng beieinander (15,1 bis 15,7 Token/s) und ohne Abbruch. Es beginnt jede Antwort mit einer Denkphase von rund 260 Token; deshalb braucht es je Geschichte etwa doppelt so lange wie das gleich schnelle 31B-8-Bit-Modell."
   ],
   "ausgeschlossen": {
-    "gemma-4-26b-a4b-mxfp4": "Basismodell ohne Instruktions-Training („-it“ fehlt im Namen). Es lieferte in zwei deutschen Probeläufen nur Wortsalat und wurde nicht weiter getestet."
+    "gemma-4-26b-a4b-mxfp4": "Basismodell ohne Instruktions-Training („-it“ fehlt im Namen). Es lieferte in zwei deutschen Probeläufen nur Wortsalat und wurde nicht weiter getestet.",
+    "gemma-4-31b": "Basismodell ohne Instruktions-Training („-it“ fehlt im Namen). In 14 von 15 Läufen kam keine Geschichte heraus: Es wiederholte den Auftrag oder einzelne Zeichen bis zum Token-Limit, schrieb nur einen Satz oder gar nichts. Nur ein italienischer Lauf ergab eine Geschichte."
   },
   "nicht_startbar": "liegt als GGUF-Datei vor; oMLX führt nur MLX-Modelle aus und hat das Laden abgelehnt. Nicht getestet.",
   "ohne_daten": {

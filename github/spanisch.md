@@ -18,6 +18,11 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 12 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 2,8 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 0,5 harte und 1,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 4,0 | [Texte](geschichten/es/Phi-4-reasoning-plus-MLX-4bit.md) |
 | 13 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 3,7 | Je Geschichte im Schnitt 5,0 harte und 5,3 weiche Fehler | 53,5 | [Texte](geschichten/es/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
 | 14 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,0 | Je Geschichte im Schnitt 24,3 harte und 8,7 weiche Fehler | 3,6 | [Texte](geschichten/es/flung-8b-MLX-8bit.md) |
+| 15 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen | 6,1 | [Texte](geschichten/es/gemma-4-31b.md) |
+| 16 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | 32,9 | [Texte](geschichten/es/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 17 | [lmstudio-community/gemma-4-31B-it-MLX-5bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-5bit) | – |  | 13,1 | [Texte](geschichten/es/gemma-4-31b-it-mlx@5bit.md) |
+| 18 | [mlx-community/gemma-4-31b-it-6bit](https://huggingface.co/mlx-community/gemma-4-31b-it-6bit) | – |  | 14,0 | [Texte](geschichten/es/gemma-4-31b-it.md) |
+| 19 | [lmstudio-community/gemma-4-31B-it-MLX-6bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-6bit) | – |  | 11,7 | [Texte](geschichten/es/gemma-4-31b-it-mlx@6bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -309,4 +314,18 @@ Einzelnoten der Läufe: 5,0 / 5,0 / 5,0
 - „un reloj que no conocía al mundo“ – Satz sagt etwas anderes als gemeint; wohl «un reloj que el mundo no conocía».
 - „en los años antiguos“ – Unidiomatisch; üblich «en tiempos antiguos» (ebenso «en los años modernos» → «en la época moderna»).
 - „cuando el tiempo se volvió“ – Unvollständige bzw. schiefe Formulierung; gemeint etwa «cuando el tiempo dio la vuelta».
+
+## mlx-community/gemma-4-31b-8bit – Note 6,0
+
+[mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) · [Texte](geschichten/es/gemma-4-31b.md)
+
+Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen
+
+**Harte Fehler (Auswahl)**
+
+- Lauf 1 besteht aus einem einzigen Satz, der den Auftrag wiederholt („El cuento debe ser breve, de unas 500 a 600 palabras.“)
+- Lauf 2 gibt nur Code-Zeichen (```) aus, bis das Token-Limit erreicht ist
+- Lauf 3 liefert gar keinen Text
+
+*Kein Fehler der Quantisierung: Dem Modell fehlt das Instruktions-Training („-it“), es ist nicht für Chat-Anfragen gedacht.*
 

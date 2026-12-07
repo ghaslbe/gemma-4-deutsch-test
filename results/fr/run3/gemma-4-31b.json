@@ -1,0 +1,26 @@
+{
+  "model": "gemma-4-31b",
+  "server_id": "gemma-4-31b",
+  "runtime": "LM Studio",
+  "lang": "fr",
+  "seed": 44,
+  "max_tokens": 4000,
+  "ttft_s": 0.22,
+  "total_s": 0.2,
+  "completion_tokens": 0,
+  "reasoning_tokens": 0,
+  "tok_per_s": null,
+  "words": 0,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 49,
+    "completion_tokens": 0,
+    "total_tokens": 49,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "text": "",
+  "reasoning": "",
+  "load_s": 52.5
+}

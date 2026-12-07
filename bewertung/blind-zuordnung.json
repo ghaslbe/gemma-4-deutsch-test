@@ -155,6 +155,54 @@
   "teil6/T03": {
    "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
    "lauf": 1
+  },
+  "teil7/T01": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 1
+  },
+  "teil7/T02": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 2
+  },
+  "teil7/T03": {
+   "model": "gemma-4-31b-it",
+   "lauf": 1
+  },
+  "teil7/T04": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 3
+  },
+  "teil7/T05": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 2
+  },
+  "teil7/T06": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 3
+  },
+  "teil7/T07": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 2
+  },
+  "teil7/T08": {
+   "model": "gemma-4-31b-it",
+   "lauf": 2
+  },
+  "teil7/T09": {
+   "model": "gemma-4-31b-it",
+   "lauf": 3
+  },
+  "teil7/T10": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 3
+  },
+  "teil7/T11": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 1
+  },
+  "teil7/T12": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 1
   }
  },
  "en": {
@@ -313,6 +361,54 @@
   "teil6/T03": {
    "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
    "lauf": 1
+  },
+  "teil7/T01": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 3
+  },
+  "teil7/T02": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 3
+  },
+  "teil7/T03": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 1
+  },
+  "teil7/T04": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 1
+  },
+  "teil7/T05": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 3
+  },
+  "teil7/T06": {
+   "model": "gemma-4-31b-it",
+   "lauf": 3
+  },
+  "teil7/T07": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 2
+  },
+  "teil7/T08": {
+   "model": "gemma-4-31b-it",
+   "lauf": 1
+  },
+  "teil7/T09": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 2
+  },
+  "teil7/T10": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 2
+  },
+  "teil7/T11": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 1
+  },
+  "teil7/T12": {
+   "model": "gemma-4-31b-it",
+   "lauf": 2
   }
  },
  "it": {
@@ -471,6 +567,54 @@
   "teil6/T03": {
    "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
    "lauf": 1
+  },
+  "teil7/T01": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 3
+  },
+  "teil7/T02": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 2
+  },
+  "teil7/T03": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 1
+  },
+  "teil7/T04": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 1
+  },
+  "teil7/T05": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 2
+  },
+  "teil7/T06": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 3
+  },
+  "teil7/T07": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 2
+  },
+  "teil7/T08": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 3
+  },
+  "teil7/T09": {
+   "model": "gemma-4-31b-it",
+   "lauf": 1
+  },
+  "teil7/T10": {
+   "model": "gemma-4-31b-it",
+   "lauf": 3
+  },
+  "teil7/T11": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 1
+  },
+  "teil7/T12": {
+   "model": "gemma-4-31b-it",
+   "lauf": 2
   }
  },
  "fr": {
@@ -628,6 +772,54 @@
   },
   "teil6/T03": {
    "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
+   "lauf": 1
+  },
+  "teil7/T01": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 3
+  },
+  "teil7/T02": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 3
+  },
+  "teil7/T03": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 1
+  },
+  "teil7/T04": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 3
+  },
+  "teil7/T05": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 2
+  },
+  "teil7/T06": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 1
+  },
+  "teil7/T07": {
+   "model": "gemma-4-31b-it",
+   "lauf": 1
+  },
+  "teil7/T08": {
+   "model": "gemma-4-31b-it",
+   "lauf": 3
+  },
+  "teil7/T09": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 2
+  },
+  "teil7/T10": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 2
+  },
+  "teil7/T11": {
+   "model": "gemma-4-31b-it",
+   "lauf": 2
+  },
+  "teil7/T12": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
    "lauf": 1
   }
  },
@@ -787,6 +979,54 @@
   "teil6/T03": {
    "model": "gemma-4-31b-it-uncensored-heretic-ara-mlx-affine",
    "lauf": 3
+  },
+  "teil7/T01": {
+   "model": "gemma-4-31b-it",
+   "lauf": 1
+  },
+  "teil7/T02": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 1
+  },
+  "teil7/T03": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 2
+  },
+  "teil7/T04": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 1
+  },
+  "teil7/T05": {
+   "model": "gemma-4-31b-it",
+   "lauf": 2
+  },
+  "teil7/T06": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 3
+  },
+  "teil7/T07": {
+   "model": "gemma-4-31b-it-mlx@6bit",
+   "lauf": 1
+  },
+  "teil7/T08": {
+   "model": "gemma-4-31b-it",
+   "lauf": 3
+  },
+  "teil7/T09": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 2
+  },
+  "teil7/T10": {
+   "model": "gemma-4-31b-it-mlx@5bit",
+   "lauf": 3
+  },
+  "teil7/T11": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 3
+  },
+  "teil7/T12": {
+   "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 2
   }
  }
 }

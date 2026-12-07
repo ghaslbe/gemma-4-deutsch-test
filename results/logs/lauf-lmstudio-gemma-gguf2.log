@@ -10,3 +10,283 @@
    Fehler (HTTP Error 400: Bad Request {
     "error": {
         "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   de run2 FEHLER: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   de run3 FEHLER: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   en run1 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   en run2 FEHLER: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   en run3 | 117.1 tok/s | 21.8s | 2103 tok (denk 1336) | 593 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   it run1 FEHLER: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   it run2 FEHLER: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   it run3 FEHLER: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   fr run1 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   fr run2 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   fr run3 FEHLER: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   es run1 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   es run2 FEHLER: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   es run3 FEHLER: Antwort unvollständig (Stream brach ab)
+== lmstudio-community/gemma-4-26b-a4b-it: 13 Läufe offen (Versuch 2)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   geladen in 4.5s (Referenz vorher: None tok/s)
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   de run2 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   de run3 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   en run1 FEHLER: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   en run2 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   it run1 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   it run2 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   it run3 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   fr run1 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   fr run2 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   fr run3 | 117.1 tok/s | 19.8s | 1952 tok (denk 1136) | 495 Wörter | finish=stop
+   es run1 | 117.4 tok/s | 15.7s | 1827 tok (denk 1060) | 540 Wörter | finish=stop
+   es run2 | 117.3 tok/s | 16.9s | 1969 tok (denk 1187) | 556 Wörter | finish=stop
+   es run3 | 117.2 tok/s | 17.2s | 2001 tok (denk 1210) | 557 Wörter | finish=stop
+== lmstudio-community/gemma-4-26b-a4b-it: 9 Läufe offen (Versuch 3)
+   geladen in 0.1s (Referenz vorher: None tok/s)
+   de run2 | 117.0 tok/s | 17.2s | 1998 tok (denk 1092) | 554 Wörter | finish=stop
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   de run3 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   en run1 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   en run2 FEHLER: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   it run1 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   it run2 FEHLER: Antwort unvollständig (Stream brach ab)
+   Fehler (HTTP Error 500: Internal Server Error <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   it run3 FEHLER: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   fr run1 FEHLER: HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a4b-it\". Error: Engine protocol startup was aborted.",
+        "type": "invalid_request_error",
+        "param": "model",
+        "code": null
+    }
+}
+   Fehler (Antwort unvollständig (Stream brach ab)), neuer Versuch in 20 s …
+   Fehler (HTTP Error 400: Bad Request {
+    "error": {
+        "message": "Failed to load model \"lmstudio-community/gemma-4-26b-a), neuer Versuch in 20 s …
+   fr run2 FEHLER: Antwort unvollständig (Stream brach ab)

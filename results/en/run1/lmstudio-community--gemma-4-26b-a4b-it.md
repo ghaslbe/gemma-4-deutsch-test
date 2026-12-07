@@ -1,0 +1,17 @@
+The attic of Blackwood Manor smelled of cedar, dust, and forgotten things. Elias sat on the floor, surrounded by the skeletal remains of his grandfather’s estate: moth-eaten blankets, cracked porcelain, and stacks of yellowed letters. He had spent the last three days sorting through the wreckage of a life he realized he never truly knew.
+
+He found the watch tucked inside a velvet pouch, buried beneath a pile of heavy, leather-bound ledgers. It was a magnificent piece of craftsmanship, even under its layer of tarnish. The silver casing was engraved with intricate, swirling vines that seemed to pulse with a life of their and, upon closer inspection, revealed tiny, hidden initials: *A.V.*
+
+Elias remembered his grandfather, Silas, as a man of profound silences. He had been a collector of oddities, a man who spoke more to his artifacts than to his kin. As Elias turned the winding stem, a rhythmic *click-click-ticking* filled the quiet room. Suddenly, the air grew dense, vibrating with a low, melodic hum.
+
+The sunlight streaming through the attic window didn't just brighten; it solidified. The dust motes froze mid-air, suspended like tiny diamonds in amber. Elias gasped, his breath hitching in his throat. Time hadn't stopped, but it had... thickened.
+
+Looking around, he saw a flicker of movement near the corner of the room. A figure emerged from the shadows—not a ghost, but a memory rendered in startling clarity. It was Silas, much younger, sitting at the very desk Elias now used. The man looked frantic, his eyes wide with an urgency that bypassed the decades. He was hunched over, his hands trembling as he tucked a small, brass key into the hollowed-out spine of a journal on the bookshelf.
+
+Elias watched, breathless. He could see the sweat on the young man's brow and hear the faint, ghostly scratch of a quill against parchment. The memory was so vivid he could almost smell the metallic scent of fresh ink and the sharp aroma of pipe tobacco. Then, with a sudden, jarring *thud*, the watch’s second hand skipped a beat. The attic rushed back into motion; the dust motes swirled violently once more, and the warmth of the sun turned back into a sudden chill.
+
+Trembling, Elias stood up. His heart hammered against his ribs like a trapped bird. He crossed the room to the bookshelf, his eyes scanning the rows of decaying spines until they landed on the heavy, leather-bound journal he had seen in the vision. With a steadying breath, he pulled it from its slot and felt an unexpected, uneven weight within the binding.
+
+He pried open the hollowed spine. There, nestled in the darkness, lay the brass key. Attached to it was a tiny, folded scrap of paper. He unfolded it with trembling fingers. In his grandfather's unmistakable, jagged script, were four words: *“Find what is lost.”*
+
+Elias looked down at the silver pocket watch. The hands were moving normally now, marking the steady, indifferent passage of the present. But as he gripped the key, he realized the watch hadn't just shown him a memory; it had handed him a purpose. The secret of the silver pocket watch wasn't about seeing the past—it was about reclaiming the future his grandfather had spent a lifetime protecting.

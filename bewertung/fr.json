@@ -441,5 +441,16 @@
       "weich": 9
     },
     "hinweis": "Texte wortgleich mit gemma-4-26B-A4B-it-qat-4bit (gleiche Gewichte); Bewertung übernommen."
+  },
+  "gemma-4-31b": {
+    "note": 6.0,
+    "kurz": "Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen",
+    "staerken": [],
+    "fehler": [
+      "Lauf 1 wiederholt Varianten des Auftrags bis zum Token-Limit („La seule chose à faire est de donner le récit …“)",
+      "Lauf 2 bricht nach 62 Wörtern derselben Art ab",
+      "Lauf 3 liefert gar keinen Text"
+    ],
+    "hinweis": "Kein Fehler der Quantisierung: Dem Modell fehlt das Instruktions-Training („-it“), es ist nicht für Chat-Anfragen gedacht."
   }
 }

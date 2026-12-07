@@ -18,8 +18,12 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 12 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 4,0 | Je Geschichte im Schnitt 5,0 harte und 8,7 weiche Fehler | 59,8 | [Texte](geschichten/de/unsloth--gpt-oss-20b.md) |
 | 13 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,8 | Je Geschichte im Schnitt 13,7 harte und 7,0 weiche Fehler | 37,4 | [Texte](geschichten/de/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
 | 14 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat | 25,8 | [Texte](geschichten/de/gemma-4-26b-a4b-mxfp4.md) |
-| 15 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,2 | [Texte](geschichten/de/flung-8b-MLX-8bit.md) |
-| 16 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | 36,6 | [Texte](geschichten/de/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 15 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen | 9,5 | [Texte](geschichten/de/gemma-4-31b.md) |
+| 16 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,2 | [Texte](geschichten/de/flung-8b-MLX-8bit.md) |
+| 17 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | 32,6 | [Texte](geschichten/de/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 18 | [lmstudio-community/gemma-4-31B-it-MLX-5bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-5bit) | – |  | 11,5 | [Texte](geschichten/de/gemma-4-31b-it-mlx@5bit.md) |
+| 19 | [mlx-community/gemma-4-31b-it-6bit](https://huggingface.co/mlx-community/gemma-4-31b-it-6bit) | – |  | 12,2 | [Texte](geschichten/de/gemma-4-31b-it.md) |
+| 20 | [lmstudio-community/gemma-4-31B-it-MLX-6bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-6bit) | – |  | 12,5 | [Texte](geschichten/de/gemma-4-31b-it-mlx@6bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -360,6 +364,20 @@ Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat
 
 - Wiederholt zuerst die Anweisung in Varianten und endet dann in einer Endlosschleife („KERN_WAT_WAT_WAT…“)
 - Keine Geschichte, kein zusammenhängender deutscher Text
+
+*Kein Fehler der Quantisierung: Dem Modell fehlt das Instruktions-Training („-it“), es ist nicht für Chat-Anfragen gedacht.*
+
+## mlx-community/gemma-4-31b-8bit – Note 6,0
+
+[mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) · [Texte](geschichten/de/gemma-4-31b.md)
+
+Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen
+
+**Harte Fehler (Auswahl)**
+
+- Lauf 1 wiederholt den Auftrag bis zum Token-Limit („Die Geschichte soll auf Deutsch sein. Gib nur die Geschichte aus …“)
+- Lauf 2 hängt in einer Schleife („eine neue Herausforderung, die eine neue Herausforderung …“)
+- Lauf 3 liefert gar keinen Text
 
 *Kein Fehler der Quantisierung: Dem Modell fehlt das Instruktions-Training („-it“), es ist nicht für Chat-Anfragen gedacht.*
 

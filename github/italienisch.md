@@ -18,6 +18,11 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 12 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | 4,0 | Je Geschichte im Schnitt 5,7 harte und 6,7 weiche Fehler | 27,0 | [Texte](geschichten/it/openai-gpt-oss-20b-light-uncensored-neo-imatrix.md) |
 | 13 | [lmstudio-community/gpt-oss-20b-GGUF (MXFP4)](https://huggingface.co/lmstudio-community/gpt-oss-20b-GGUF) | 4,3 | 1 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 5,5 harte und 4,5 weiche Fehler | 50,7 | [Texte](geschichten/it/lmstudio-community--gpt-oss-20b.md) |
 | 14 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,1 | [Texte](geschichten/it/flung-8b-MLX-8bit.md) |
+| 15 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | 31,6 | [Texte](geschichten/it/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 16 | [lmstudio-community/gemma-4-31B-it-MLX-5bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-5bit) | – |  | 11,0 | [Texte](geschichten/it/gemma-4-31b-it-mlx@5bit.md) |
+| 17 | [mlx-community/gemma-4-31b-it-6bit](https://huggingface.co/mlx-community/gemma-4-31b-it-6bit) | – |  | 11,6 | [Texte](geschichten/it/gemma-4-31b-it.md) |
+| 18 | [lmstudio-community/gemma-4-31B-it-MLX-6bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-6bit) | – |  | 10,3 | [Texte](geschichten/it/gemma-4-31b-it-mlx@6bit.md) |
+| 19 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | – | Nicht benotet: Basismodell ohne „-it“, nur 1 von 3 Läufen ergab eine Geschichte | 0,0 | [Texte](geschichten/it/gemma-4-31b.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -334,4 +339,18 @@ Einzelnoten der Läufe: 6,0 / 6,0 / 6,0
 - „Durante il orologio“ – Sinnfehler: «während der Uhr» ist bedeutungslos.
 - „il coraggio successivo“ – Sinnlose Kollokation.
 - „Da quel punto fine“ – Unidiomatisch; korrekt «Da quel momento in poi».
+
+## mlx-community/gemma-4-31b-8bit – Note –
+
+[mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) · [Texte](geschichten/it/gemma-4-31b.md)
+
+Nicht benotet: Basismodell ohne „-it“, nur 1 von 3 Läufen ergab eine Geschichte
+
+**Harte Fehler (Auswahl)**
+
+- Lauf 1 gibt nur Leerzeilen aus, bis das Token-Limit erreicht ist
+- Lauf 2 liefert gar keinen Text
+- Lauf 3 wiederholt zuerst den Auftrag und schreibt dann eine Geschichte (614 Wörter); sie wurde nicht geprüft
+
+*Kein Fehler der Quantisierung: Dem Modell fehlt das Instruktions-Training („-it“), es ist nicht für Chat-Anfragen gedacht.*
 

@@ -1,0 +1,17 @@
+**Le Secret de la montre à gousset en argent**
+
+La pluie tambourinait avec insistance sur le toit de vieux manoir des Valmont, un son monotone qui accentuait la solitude d’Elias. Seul dans l'obscurité de la mansarde, il triait les vestiges d'une vie révolue, les restes encombrants de l'existence de son grand-père. C’est au fond d’un coffret en chêne vermoulu, dissimulé sous des dentelles jaunies, qu’il la trouva : une montre à goupette en argent, dont le boîtier était gravé de motifs de lierre entrelacés.
+
+La montre semblait irradier une froideur surnaturelle. En la prenant en main, Elias sentit un frisson parcourir son échine. Le verre était légèrement rayé, témoignant des décennies passées à subir les aléas du temps. Curieux, il chercha la petite clé de remontage nichée dans le mécanisme. Un clic métallique, net et sonore, résonna dans le silence pesant de la pièce.
+
+À l'instant précis où le rouage s'anima, le tic-tac ne fut pas un son ordinaire. Ce n'était pas le cliquetis sec d'un mécanisme d'horlogerie, mais un battement sourd, presque organique, semblable à un cœur qui s'éveille. Soudain, les ombres de la mansarde s'étirèrent et se transformèrent. La poussière en suspension sembla se figer dans l'air, puis se dissiper pour laisser place à une lumière dorée, celle d'un après-midi d'été oublié.
+
+Elias resta pétrifié. Devant lui, le grenier n'était plus une ruine poussiéreuse. L'atelier était redevenu vivant, baigné par la chaleur du soleil. Son grand-père, jeune et vigoureux, était assis à la même table qu'il venait de nettoyer. L'homme semblait animé d'une fébrilité mêlée d'angoisse. Il manipulait un petit papier jauni, le regardant avec une intensité presque douloureuse, avant de le glisser avec précaution sous une latte du plancher, juste là, sous l'emplacement même où Elias se tenait quelques minutes plus tôt. Un soupir de soulagement s'échappa des lèvres du vieil homme, un souffle que seul Elias, spectateur invisible, pouvait entendre.
+
+Le mécanisme de la montre s’arrêta brusquement avec un déclic sec. Le monde bascula. La lumière dorée s'éteignit, et le silence lourd de la mansarde retrouva sa place, glaciale et oppressante. Les ombres reprirent leur danse lugubre.
+
+Mais une étincelle d'espoir brillait dans le regard d'Elias. Le souvenir de la vision était encore si vif qu'il ne doutait pas de sa réalité. Il se précipita vers l'endroit exact indiqué par l'apparition. À genoux, il utilisa un vieux couteau pour soulever délicatement la latte de bois délogée. Sous la poussière et les débris du temps, il trouva une petite enveloppe scellée à la cire rouge.
+
+Tremblant, il l'ouvrit. À l'intérieur, une lettre datée de cinquante ans plus tôt, adressée à une femme dont le nom n'était jamais apparu dans les archives familiales. La missive parlait d'un amour interdit, d'un sacrifice nécessaire pour protéger l'honneur des Valmont, et d'une promesse tenue : « Le temps peut tout effacer, sauf ce que le cœur garde gravé. »
+
+Elias referma la lettre contre son cœur. La montre à gousset en argent était redevenue muette, un simple objet de métal froid et inerte. Pourtant, il savait désormais que le véritable secret n'était pas dans l'objet lui-même, mais dans les fragments d'âme qu'il avait permis de retrouver. Le passé ne dormait pas ; il attendait simplement que quelqu'un prenne le temps de l'écouter.

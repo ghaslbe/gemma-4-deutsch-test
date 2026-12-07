@@ -18,6 +18,11 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 12 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | 4,2 | Je Geschichte im Schnitt 7,7 harte und 7,0 weiche Fehler | 58,9 | [Texte](geschichten/fr/unsloth--gpt-oss-20b.md) |
 | 13 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 4,8 | 2 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 1,0 harte und 5,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 0,0 | [Texte](geschichten/fr/Phi-4-reasoning-plus-MLX-4bit.md) |
 | 14 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,0 | Je Geschichte im Schnitt 23,0 harte und 4,7 weiche Fehler | 3,1 | [Texte](geschichten/fr/flung-8b-MLX-8bit.md) |
+| 15 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen | 4,4 | [Texte](geschichten/fr/gemma-4-31b.md) |
+| 16 | [lmstudio-community/gemma-4-26B-A4B-it-GGUF (Q4_K_M)](https://huggingface.co/lmstudio-community/gemma-4-26B-A4B-it-GGUF) | – |  | 30,4 | [Texte](geschichten/fr/lmstudio-community--gemma-4-26b-a4b-it.md) |
+| 17 | [lmstudio-community/gemma-4-31B-it-MLX-5bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-5bit) | – |  | 13,4 | [Texte](geschichten/fr/gemma-4-31b-it-mlx@5bit.md) |
+| 18 | [mlx-community/gemma-4-31b-it-6bit](https://huggingface.co/mlx-community/gemma-4-31b-it-6bit) | – |  | 12,0 | [Texte](geschichten/fr/gemma-4-31b-it.md) |
+| 19 | [lmstudio-community/gemma-4-31B-it-MLX-6bit](https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-6bit) | – |  | 10,4 | [Texte](geschichten/fr/gemma-4-31b-it-mlx@6bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 
@@ -334,4 +339,18 @@ Einzelnoten der Läufe: 5,0 / 5,0 / 5,0
 - „des portes à des histoires“ – Unidiomatische Präposition (zweimal): «des portes vers/sur des histoires».
 - „La fille a admiré cette promesse“ – Tempusbruch: unmotivierter Wechsel ins passé composé («a admiré», «s’est touchée», «a commencé») neben imparfait/passé simple.
 - „La fille s'est touchée“ – Sinnfehler durch falsches Reflexiv (= «berührte sich selbst»); gemeint «La jeune fille en fut touchée/émue».
+
+## mlx-community/gemma-4-31b-8bit – Note 6,0
+
+[mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) · [Texte](geschichten/fr/gemma-4-31b.md)
+
+Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen
+
+**Harte Fehler (Auswahl)**
+
+- Lauf 1 wiederholt Varianten des Auftrags bis zum Token-Limit („La seule chose à faire est de donner le récit …“)
+- Lauf 2 bricht nach 62 Wörtern derselben Art ab
+- Lauf 3 liefert gar keinen Text
+
+*Kein Fehler der Quantisierung: Dem Modell fehlt das Instruktions-Training („-it“), es ist nicht für Chat-Anfragen gedacht.*
 

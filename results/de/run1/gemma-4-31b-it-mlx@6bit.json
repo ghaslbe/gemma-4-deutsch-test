@@ -1,0 +1,26 @@
+{
+  "model": "gemma-4-31b-it-mlx@6bit",
+  "server_id": "gemma-4-31b-it-mlx@6bit",
+  "runtime": "LM Studio",
+  "lang": "de",
+  "seed": 42,
+  "max_tokens": 4000,
+  "ttft_s": 0.58,
+  "total_s": 40.6,
+  "completion_tokens": 803,
+  "reasoning_tokens": 0,
+  "tok_per_s": 20.0,
+  "words": 507,
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 803,
+    "total_tokens": 866,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "text": "**Das Geheimnis der silbernen Taschenuhr**\n\nElias war ein Sammler von Dingen, die die Welt vergessen hatte. In seinem kleinen Antiquariat in einer schmalen Gasse von Prag stapelten sich vergilbte Manuskripte, staubige Globen und mechanische Spielereien. Doch das wertvollste Stück seiner Sammlung war eine silberne Taschenuhr, die er vor Jahren auf einem Flohmarkt in Lyon erstanden hatte. Die Uhr war wunderschön, mit filigranen Gravuren von Sternbildern verziert, doch sie hatte einen Makel: Die Zeiger bewegten sich nicht. Egal, wie oft Elias sie aufzog, sie blieb stur auf fünf vor zwölf stehen.\n\nÜber Jahre hinweg betrachtete er die Uhr als ein bloßes Kunstobjekt, bis er eines regnerischen Dienstagnachmittags bemerkte, dass die Gravuren auf dem Gehäuse im Kerzenschein zu pulsieren schienen. Neugierig nahm er eine Lupe zur Hand und entdeckte eine winzige, fast unsichtbare Öffnung an der Seite des Gehäuses, die nicht zum Aufziehen diente. Mit einer feinen Nadel drückte er vorsichtig in die Vertiefung.\n\nEin leises Klicken ertönte, und plötzlich begannen die Zeiger der Uhr nicht zu laufen, sondern sich rasend schnell rückwärts zu drehen. Das Ticken wurde zu einem rhythmischen Hämmern, das den gesamten Raum ausfüllte. Plötzlich verschwamm die Welt um ihn herum. Die Regale mit den Büchern begannen zu flimmern, die Farben des Raumes verblassten, und das Geräusch des Regens draußen verstummte.\n\nAls Elias die Augen wieder öffnete, stand er immer noch in seinem Laden, doch alles war anders. Die Wände waren frisch gestrichen, die Regale waren leer und die Luft roch nach frischer Farbe und Hoffnung. Er trat vor die Tür und blieb starr vor Schreck. Die Gasse war dieselbe, doch die Menschen trugen Kleidung aus dem späten 19. Jahrhundert. Pferdekutschen rumpelten über das Kopfsteinpflaster, und die Luft war erfüllt vom Ruß der Kohleöfen.\n\nDie Uhr hatte ihn nicht nur in die Vergangenheit versetzt, sie hatte ihn an den Ort geführt, an dem das Geheimnis seines eigenen Lebens lag. In der gegenüberliegenden Straße sah er einen jungen Mann, der erschrocken auf ihn blickte. Es war sein Urgroßvater, Julian, über den in der Familie nur wenig bekannt war, außer dass er eines Tages spurlos verschwunden war. Julian hielt in der Hand eine identische silberne Taschenuhr.\n\nDie beiden Männer starrten sich schweigend an. In diesem Moment begriff Elias, dass die Uhr kein Zeitmesser war, sondern ein Anker. Sie verband die Generationen über die Grenzen der Zeit hinweg. Julian lächelte wehmütig und flüsterte: „Du hast sie also auch gefunden.“\n\nBevor Elias eine Frage stellen konnte, spürte er eine starke Vibration in seiner Handfläche. Die Uhr in seiner Tasche begann erneut zu ticken, diesmal vorwärts. Die Welt um ihn herum begann wieder zu flimmern. Mit einem letzten Blick auf seinen Vorfahren wurde Elias in die Gegenwart zurückgerissen.\n\nEr stand wieder in seinem staubigen Laden, die Stille des Regens war zurückgekehrt. Doch als er die Uhr ansah, bewegten sich die Zeiger nun ruhig und stetig. Sie liefen nicht mehr auf fünf vor zwölf, sondern zeigten die exakte aktuelle Zeit an. Elias lächelte. Er wusste nun, dass manche Dinge nicht verloren gehen, sondern nur darauf warten, zur richtigen Zeit gefunden zu werden.",
+  "reasoning": "",
+  "load_s": 43.0
+}

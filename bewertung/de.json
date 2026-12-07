@@ -490,5 +490,16 @@
       "Keine Geschichte, kein zusammenhängender deutscher Text"
     ],
     "hinweis": "Kein Fehler der Quantisierung: Dem Modell fehlt das Instruktions-Training („-it“), es ist nicht für Chat-Anfragen gedacht."
+  },
+  "gemma-4-31b": {
+    "note": 6.0,
+    "kurz": "Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen",
+    "staerken": [],
+    "fehler": [
+      "Lauf 1 wiederholt den Auftrag bis zum Token-Limit („Die Geschichte soll auf Deutsch sein. Gib nur die Geschichte aus …“)",
+      "Lauf 2 hängt in einer Schleife („eine neue Herausforderung, die eine neue Herausforderung …“)",
+      "Lauf 3 liefert gar keinen Text"
+    ],
+    "hinweis": "Kein Fehler der Quantisierung: Dem Modell fehlt das Instruktions-Training („-it“), es ist nicht für Chat-Anfragen gedacht."
   }
 }
