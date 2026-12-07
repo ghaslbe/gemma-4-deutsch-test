@@ -60,6 +60,7 @@ Noten von 1 (sehr gut) bis 6 (ungenügend), nur für die Sprache. Geschwindigkei
 | [unsloth/gpt-oss-20b-GGUF (Q4_K_S)](https://huggingface.co/unsloth/gpt-oss-20b-GGUF) | LM Studio | 10,82 GB | 4,0 | 2,2 | 2,8 | 4,2 | 2,8 | **3,20** | 60,9 | 147,7 | 10,0 s |
 | DavidAU/openai-gpt-oss-20b-light-uncensored-neo-imatrix (Q5_1) | LM Studio | 14,82 GB | 4,8 | 2,2 | 4,0 | 4,0 | 3,7 | **3,74** | 37,4 | 103,5 | 15,2 s |
 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | MLX-Skript (M1 Max) | 9,61 GB | 6,0 | 1,7 | 6,0 | 5,0 | 5,0 | **4,74** | 3,2 | 5,4 | 88,4 s |
+| [mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) | Splash | 59,90 GB | – | – | – | – | – | **–** | 30,6 | 78,4 | 19,0 s |
 
 ## Nicht gewertet
 

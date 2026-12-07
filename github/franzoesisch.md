@@ -23,6 +23,7 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 17 | [lmstudio-community/Phi-4-reasoning-plus-MLX-4bit](https://huggingface.co/lmstudio-community/Phi-4-reasoning-plus-MLX-4bit) | 4,8 | 2 von 3 Läufen ohne Text (Token-Limit beim Nachdenken erreicht); in den übrigen im Schnitt 1,0 harte und 5,0 weiche Fehler; 1 von 3 Texten abgeschnitten | 0,0 | [Texte](geschichten/fr/Phi-4-reasoning-plus-MLX-4bit.md) |
 | 18 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 5,0 | Je Geschichte im Schnitt 23,0 harte und 4,7 weiche Fehler | 3,1 | [Texte](geschichten/fr/flung-8b-MLX-8bit.md) |
 | 19 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen | 4,4 | [Texte](geschichten/fr/gemma-4-31b.md) |
+| 20 | [mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) | – |  | 31,0 | [Texte](geschichten/fr/mlx-community--Qwen4-35B-A3B-8bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 

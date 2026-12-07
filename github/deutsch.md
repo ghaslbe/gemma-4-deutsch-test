@@ -24,6 +24,7 @@ Jede Geschichte wurde blind geprüft, also ohne Kenntnis des Modells: Ein KI-Lek
 | 18 | [mlx-community/gemma-4-26b-a4b-mxfp4](https://huggingface.co/mlx-community/gemma-4-26b-a4b-mxfp4) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, liefert Wortsalat | 25,8 | [Texte](geschichten/de/gemma-4-26b-a4b-mxfp4.md) |
 | 19 | [mlx-community/gemma-4-31b-8bit](https://huggingface.co/mlx-community/gemma-4-31b-8bit) | 6,0 | Unbrauchbar: Basismodell ohne „-it“, keine Geschichte in 3 Läufen | 9,5 | [Texte](geschichten/de/gemma-4-31b.md) |
 | 20 | [Xylolabs/flung-8b-MLX-8bit](https://huggingface.co/Xylolabs/flung-8b-MLX-8bit) | 6,0 | Unbrauchbar: kein zusammenhängender Text in der Zielsprache | 3,2 | [Texte](geschichten/de/flung-8b-MLX-8bit.md) |
+| 21 | [mlx-community/Qwen4-35B-A3B-8bit](https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit) | – |  | 25,5 | [Texte](geschichten/de/mlx-community--Qwen4-35B-A3B-8bit.md) |
 
 Note = Schulnote von 1 (sehr gut) bis 6 (ungenügend), bezogen nur auf die Sprache, nicht auf die Handlung.
 

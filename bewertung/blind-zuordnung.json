@@ -203,6 +203,18 @@
   "teil7/T12": {
    "model": "gemma-4-31b-it-mlx@6bit",
    "lauf": 1
+  },
+  "teil8/T01": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 1
+  },
+  "teil8/T02": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 3
+  },
+  "teil8/T03": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 2
   }
  },
  "en": {
@@ -409,6 +421,18 @@
   "teil7/T12": {
    "model": "gemma-4-31b-it",
    "lauf": 2
+  },
+  "teil8/T01": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 1
+  },
+  "teil8/T02": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 2
+  },
+  "teil8/T03": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 3
   }
  },
  "it": {
@@ -615,6 +639,18 @@
   "teil7/T12": {
    "model": "gemma-4-31b-it",
    "lauf": 2
+  },
+  "teil8/T01": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 2
+  },
+  "teil8/T02": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 1
+  },
+  "teil8/T03": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 3
   }
  },
  "fr": {
@@ -821,6 +857,18 @@
   "teil7/T12": {
    "model": "lmstudio-community--gemma-4-26b-a4b-it",
    "lauf": 1
+  },
+  "teil8/T01": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 3
+  },
+  "teil8/T02": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 1
+  },
+  "teil8/T03": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 2
   }
  },
  "es": {
@@ -1026,6 +1074,18 @@
   },
   "teil7/T12": {
    "model": "lmstudio-community--gemma-4-26b-a4b-it",
+   "lauf": 2
+  },
+  "teil8/T01": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 1
+  },
+  "teil8/T02": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
+   "lauf": 3
+  },
+  "teil8/T03": {
+   "model": "mlx-community--Qwen4-35B-A3B-8bit",
    "lauf": 2
   }
  }

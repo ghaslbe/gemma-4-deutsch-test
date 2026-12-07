@@ -148,5 +148,12 @@
     "estimated_size_formatted": "33.80 GB",
     "engine_type": "mlx",
     "server": "LM Studio"
+  },
+  "mlx-community--Qwen4-35B-A3B-8bit": {
+    "display_name": "mlx-community/Qwen4-35B-A3B-8bit",
+    "hf_repo": "mlx-community/Qwen4-35B-A3B-8bit",
+    "estimated_size_formatted": "59.90 GB",
+    "engine_type": "mlx",
+    "server": "Splash"
   }
 }
